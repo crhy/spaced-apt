@@ -381,6 +381,43 @@ Checksums-Sha512:
  65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
  eb10fe89bcfbbef88085ab1882832622985594ddfafd5d838d6fe10de649fd46c842347592fe67c575ef0499152f91a38e6fe7bc0d1ba430b49c308923e7e89f 11664 elogind_257.13-1+spaced11.26.1.debian.tar.xz
 
+Package: elogind
+Format: 3.0 (quilt)
+Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
+Architecture: linux-any all
+Version: 257.13-1+spaced11.26.2
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Standards-Version: 4.7.3
+Build-Depends: debhelper-compat (= 13), dh-exec (>= 0.3), pkgconf, docbook-xsl, meson, gperf (>= 3.1), gtk-doc-tools, python3-jinja2, python3-lxml, libcap-dev, libudev-dev, libpam0g-dev (>= 1.1.2), libacl1-dev, libselinux-dev, libmount-dev, libglib2.0-dev <!nocheck>
+Homepage: https://github.com/elogind/elogind
+Vcs-Browser: https://git.devuan.org/devuan/elogind/tree/devuan
+Vcs-Git: https://git.devuan.org/devuan/elogind.git -b devuan
+Package-List:
+ dummy-logind deb admin optional arch=all
+ elogind deb admin optional arch=linux-any
+ libelogind-compat deb libs optional arch=linux-any
+ libelogind-dev deb libdevel optional arch=linux-any
+ libelogind-dev-doc deb doc optional arch=all
+ libelogind0 deb libs optional arch=linux-any
+ libpam-elogind deb admin optional arch=linux-any
+Files:
+ f665ab25af82e8f6baf87b5a41a82992 1662 elogind_257.13-1+spaced11.26.2.dsc
+ d9a0f3abb5a844c718de132204412a23 2636358 elogind_257.13.orig.tar.gz
+ 79e899cdefad34188fe1863698754ba7 11660 elogind_257.13-1+spaced11.26.2.debian.tar.xz
+Checksums-Sha1:
+ 6afa4e2dd8d33cd03f39f58546afdc672109add2 1662 elogind_257.13-1+spaced11.26.2.dsc
+ 5e5817d62eb821a230ca3d276525ffab2dcfa5d3 2636358 elogind_257.13.orig.tar.gz
+ 0ab08c8848bff159eb59f51d8e4f46d718fa3730 11660 elogind_257.13-1+spaced11.26.2.debian.tar.xz
+Checksums-Sha256:
+ b0922fc1b248f9fbfd87c5d8beae1405ee45606cd63b662a8028639979f9990d 1662 elogind_257.13-1+spaced11.26.2.dsc
+ 075db32e8997bc88cd74f9e06590edb860b94c734434f2699fa258f6ab72d097 2636358 elogind_257.13.orig.tar.gz
+ 4cc2a9b69ab4d8164b0290e4736fcdaad74197681285892fbfd6f425a58c9501 11660 elogind_257.13-1+spaced11.26.2.debian.tar.xz
+Checksums-Sha512:
+ 4536df168ba74f7740f27d88ae0b6f4a268d2acc5e37cf7ae4de51b0b4fed27520c2d3db2e2346eb72eb9912cc0209f2d6c599b73e7f8a8928692e83473c0f00 1662 elogind_257.13-1+spaced11.26.2.dsc
+ 65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
+ bb7fcba9cbdde8b63acf2782c532997a34286f5e79e95f9b6376e9a22d2fe9e0a2eb33409c548da972de4293bbefdf98cae492b8277f27b60608636c20cb4b2b 11660 elogind_257.13-1+spaced11.26.2.debian.tar.xz
+
 Package: marco
 Format: 3.0 (quilt)
 Binary: marco, marco-common, libmarco-private2, libmarco-dev

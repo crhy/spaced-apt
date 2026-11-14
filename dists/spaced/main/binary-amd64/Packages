@@ -788,6 +788,31 @@ Description: user, seat and session management daemon
  elogind is a session management daemon extracted from systemd project's
  "logind"
 
+Package: elogind
+Architecture: amd64
+Version: 257.13-1+spaced11.26.2
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 3370
+Pre-Depends: debconf
+Depends: libacl1 (>= 2.2.23), libaudit1 (>= 1:2.2.1), libc6 (>= 2.39), libcap2 (>= 1:2.10), libmount1 (>= 2.19.1), libpam0g (>= 1.1.2), libselinux1 (>= 3.1~), libudev1, libelogind0 (= 257.13-1+spaced11.26.2), default-dbus-system-bus | dbus-system-bus
+Recommends: libpam-elogind, polkitd
+Breaks: udev (<< 1:3.2.2+devuan1)
+Replaces: udev (<< 1:3.2.2+devuan1)
+Filename: dists/spaced/main/binary-amd64/elogind_257.13-1+spaced11.26.2_amd64.deb
+Size: 1005588
+MD5sum: 988ec8e0fbd0044cea2ed0baad0d82f9
+SHA1: fb317ef83d2dfe1c8d34f9625c4fd1ab16aceab0
+SHA256: 50c61df878736f3c52a79ebee2c092cea827d10cc8562515a3e214da802a5c37
+SHA512: 1b331b75f5dba185e269c0b836ff1c314ef8768d2dd9b8461e083318dbed41716512e0c1a229a738a7093eb6def33ac31ee279d7fb574ee3f9631baf496fbadb
+Homepage: https://github.com/elogind/elogind
+Description: user, seat and session management daemon
+ elogind is a session management daemon extracted from systemd project's
+ "logind"
+
 Package: gir1.2-caja-2.0
 Architecture: amd64
 Version: 1.26.4-3+spaced10.26.8
@@ -976,6 +1001,34 @@ Description: user, seat and session management library compatibility
  to work with libelogind0. For full details of the compatibility see
  README.Debian.
 
+Package: libelogind-compat
+Architecture: amd64
+Version: 257.13-1+spaced11.26.2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: elogind
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 17
+Provides: libsystemd0 (= 257.13)
+Depends: libelogind0
+Conflicts: libsystemd0
+Breaks: libelogind0 (<< 246.10-4~)
+Replaces: libsystemd0
+Filename: dists/spaced/main/binary-amd64/libelogind-compat_257.13-1+spaced11.26.2_amd64.deb
+Size: 5316
+MD5sum: a2ea5e41523f678430888341eec4afaf
+SHA1: 4b4c0af8dfaa5806c01eca1daaf7dc36c7278dd5
+SHA256: 11b6e8b5084351fc87b9f6776a413609f1eee41db1d86df76433a28d3de54106
+SHA512: 024bab414f1792e9e4e8f0b9b5f5dfb759b18fb417a97d1e519b7049fa897e38c06036229c569e28e78bf680330757e490d3efb756bb464e4351280f1eb68d20
+Homepage: https://github.com/elogind/elogind
+Description: user, seat and session management library compatibility
+ The libelogind0 library is ABI compatible with libsystemd0. This package
+ provides the necessary symlinks to allow binaries linked against libsystemd0
+ to work with libelogind0. For full details of the compatibility see
+ README.Debian.
+
 Package: libelogind0
 Architecture: amd64
 Version: 257.13-1+spaced11.26.1
@@ -993,6 +1046,27 @@ MD5sum: a9a8a0b43a59a5fc6a0d258d5983c864
 SHA1: 2b20a153e7b25eb029eb88b0cd8e24d6c5c4e3d3
 SHA256: de82bcae5e9e33ff27c4bc717188e4922df806f8712d6348783703c54e0f518e
 SHA512: ed85e9c73e81cc90ec2bb5e4755834b409c100a40dfcc5f0f123ccda54cadb1194efd63d7636e258597e0365d3539a0c730cff7c7bf9885b6746085df4233c1a
+Homepage: https://github.com/elogind/elogind
+Description: user, seat and session management library
+ This library provides runtime access to elogind session management.
+
+Package: libelogind0
+Architecture: amd64
+Version: 257.13-1+spaced11.26.2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: elogind
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 1145
+Depends: libc6 (>= 2.39), libcap2 (>= 1:2.10)
+Filename: dists/spaced/main/binary-amd64/libelogind0_257.13-1+spaced11.26.2_amd64.deb
+Size: 410796
+MD5sum: cd05f6e0ba6f53e1347a5beda3edb379
+SHA1: d105f23874df004023fa1575830eba4c57054a3b
+SHA256: a4a85ccc2bb8032c3003eca69cacfc87caefd3f5f519d0bf9166d0a0cb74c5df
+SHA512: d3e5858ebcfd6e1dff9422f94e06a413d4a8241f0f44394a7eb0b980a790f22d841039b91a757768c14b79bcfb302cefb377fdd75af13b89092acbabfaf3f6fa
 Homepage: https://github.com/elogind/elogind
 Description: user, seat and session management library
  This library provides runtime access to elogind session management.
@@ -1043,6 +1117,31 @@ MD5sum: dfad5551c79e3bac5547fe15a211d650
 SHA1: c5fd010dda5ac54e485a10d4cf0d1c9079a8c4f3
 SHA256: 4b0f7d018e9adbdd7a171668c349e6afeeeafc816092f88623b0b408602334ff
 SHA512: f581c42fbda3ae4374dcc8249578bf5781c4e8fa85fe48a3ba256ba9d88aa3d9ffa30eb8ab8e16b783856c00751357f15a20af38a1ee6302b865a396ec61f74d
+Homepage: https://github.com/elogind/elogind
+Description: elogind PAM module
+ Plugable Authentication Module to register a session with elogind
+
+Package: libpam-elogind
+Architecture: amd64
+Version: 257.13-1+spaced11.26.2
+Multi-Arch: same
+Priority: optional
+Section: admin
+Source: elogind
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 758
+Provides: default-logind, libpam-systemd, logind
+Depends: libc6 (>= 2.39), libcap2 (>= 1:2.10), libpam0g (>= 1.1.2), elogind (= 257.13-1+spaced11.26.2), libelogind-compat, libpam-runtime
+Conflicts: libpam-ck-connector
+Breaks: libpam-systemd
+Replaces: libpam-systemd
+Filename: dists/spaced/main/binary-amd64/libpam-elogind_257.13-1+spaced11.26.2_amd64.deb
+Size: 294684
+MD5sum: 78daa410afd69f2a0f7faaaf2dd77a1e
+SHA1: 1badc3f2908494aa458bc6c3d98efd888c1d669b
+SHA256: 9e355752ddeed853dd7a79fb5a065eab66309cd881511f3bbe56d3f13ca63d40
+SHA512: c04d0d1aa03df4b2ccbc84ae580a265f17a58fbffa5d2e4bd918f7365d42d2eaf77f5584eca7588929328e1654d24297adb16b11a69b9ce0d2f13400537f5f27
 Homepage: https://github.com/elogind/elogind
 Description: elogind PAM module
  Plugable Authentication Module to register a session with elogind
@@ -1198,28 +1297,6 @@ Commands: mate-about-me, mate-appearance-properties, mate-at-properties, mate-co
 
 Package: spaced-mate-default-settings
 Architecture: all
-Version: 11.26-1
-Priority: optional
-Section: x11
-Maintainer: Spaced Linux Team
-Provides: debian-mate-default-settings (= 1.26.1-3), mint-mate-default-settings, ubuntu-mate-default-settings
-Depends: accountsservice, caja-admin, dconf-gsettings-backend, fonts-roboto-unhinted, gigolo, gnome-keyring, libcanberra-gtk3-module, mozo, pulseaudio-module-bluetooth, pulseaudio-utils, timeshift, tzdata, unrar-free, wmctrl, x11-xserver-utils, xdg-user-dirs, xdg-desktop-portal, xdg-desktop-portal-gtk, zenity, spaced-themes (= 11.26-1), spaced-wallpapers (>= 2026.10-2)
-Conflicts: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
-Replaces: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
-Filename: dists/spaced/main/binary-amd64/spaced-mate-default-settings_11.26-1_all.deb
-Size: 1461208
-MD5sum: 88f8dd748a199b252ec3f2c040bc883e
-SHA1: 6045181ee0ff85e479f6e910a5c1af80b1e4e6dd
-SHA256: 431c471d47def393d99bd526d4338009cba001932788c4805c517b5fd400b70b
-SHA512: 0bab09abc37abac9e4a096a84740f8ee2f10e29c1b3d187a3c92b366279b2f49553db36f828fb7f187be0b3b3e87f3c6bf5e7a9e5dd71c5082cdbb67f03eccec
-Description: Spaced Linux desktop settings and integration
- Supplies the MATE defaults capability required by mate-session-manager and
- the maintained Spaced desktop themes, icons, utilities, panel layouts, and
- integration defaults. Upgrading this package delivers Spaced desktop fixes
- to an installed system without requiring a new ISO.
-
-Package: spaced-mate-default-settings
-Architecture: all
 Version: 11.26.1-1
 Priority: optional
 Section: x11
@@ -1262,27 +1339,27 @@ Description: Spaced Linux desktop settings and integration
  integration defaults. Upgrading this package delivers Spaced desktop fixes
  to an installed system without requiring a new ISO.
 
-Package: spaced-meta
+Package: spaced-mate-default-settings
 Architecture: all
-Version: 11.26-1
+Version: 11.26.2-1
 Priority: optional
-Section: metapackages
+Section: x11
 Maintainer: Spaced Linux Team
-Provides: spaced-release
-Depends: base-files, flatpak, libpam-gnome-keyring, libfuse2t64, libmarco-private2 (>= 1.26.2-6+spaced9.26.1), spaced-mate-default-settings (= 11.26-1), spaced-nm-focus (= 11.26-1), spaced-themes (= 11.26-1), spaced-wallpapers (>= 2026.10-2), spaced-welcome (>= 0.1.21), spaced-monitor (>= 0.1.8), accountsservice, amdgpu-top, atril, avahi-daemon, bluez, bluez-firmware, bluez-tools, btop, ca-certificates, cairo-dock-core, caja, caja-admin, caja-open-terminal, caja-share, chrony, compiz, compiz-mate, compiz-plugins-extra, compiz-plugins-main, compizconfig-settings-manager, console-setup, cups, cups-client, cups-filters, cups-ipp-utils, curl, dbus-x11, dconf-gsettings-backend, devuan-keyring, dkms, dosfstools, efibootmgr, elogind, engrampa, eom, fastfetch, firmware-amd-graphics, firmware-atheros, firmware-brcm80211, firmware-intel-graphics, firmware-intel-misc, firmware-intel-sound, firmware-iwlwifi, firmware-mediatek, firmware-misc-nonfree, firmware-nvidia-graphics, firmware-realtek, firmware-sof-signed, fonts-dejavu-core, fonts-roboto-unhinted, gdebi, gdebi-core, gigolo, gir1.2-gtk-3.0, git, gnome-keyring, gparted, grub-efi-amd64-bin, grub-pc-bin, gvfs-backends, htop, iw, libcanberra-gtk3-module, libelogind-compat, libgl1-mesa-dri, libglib2.0-bin, libnss-mdns, libpam-elogind, lightdm, lightdm-gtk-greeter, linux-headers-amd64, linux-image-amd64, locales, mate-applet-brisk-menu, mate-calc, mate-control-center, mate-desktop, mate-media, mate-menus, mate-notification-daemon, mate-panel, mate-polkit, mate-power-manager, mate-screensaver, mate-session-manager, mate-settings-daemon, mate-terminal, mate-user-guide, mate-utils, mesa-utils, mesa-vulkan-drivers, mintstick, mozo, network-manager, network-manager-applet, nm-connection-editor, nvtop, openssh-client, os-prober, papirus-icon-theme, pciutils, pkexec, pluma, polkitd, pulseaudio, pulseaudio-module-bluetooth, pulseaudio-utils, python3, python3-caja, python3-gi, python3-packaging, python3-psutil, python3-xdg, rfkill, rsync, samba, smbclient, sudo, system-config-printer, sysvinit-core, timeshift, tzdata, unrar-free, usbmuxd, usbutils, util-linux, util-linux-extra, wget, wireless-regdb, wmctrl, wpasupplicant, wsdd, x11-utils, x11-xkb-utils, x11-xserver-utils, xbase-clients, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-user-dirs, xdg-utils, xdotool, xserver-xorg-input-libinput, xserver-xorg-video-all, xserver-xorg-video-amdgpu, xserver-xorg-video-ati, xserver-xorg-video-fbdev, xserver-xorg-video-intel, xserver-xorg-video-nouveau, xserver-xorg-video-radeon, xserver-xorg-video-vesa, xvfb, yelp, zenity, zstd
-Breaks: base-files (<< 13)
-Replaces: base-files (<< 13)
-Filename: dists/spaced/main/binary-amd64/spaced-meta_11.26-1_all.deb
-Size: 3840
-MD5sum: aa27b2e618ea12a887c102ad1f75b151
-SHA1: d29dd0be9f3258a4bd9627d06a6372a9a0a58a8f
-SHA256: 7ea5e47362318e590d76712dd49b849cf4d0c4022508feca018dfca7b819f994
-SHA512: 51127fb2af9360509a02181be957be3a8fc9c03a32cef3ae6baa36f02c678fad3de2a45b87f2a2a932f55506f5aa55ad6330641ad98cd87cef05d35588043db1
-Description: Spaced Linux release version tracking
- Tracks the Spaced Linux release version and independently maintained Welcome
- package so that in-place OS updates deliver the complete desktop. The
- installed version is written to /etc/os-release, and upgrading this package
- upgrades the reported Spaced Linux version to match the release.
+Provides: debian-mate-default-settings (= 1.26.1-3), mint-mate-default-settings, ubuntu-mate-default-settings
+Depends: accountsservice, caja-admin, dconf-gsettings-backend, fonts-roboto-unhinted, gigolo, gnome-keyring, libcanberra-gtk3-module, mozo, pulseaudio-module-bluetooth, pulseaudio-utils, timeshift, tzdata, unrar-free, wmctrl, x11-xserver-utils, xdg-user-dirs, xdg-desktop-portal, xdg-desktop-portal-gtk, zenity, spaced-themes (= 11.26.2-1), spaced-wallpapers (>= 2026.10-2)
+Conflicts: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
+Replaces: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
+Filename: dists/spaced/main/binary-amd64/spaced-mate-default-settings_11.26.2-1_all.deb
+Size: 1467904
+MD5sum: 1d441072682eca58ac0c705887d50671
+SHA1: 5e1245bc529c110f9298dcda5196d3815ea47548
+SHA256: 8c128fe04c5c75562b446f663c2ecfafe44c9697daf52bc10b3510a21df32b20
+SHA512: eb6656ba30171ef646d5c4cdd071bacb904ae105c7a004553491f41003eb2629dff9e015777b9ef7a6f84ff3b0096e90be89ff7317af3ca16da6c06198b493ef
+Description: Spaced Linux desktop settings and integration
+ Supplies the MATE defaults capability required by mate-session-manager and
+ the maintained Spaced desktop themes, icons, utilities, panel layouts, and
+ integration defaults. Upgrading this package delivers Spaced desktop fixes
+ to an installed system without requiring a new ISO.
 
 Package: spaced-meta
 Architecture: all
@@ -1322,6 +1399,28 @@ MD5sum: a9a6d3f47e7878193e69a535b687eb6b
 SHA1: 57a39a55ef9be6b4870660a4d6ad58f82b72be8c
 SHA256: d4aca9515518f08aebb0d9a9b5365fe98dd9f0056dc793cc9f16467e4b25cdb3
 SHA512: 164ad831d05585adf090d310f5a69df105b87898c4b799fdf981b2cb9797ea65602f6c06f885f6021ebfd7469ca8950824e5e886bd889a6ef94bc15af5286fe6
+Description: Spaced Linux release version tracking
+ Tracks the Spaced Linux release version and independently maintained Welcome
+ package so that in-place OS updates deliver the complete desktop. The
+ installed version is written to /etc/os-release, and upgrading this package
+ upgrades the reported Spaced Linux version to match the release.
+
+Package: spaced-meta
+Architecture: all
+Version: 11.26.2-1
+Priority: optional
+Section: metapackages
+Maintainer: Spaced Linux Team
+Provides: spaced-release
+Depends: base-files, anacron, flatpak, libpam-gnome-keyring, libfuse2t64, libmarco-private2 (>= 1.26.2-6+spaced9.26.1), spaced-mate-default-settings (= 11.26.2-1), spaced-nm-focus (= 11.26.2-1), spaced-themes (= 11.26.2-1), spaced-wallpapers (>= 2026.10-2), spaced-welcome (>= 0.1.22), spaced-monitor (>= 0.1.9), accountsservice, amdgpu-top, atril, avahi-daemon, bluez, bluez-firmware, bluez-tools, btop, ca-certificates, cairo-dock-core, caja, caja-admin, caja-open-terminal, caja-share, chrony, compiz, compiz-mate, compiz-plugins-extra, compiz-plugins-main, compizconfig-settings-manager, console-setup, cups, cups-client, cups-filters, cups-ipp-utils, curl, dbus-x11, dconf-gsettings-backend, devuan-keyring, dkms, dosfstools, efibootmgr, elogind, engrampa, eom, fastfetch, firmware-amd-graphics, firmware-atheros, firmware-brcm80211, firmware-intel-graphics, firmware-intel-misc, firmware-intel-sound, firmware-iwlwifi, firmware-mediatek, firmware-misc-nonfree, firmware-nvidia-graphics, firmware-realtek, firmware-sof-signed, fonts-dejavu-core, fonts-roboto-unhinted, gdebi, gdebi-core, gigolo, gir1.2-gtk-3.0, git, gnome-keyring, grub-efi-amd64-bin, grub-pc-bin, gvfs-backends, htop, iw, libcanberra-gtk3-module, libelogind-compat, libgl1-mesa-dri, libglib2.0-bin, libnss-mdns, libpam-elogind, lightdm, lightdm-gtk-greeter, linux-headers-amd64, linux-image-amd64, locales, mate-applet-brisk-menu, mate-calc, mate-control-center, mate-desktop, mate-media, mate-menus, mate-notification-daemon, mate-panel, mate-polkit, mate-power-manager, mate-screensaver, mate-session-manager, mate-settings-daemon, mate-terminal, mate-user-guide, mate-utils, mesa-utils, mesa-vulkan-drivers, mintstick, mozo, network-manager, network-manager-applet, nm-connection-editor, nvtop, openssh-client, os-prober, papirus-icon-theme, pciutils, pkexec, pluma, polkitd, pulseaudio, pulseaudio-module-bluetooth, pulseaudio-utils, python3, python3-caja, python3-gi, python3-packaging, python3-psutil, python3-xdg, rfkill, rsync, samba, smbclient, sudo, system-config-printer, sysvinit-core, timeshift, tzdata, unrar-free, usbmuxd, usbutils, util-linux, util-linux-extra, wget, wireless-regdb, wmctrl, wpasupplicant, wsdd, x11-utils, x11-xkb-utils, x11-xserver-utils, xbase-clients, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-user-dirs, xdg-utils, xdotool, xserver-xorg-input-libinput, xserver-xorg-video-all, xserver-xorg-video-amdgpu, xserver-xorg-video-ati, xserver-xorg-video-fbdev, xserver-xorg-video-intel, xserver-xorg-video-nouveau, xserver-xorg-video-radeon, xserver-xorg-video-vesa, xvfb, yelp, zenity, zstd
+Breaks: base-files (<< 13)
+Replaces: base-files (<< 13)
+Filename: dists/spaced/main/binary-amd64/spaced-meta_11.26.2-1_all.deb
+Size: 3848
+MD5sum: 1411e09e91e348431ada836ed1fe4329
+SHA1: 63c534b0590772e60fefdd0bba8783a437aa4d8a
+SHA256: b3bc6f54a01d3dffe39febf9ea8f804c021748819f2d6fec06e0ee3a07f69a73
+SHA512: c1cd5d259074e776ab4c470a6fa01ef4947631469443fb00ac848be52138e2830bb51bddd6e4e34a0d91cfad521ba139b99c573ec2733f130cf484ae6934ca7e
 Description: Spaced Linux release version tracking
  Tracks the Spaced Linux release version and independently maintained Welcome
  package so that in-place OS updates deliver the complete desktop. The
@@ -1370,24 +1469,6 @@ Description: See what your computer is doing
 
 Package: spaced-nm-focus
 Architecture: amd64
-Version: 11.26-1
-Priority: optional
-Section: x11
-Maintainer: Spaced Linux Team
-Depends: libc6, libgtk-3-0t64, network-manager-applet
-Filename: dists/spaced/main/binary-amd64/spaced-nm-focus_11.26-1_amd64.deb
-Size: 2944
-MD5sum: 59d4888f3d9244f6d86a4e921bc30e17
-SHA1: 8cf81477dd5879157a2d342962eeb50ae7f2a5c7
-SHA256: c024e971b2c0e66170d0c26ccb8ecb51abec3292911c9a3914c735ce0fc0754b
-SHA512: 562179ac879a4e4b20ce35b5066f9e1199fd1abddf67f297bc58e597a12563c65d79c2a14b04f9df89f04d29093dbd141f8e9894cacae2e80e871c28c7d05d79
-Description: Focus the password field in nm-applet's Wi-Fi dialogs
- A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
- password field when a Wi-Fi network asks for one. libnma 1.10 no longer
- focuses that field itself.
-
-Package: spaced-nm-focus
-Architecture: amd64
 Version: 11.26.1-1
 Priority: optional
 Section: x11
@@ -1422,24 +1503,23 @@ Description: Focus the password field in nm-applet's Wi-Fi dialogs
  password field when a Wi-Fi network asks for one. libnma 1.10 no longer
  focuses that field itself.
 
-Package: spaced-themes
-Architecture: all
-Version: 11.26-1
+Package: spaced-nm-focus
+Architecture: amd64
+Version: 11.26.2-1
 Priority: optional
 Section: x11
 Maintainer: Spaced Linux Team
-Breaks: spaced-mate-default-settings (<< 9.26.3-1)
-Replaces: spaced-mate-default-settings (<< 9.26.3-1)
-Filename: dists/spaced/main/binary-amd64/spaced-themes_11.26-1_all.deb
-Size: 3510892
-MD5sum: ca9c6c2639c830de6792372476d37eb5
-SHA1: 71f7f58b16b3be9f5ebbfcc418a2f17593f356ae
-SHA256: 4633eb63548143d7f5c1fe2cfd3d99b69fd12e27650d11d6379f58e0728ce8f0
-SHA512: 917eb39f7d336f4b03b537097368347fc4b522070b7da4ac661832afbf0babbce04a090d32da9825ca271d8509f445d626c62830a31035f0669f6abcbfbe85b5
-Description: Spaced Linux MATE themes, icons, and boot artwork
- Supplies the selectable Spaced GTK/Metacity themes, icon themes including
- the Brisk start-here mark, the theme registry, and the GRUB theme.
- Upgrading this package refreshes the compiled icon caches.
+Depends: libc6, libgtk-3-0t64, network-manager-applet
+Filename: dists/spaced/main/binary-amd64/spaced-nm-focus_11.26.2-1_amd64.deb
+Size: 2944
+MD5sum: 036d02289f35d242f8b174fe8f3559d4
+SHA1: e077e4309ede16a0ee06d21291382d62005e2471
+SHA256: a6780b7f281d22ed2ab7c7291f98e1b5adaac3b6f1954087b557c2b27f1c96be
+SHA512: 7165c7be011b3ae151c2b461290f07769207b4a0b441df3952935a1123a8b3746d2d38d9b53d29f0779e465943c88b8194e74b33d319d0a85e920f02005f0d0c
+Description: Focus the password field in nm-applet's Wi-Fi dialogs
+ A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
+ password field when a Wi-Fi network asks for one. libnma 1.10 no longer
+ focuses that field itself.
 
 Package: spaced-themes
 Architecture: all
@@ -1474,6 +1554,25 @@ MD5sum: ca2722af52c47a2299939c22ee56c492
 SHA1: bed26e027021f724bdec93e4cd3af632adf1dc79
 SHA256: 10f6c25b999623db1ea5b78ff498f9d0a6ef53c0f630d472d83c8e3f1e16c531
 SHA512: 7bd86e1542d67d80cfacd0479e1204456974c9c6666ae1904d05d4cb05092b098a38e7aea522e4f2b29c80acb501310f196747961a4e4a0eb161c2f9142a3e1f
+Description: Spaced Linux MATE themes, icons, and boot artwork
+ Supplies the selectable Spaced GTK/Metacity themes, icon themes including
+ the Brisk start-here mark, the theme registry, and the GRUB theme.
+ Upgrading this package refreshes the compiled icon caches.
+
+Package: spaced-themes
+Architecture: all
+Version: 11.26.2-1
+Priority: optional
+Section: x11
+Maintainer: Spaced Linux Team
+Breaks: spaced-mate-default-settings (<< 9.26.3-1)
+Replaces: spaced-mate-default-settings (<< 9.26.3-1)
+Filename: dists/spaced/main/binary-amd64/spaced-themes_11.26.2-1_all.deb
+Size: 3514352
+MD5sum: 981045946394d6c4d4e7a579865c1889
+SHA1: 69ab6bfddde377aff176c29c2080d352d8a032cf
+SHA256: 9a5cc18269e3ce2658e9794136c7eafce0a2fbc9efa55c5aaa5b0a8c727c9678
+SHA512: 79edd557f3b72a3f48c2b209419a83b77aa8ceeaa00d6ffb0fa6d0078368147549a3d639bb06a0cfd981ac0eae9a0da8fe74a25bf5463399dc53e12148e26bad
 Description: Spaced Linux MATE themes, icons, and boot artwork
  Supplies the selectable Spaced GTK/Metacity themes, icon themes including
  the Brisk start-here mark, the theme registry, and the GRUB theme.
