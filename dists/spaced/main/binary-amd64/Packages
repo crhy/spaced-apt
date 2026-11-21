@@ -534,6 +534,39 @@ Description: OpenGL window and compositing manager
  to create composite images. Compiz achieves its stunning effects by doing
  both of these functions.
 
+Package: compiz-core
+Architecture: amd64
+Version: 2:0.8.18-9+spaced11.26.3
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 3240
+Provides: compiz-core-abiversion-20180927
+Depends: libc6 (>= 2.38), libgl1, libice6 (>= 1:1.0.0), libsm6 (>= 2:1.2.6), libstartup-notification0 (>= 0.7), libx11-6, libxcomposite1 (>= 1:0.4.6), libxcursor1 (>> 1.1.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxml2-16 (>= 2.14.1), libxrandr2 (>= 4.3), mesa-utils
+Recommends: compiz-plugins (= 2:0.8.18-9+spaced11.26.3), compiz-plugins-main
+Suggests: nvidia-driver
+Breaks: libcompizconfig0 (<< 2:0.8.16-3~)
+Filename: dists/spaced/main/binary-amd64/compiz-core_0.8.18-9+spaced11.26.3_amd64.deb
+Size: 778764
+MD5sum: 661028530d234ac23c3f5dc1af52ec31
+SHA1: 0ad14c63671014ee96d01080df256df9f4ad5d9d
+SHA256: b394fc8583066d1ea0763d1c2df7181279bbc76c1aeef834c5d111e611964a02
+SHA512: 5057ca876bd27f096819a5760f35c74eccb85aace1932c5b488090354f5c2fbee375e16b800eacf99d10ef30f71ed6b6401b0dd0a484effb55a9d9b21589292d
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ Compiz combines together a window manager and a composite manager using
+ OpenGL for rendering. A "window manager" allows the manipulation of the
+ multiple applications and dialog windows that are presented on the screen. A
+ "composite manager" allows windows and other graphics to be combined together
+ to create composite images. Compiz achieves its stunning effects by doing
+ both of these functions.
+
 Package: compiz-gnome
 Architecture: amd64
 Version: 2:0.8.18-9+spaced10.26.6
@@ -577,6 +610,32 @@ MD5sum: f8bad01ae48fb23d7cf1c6993eb663d3
 SHA1: 86c2a6062990875b03413f9c62fc3608e0f0e779
 SHA256: 4c06eecabe3362c3a7a64f6a8f5c2daa931dcdafcbc06b23cdfb95d519fff741
 SHA512: 76fc05d33854a9bd07371875f5747ae186e4862e159eba06253897f91023718e2fb751b57a82c9d891a84c8479898069c1e91544553aea8cc5bcb30b98b72e53
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager - Gtk window decorator
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ This package contains a window decorator that uses Gtk to provide a look and
+ feel similar to that of the marco window manager.
+
+Package: compiz-gnome
+Architecture: amd64
+Version: 2:0.8.18-9+spaced11.26.3
+Priority: optional
+Section: x11
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 499
+Depends: compiz-core (= 2:0.8.18-9+spaced11.26.3), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.4.10), libdbus-1-3 (>= 1.10), libdbus-glib-1-2 (>= 0.78), libdecoration0t64 (>= 2:0.8.14-0~), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.32.0), libgtk-3-0t64 (>= 3.21.4), libmarco-private2 (>= 1.22.2), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwnck-3-0 (>= 2.91.6), libx11-6, libxi6 (>= 2:1.2.99.4), libxrender1 (>= 1:0.9.13), libcompizconfig0
+Recommends: compizconfig-settings-manager
+Suggests: emerald
+Filename: dists/spaced/main/binary-amd64/compiz-gnome_0.8.18-9+spaced11.26.3_amd64.deb
+Size: 365256
+MD5sum: 1fc38a2aca7766acff3a50f3cf6ffd64
+SHA1: 51478bf721df6d2f6a84ccac42f4586222cb485d
+SHA256: 89086fbe51ade75af936d8dd6dc53e83ad74e0b2e076accf48967a035f8bedf9
+SHA512: 83b81d7454050fb2cf991c87b407fb03355200a553cb8625576d3843d51e5001566787656e2a15d17c4710cfc4d3dc07056ed4e1461ec236a7b46a420b2169b5
 Homepage: https://gitlab.com/compiz/compiz-core
 Description: OpenGL window and compositing manager - Gtk window decorator
  Compiz brings to life a variety of visual effects that make the Linux desktop
@@ -636,6 +695,31 @@ Description: OpenGL window and compositing manager - MATE window decorator
  This package contains files needed to integrate compiz with the MATE desktop
  environment.
 
+Package: compiz-mate
+Architecture: amd64
+Version: 2:0.8.18-9+spaced11.26.3
+Priority: optional
+Section: x11
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 403
+Depends: compiz-gnome (= 2:0.8.18-9+spaced11.26.3), libc6 (>= 2.4), dconf-gsettings-backend | gsettings-backend, marco
+Recommends: mate-themes
+Filename: dists/spaced/main/binary-amd64/compiz-mate_0.8.18-9+spaced11.26.3_amd64.deb
+Size: 318624
+MD5sum: a4635758d289f77b59d24f6e2150ecdc
+SHA1: 4ce563fedcdb9caa986eeee33a9d295a863f7402
+SHA256: 1fee823214655c7dff451dab90bf0f054a1addca5409d548b9c31b2cf823db8b
+SHA512: c3cc2d3cc40a6d2ac7792178a9545fc7a5d1447ccccdb2d9619df3c2f34dada78c33e43e48e1122e402837ffdf9bd8998a02ebfed37695f144b468c72b5b7a23
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager - MATE window decorator
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ This package contains files needed to integrate compiz with the MATE desktop
+ environment.
+
 Package: compiz-plugins-main
 Architecture: amd64
 Version: 2:0.8.18-8+spaced10.26.8
@@ -650,6 +734,31 @@ MD5sum: e6dfa62978302527e2f421799b4ba4d4
 SHA1: 75386874704d96e0dbf42e38ed9fe7d3cf5c244e
 SHA256: 3a17dd6544fe98d8b5c6df3ad2f45b853a4be895f3bf7ce9f77bdbfab3fd8404
 SHA512: bb1a060d3ea3de3aabc649f8b050820cea16254c84030ccd3056c47024a94129e153d3668800472920313e85bdacb5d96062036afccaee978ace53fe91d13685
+Homepage: https://gitlab.com/compiz/compiz-plugins-main
+Description: Compiz Reloaded plugins - main collection
+ Compiz Reloaded is the result of the re-unification of the Beryl-project
+ and the community around the Compiz Window Manager. It seeks to provide
+ an easy and fun-to-use windowing environment, allowing use of the
+ graphics hardware to provide impressive effects, amazing speed and
+ unrivalled usefulness.
+ .
+ This package provides the primary and most well tested set of plugins
+ from the compiz project.
+
+Package: compiz-plugins-main
+Architecture: amd64
+Version: 2:0.8.18-8+spaced11.26.3
+Priority: optional
+Section: x11
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 5730
+Depends: libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.22.0), libglu1-mesa | libglu1, libjpeg62-turbo (>= 1.3.1), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstdc++6 (>= 13.1), libx11-6, libxfixes3 (>= 1:4.0.1), libxml2-16 (>= 2.14.1), libxrender1 (>= 1:0.9.13), compiz-core-abiversion-20180927
+Filename: dists/spaced/main/binary-amd64/compiz-plugins-main_0.8.18-8+spaced11.26.3_amd64.deb
+Size: 911616
+MD5sum: 53fa0a020dac94c329a9b932c890c672
+SHA1: 2e60e612c3dea3e5b53b7d0364bc94642a29f2dc
+SHA256: c72b1d2b7b3867752d417596eccaf16d39969fd95001a663e68fb04766199545
+SHA512: 235e8b1f2568f15d77e6c86334b28c714a7985b1ef5aa89ffc9d0d5398da272b23baa926d29d783e8c2ff5dad16d359b8c23cecc2ff873c78c418bfa9c5c2431
 Homepage: https://gitlab.com/compiz/compiz-plugins-main
 Description: Compiz Reloaded plugins - main collection
  Compiz Reloaded is the result of the re-unification of the Beryl-project
@@ -700,6 +809,30 @@ MD5sum: a8c4a8396cbe66b09b44a537c2e89fdc
 SHA1: 82a4a80c197007ba0f6e364f160dc1bd100cf523
 SHA256: bb48b81552cbcd2573b5b5d76a6b3b8cf23213479df671851fdbe31e74c2d923
 SHA512: 572240683f24e229c9c5f913e3e368bdd9624762f34f4a692be3f7c671a8e97f4fccaa4757b8547cb5cb09e19f0ff346c358c47f76a05a85b3382025b66b8167
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager - plugins
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ This package contains the standard plugins that come with compiz. Compiz
+ without these plugins is not very useful.
+
+Package: compiz-plugins
+Architecture: amd64
+Version: 2:0.8.18-9+spaced11.26.3
+Priority: optional
+Section: x11
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 4504
+Depends: compiz-core (= 2:0.8.18-9+spaced11.26.3), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdbus-1-3 (>= 1.10), libdecoration0t64 (>= 2:0.8.14-0~), libglib2.0-0t64 (>= 2.12.0), libglu1-mesa | libglu1, libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.14.4), libx11-6, libxml2-16 (>= 2.14.1), libxrender1 (>= 1:0.9.13)
+Filename: dists/spaced/main/binary-amd64/compiz-plugins_0.8.18-9+spaced11.26.3_amd64.deb
+Size: 781668
+MD5sum: 8cc15d587f1598d89a4cbc1f726bb5e2
+SHA1: ce806149290e974056885cb623223df2b1e123c9
+SHA256: 0033592e2651f3f5bd458fef857494646b9610d5bfad7230043cade5699b7d9e
+SHA512: dfd7ac856cc5cebe2bf21dc72db3af92b02a064e6fbb43b0209afb0e255281a3f0d134c98ef8385a8349f7633d19ae4c9ef2bac0f8296c375d432f4aaa016bc4
 Homepage: https://gitlab.com/compiz/compiz-core
 Description: OpenGL window and compositing manager - plugins
  Compiz brings to life a variety of visual effects that make the Linux desktop
@@ -763,6 +896,33 @@ Description: OpenGL window and compositing manager
  provides the compiz core, a set of standard plugins, a window decorator using
  the Gtk toolkit and a settings manager.
 
+Package: compiz
+Architecture: all
+Version: 2:0.8.18-9+spaced11.26.3
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 313
+Depends: compiz-core (>= 2:0.8.18-9+spaced11.26.3), compiz-plugins (>= 2:0.8.18-9+spaced11.26.3), compiz-gnome (>= 2:0.8.18-9+spaced11.26.3), compiz-plugins-main, compizconfig-settings-manager, libcompizconfig0
+Recommends: compiz-mate, compiz-plugins-extra
+Suggests: compiz-plugins-experimental, emerald, fusion-icon
+Filename: dists/spaced/main/binary-amd64/compiz_0.8.18-9+spaced11.26.3_all.deb
+Size: 307568
+MD5sum: 047ee4d6015514df03dabf9860a1b782
+SHA1: 1d882d9b76f6cc2a4a7fd546c3fb94713b31eaf6
+SHA256: 0e44b09a8e2806f16265bf1b796946a30ee189039397cb64a1eee4d4189781c7
+SHA512: 7c598277188f881e6e650b2810ee58b7180a0635e3eb0f3b5e40b2b085a6945556d59ae9924fc9cea8aa736444ab23451f320fe79a87087635aa5e612eeb5f7e
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ This metapackage provides the components necessary for running compiz. It
+ provides the compiz core, a set of standard plugins, a window decorator using
+ the Gtk toolkit and a settings manager.
+
 Package: elogind
 Architecture: amd64
 Version: 257.13-1+spaced11.26.1
@@ -808,6 +968,31 @@ MD5sum: 988ec8e0fbd0044cea2ed0baad0d82f9
 SHA1: fb317ef83d2dfe1c8d34f9625c4fd1ab16aceab0
 SHA256: 50c61df878736f3c52a79ebee2c092cea827d10cc8562515a3e214da802a5c37
 SHA512: 1b331b75f5dba185e269c0b836ff1c314ef8768d2dd9b8461e083318dbed41716512e0c1a229a738a7093eb6def33ac31ee279d7fb574ee3f9631baf496fbadb
+Homepage: https://github.com/elogind/elogind
+Description: user, seat and session management daemon
+ elogind is a session management daemon extracted from systemd project's
+ "logind"
+
+Package: elogind
+Architecture: amd64
+Version: 257.13-1+spaced11.26.3
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 3371
+Pre-Depends: debconf
+Depends: libacl1 (>= 2.2.23), libaudit1 (>= 1:2.2.1), libc6 (>= 2.39), libcap2 (>= 1:2.10), libmount1 (>= 2.19.1), libpam0g (>= 1.1.2), libselinux1 (>= 3.1~), libudev1, libelogind0 (= 257.13-1+spaced11.26.3), default-dbus-system-bus | dbus-system-bus
+Recommends: libpam-elogind, polkitd
+Breaks: udev (<< 1:3.2.2+devuan1)
+Replaces: udev (<< 1:3.2.2+devuan1)
+Filename: dists/spaced/main/binary-amd64/elogind_257.13-1+spaced11.26.3_amd64.deb
+Size: 1005680
+MD5sum: 2bb7f060cda052372817a173b92daec6
+SHA1: d2add837f5e4ecc7ebf4e122e22fe819ed6a2ecf
+SHA256: 2b675ffe3d75d9c7fdcccae18c2c9dd5dffee11fd9176a9b8f0a039f023aaa85
+SHA512: ae4db8d4fb1fc9bc7a34b394d27c11b9760e6592aff9fdcb26d0570c74436c98d61cce374380c01bdc4f8ccf332a07f79feac023a9f9a334a8d4e670b7aea867
 Homepage: https://github.com/elogind/elogind
 Description: user, seat and session management daemon
  elogind is a session management daemon extracted from systemd project's
@@ -973,6 +1158,31 @@ Description: Compiz window decoration library
  and title bar of windows managed by Compiz. It is used by window decorators
  like gtk-window-decorator.
 
+Package: libdecoration0t64
+Architecture: amd64
+Version: 2:0.8.18-9+spaced11.26.3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 359
+Provides: libdecoration0 (= 2:0.8.18-9+spaced11.26.3)
+Depends: libc6 (>= 2.29), libx11-6, libxrender1 (>= 1:0.9.13)
+Breaks: libdecoration0 (<< 2:0.8.18-9+spaced11.26.3)
+Replaces: libdecoration0
+Filename: dists/spaced/main/binary-amd64/libdecoration0t64_0.8.18-9+spaced11.26.3_amd64.deb
+Size: 321632
+MD5sum: b5bd2344928f4f266018b3eb26db7d9d
+SHA1: 391951ef3ae2375cfeca68ffeef6fa1f84458acf
+SHA256: 02d238e15eea9b232d107fe7bf877edb41959827ef74a4d4cf336e4f1ebf5783
+SHA512: abd30fe7e8174eabadc2a72b2cb7e2136457c8e76ebde718cde502f74289661c8bfb5c3ef4f8153d843363434d600a9dc7f310e5949a5e0d821a427f7169e56d
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: Compiz window decoration library
+ The window decoration library is responsible for drawing the window borders
+ and title bar of windows managed by Compiz. It is used by window decorators
+ like gtk-window-decorator.
+
 Package: libelogind-compat
 Architecture: amd64
 Version: 257.13-1+spaced11.26.1
@@ -1029,6 +1239,34 @@ Description: user, seat and session management library compatibility
  to work with libelogind0. For full details of the compatibility see
  README.Debian.
 
+Package: libelogind-compat
+Architecture: amd64
+Version: 257.13-1+spaced11.26.3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: elogind
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 17
+Provides: libsystemd0 (= 257.13)
+Depends: libelogind0
+Conflicts: libsystemd0
+Breaks: libelogind0 (<< 246.10-4~)
+Replaces: libsystemd0
+Filename: dists/spaced/main/binary-amd64/libelogind-compat_257.13-1+spaced11.26.3_amd64.deb
+Size: 5344
+MD5sum: ab0130d2fe2627bb8477dd1ea8c4cfcc
+SHA1: 406ab940e36d351529bce7e47b7b57a876483d15
+SHA256: cbff39d32664535d67f4b5f78b9e24eb8c2f1d7e3d3d4cb74d30fedb9117c29b
+SHA512: 4bf622aee8ae14ba8adf0eadd034b8ba5742ca8b131725ae45ed0c16be2d6c976c539f86e5c86705308acd9e82962062ab731fcbc39b8f4b844213362a3e471b
+Homepage: https://github.com/elogind/elogind
+Description: user, seat and session management library compatibility
+ The libelogind0 library is ABI compatible with libsystemd0. This package
+ provides the necessary symlinks to allow binaries linked against libsystemd0
+ to work with libelogind0. For full details of the compatibility see
+ README.Debian.
+
 Package: libelogind0
 Architecture: amd64
 Version: 257.13-1+spaced11.26.1
@@ -1067,6 +1305,27 @@ MD5sum: cd05f6e0ba6f53e1347a5beda3edb379
 SHA1: d105f23874df004023fa1575830eba4c57054a3b
 SHA256: a4a85ccc2bb8032c3003eca69cacfc87caefd3f5f519d0bf9166d0a0cb74c5df
 SHA512: d3e5858ebcfd6e1dff9422f94e06a413d4a8241f0f44394a7eb0b980a790f22d841039b91a757768c14b79bcfb302cefb377fdd75af13b89092acbabfaf3f6fa
+Homepage: https://github.com/elogind/elogind
+Description: user, seat and session management library
+ This library provides runtime access to elogind session management.
+
+Package: libelogind0
+Architecture: amd64
+Version: 257.13-1+spaced11.26.3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: elogind
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 1145
+Depends: libc6 (>= 2.39), libcap2 (>= 1:2.10)
+Filename: dists/spaced/main/binary-amd64/libelogind0_257.13-1+spaced11.26.3_amd64.deb
+Size: 410824
+MD5sum: 76481bb9a3705320caf9509651d2e17a
+SHA1: ca6ef355b3259550c9379dc161d3c0ef1e641c73
+SHA256: ab6c73a0fd6f3c936d0e86f638c3497f0f278ccc979720ba6339d55fc909020b
+SHA512: 89c224f963519e67b2ebf64dcdb72cdfac372ab304c36472b1eaaed56ae48edb1de2ea497390d9111ed481ff9f9f8548e0a2f8aa7bbd9745ca67352f83a89cf0
 Homepage: https://github.com/elogind/elogind
 Description: user, seat and session management library
  This library provides runtime access to elogind session management.
@@ -1142,6 +1401,31 @@ MD5sum: 78daa410afd69f2a0f7faaaf2dd77a1e
 SHA1: 1badc3f2908494aa458bc6c3d98efd888c1d669b
 SHA256: 9e355752ddeed853dd7a79fb5a065eab66309cd881511f3bbe56d3f13ca63d40
 SHA512: c04d0d1aa03df4b2ccbc84ae580a265f17a58fbffa5d2e4bd918f7365d42d2eaf77f5584eca7588929328e1654d24297adb16b11a69b9ce0d2f13400537f5f27
+Homepage: https://github.com/elogind/elogind
+Description: elogind PAM module
+ Plugable Authentication Module to register a session with elogind
+
+Package: libpam-elogind
+Architecture: amd64
+Version: 257.13-1+spaced11.26.3
+Multi-Arch: same
+Priority: optional
+Section: admin
+Source: elogind
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 758
+Provides: default-logind, libpam-systemd, logind
+Depends: libc6 (>= 2.39), libcap2 (>= 1:2.10), libpam0g (>= 1.1.2), elogind (= 257.13-1+spaced11.26.3), libelogind-compat, libpam-runtime
+Conflicts: libpam-ck-connector
+Breaks: libpam-systemd
+Replaces: libpam-systemd
+Filename: dists/spaced/main/binary-amd64/libpam-elogind_257.13-1+spaced11.26.3_amd64.deb
+Size: 294720
+MD5sum: 5eda2e726b0a2612c2ce04ff00f73ecf
+SHA1: b8f24fde8c37138bb2c2cea35591517e98a751d9
+SHA256: 4ddcbe56c53f436d5d962c0c43c02e025adbae7a00e1ed9cb7146d4ea1fb65c8
+SHA512: 3796b2708444eeb7d1a5ea21a3f48568085276b8b9be8a1fd88be8ab4a8d2a1a720914584dcdcfb3083c44f7142ee054b13e6ba69e0df36a2f5e39d97e974e58
 Homepage: https://github.com/elogind/elogind
 Description: elogind PAM module
  Plugable Authentication Module to register a session with elogind
@@ -1297,28 +1581,6 @@ Commands: mate-about-me, mate-appearance-properties, mate-at-properties, mate-co
 
 Package: spaced-mate-default-settings
 Architecture: all
-Version: 11.26.1-1
-Priority: optional
-Section: x11
-Maintainer: Spaced Linux Team
-Provides: debian-mate-default-settings (= 1.26.1-3), mint-mate-default-settings, ubuntu-mate-default-settings
-Depends: accountsservice, caja-admin, dconf-gsettings-backend, fonts-roboto-unhinted, gigolo, gnome-keyring, libcanberra-gtk3-module, mozo, pulseaudio-module-bluetooth, pulseaudio-utils, timeshift, tzdata, unrar-free, wmctrl, x11-xserver-utils, xdg-user-dirs, xdg-desktop-portal, xdg-desktop-portal-gtk, zenity, spaced-themes (= 11.26.1-1), spaced-wallpapers (>= 2026.10-2)
-Conflicts: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
-Replaces: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
-Filename: dists/spaced/main/binary-amd64/spaced-mate-default-settings_11.26.1-1_all.deb
-Size: 1466132
-MD5sum: 83c751014ec0bb9ef6940b4167fc9f9d
-SHA1: d3c491b2fc9e23fab988f58a46651c88c277df4c
-SHA256: c8b344ae49906619f8805e10a1c7a052ba786448b9ef16805a00b952557207e1
-SHA512: 88ec4ba04e3d5a4992cf41c8462a7ff6ec4a1c76cf35fc81bc9899f794d0a7494bb8fe4da38e8de4289cfe4d16622a2400ba2ff2c57a77cda1f5c76fc6a16bc8
-Description: Spaced Linux desktop settings and integration
- Supplies the MATE defaults capability required by mate-session-manager and
- the maintained Spaced desktop themes, icons, utilities, panel layouts, and
- integration defaults. Upgrading this package delivers Spaced desktop fixes
- to an installed system without requiring a new ISO.
-
-Package: spaced-mate-default-settings
-Architecture: all
 Version: 11.26.1-2
 Priority: optional
 Section: x11
@@ -1361,27 +1623,27 @@ Description: Spaced Linux desktop settings and integration
  integration defaults. Upgrading this package delivers Spaced desktop fixes
  to an installed system without requiring a new ISO.
 
-Package: spaced-meta
+Package: spaced-mate-default-settings
 Architecture: all
-Version: 11.26.1-1
+Version: 11.26.3-1
 Priority: optional
-Section: metapackages
+Section: x11
 Maintainer: Spaced Linux Team
-Provides: spaced-release
-Depends: base-files, anacron, flatpak, libpam-gnome-keyring, libfuse2t64, libmarco-private2 (>= 1.26.2-6+spaced9.26.1), spaced-mate-default-settings (= 11.26.1-1), spaced-nm-focus (= 11.26.1-1), spaced-themes (= 11.26.1-1), spaced-wallpapers (>= 2026.10-2), spaced-welcome (>= 0.1.22), spaced-monitor (>= 0.1.9), accountsservice, amdgpu-top, atril, avahi-daemon, bluez, bluez-firmware, bluez-tools, btop, ca-certificates, cairo-dock-core, caja, caja-admin, caja-open-terminal, caja-share, chrony, compiz, compiz-mate, compiz-plugins-extra, compiz-plugins-main, compizconfig-settings-manager, console-setup, cups, cups-client, cups-filters, cups-ipp-utils, curl, dbus-x11, dconf-gsettings-backend, devuan-keyring, dkms, dosfstools, efibootmgr, elogind, engrampa, eom, fastfetch, firmware-amd-graphics, firmware-atheros, firmware-brcm80211, firmware-intel-graphics, firmware-intel-misc, firmware-intel-sound, firmware-iwlwifi, firmware-mediatek, firmware-misc-nonfree, firmware-nvidia-graphics, firmware-realtek, firmware-sof-signed, fonts-dejavu-core, fonts-roboto-unhinted, gdebi, gdebi-core, gigolo, gir1.2-gtk-3.0, git, gnome-keyring, grub-efi-amd64-bin, grub-pc-bin, gvfs-backends, htop, iw, libcanberra-gtk3-module, libelogind-compat, libgl1-mesa-dri, libglib2.0-bin, libnss-mdns, libpam-elogind, lightdm, lightdm-gtk-greeter, linux-headers-amd64, linux-image-amd64, locales, mate-applet-brisk-menu, mate-calc, mate-control-center, mate-desktop, mate-media, mate-menus, mate-notification-daemon, mate-panel, mate-polkit, mate-power-manager, mate-screensaver, mate-session-manager, mate-settings-daemon, mate-terminal, mate-user-guide, mate-utils, mesa-utils, mesa-vulkan-drivers, mintstick, mozo, network-manager, network-manager-applet, nm-connection-editor, nvtop, openssh-client, os-prober, papirus-icon-theme, pciutils, pkexec, pluma, polkitd, pulseaudio, pulseaudio-module-bluetooth, pulseaudio-utils, python3, python3-caja, python3-gi, python3-packaging, python3-psutil, python3-xdg, rfkill, rsync, samba, smbclient, sudo, system-config-printer, sysvinit-core, timeshift, tzdata, unrar-free, usbmuxd, usbutils, util-linux, util-linux-extra, wget, wireless-regdb, wmctrl, wpasupplicant, wsdd, x11-utils, x11-xkb-utils, x11-xserver-utils, xbase-clients, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-user-dirs, xdg-utils, xdotool, xserver-xorg-input-libinput, xserver-xorg-video-all, xserver-xorg-video-amdgpu, xserver-xorg-video-ati, xserver-xorg-video-fbdev, xserver-xorg-video-intel, xserver-xorg-video-nouveau, xserver-xorg-video-radeon, xserver-xorg-video-vesa, xvfb, yelp, zenity, zstd
-Breaks: base-files (<< 13)
-Replaces: base-files (<< 13)
-Filename: dists/spaced/main/binary-amd64/spaced-meta_11.26.1-1_all.deb
-Size: 3848
-MD5sum: 26d7d104efa04963ff3d5fc62a74953c
-SHA1: 8393824429d14f272e7d5e5fd0996fc73bca3626
-SHA256: 4ce4297b8d0debacd8762f9891ef7a8a79e81c2aebdaf1d883b2082bafb648e8
-SHA512: fab8e5499d5f02adcd1a29ae09a5dcbb19bef5989ca71abdcdd22b50252c9709f083512acb4e076ee7b113681391d1c32a1a6c25f590997c7e2f805ae2145afb
-Description: Spaced Linux release version tracking
- Tracks the Spaced Linux release version and independently maintained Welcome
- package so that in-place OS updates deliver the complete desktop. The
- installed version is written to /etc/os-release, and upgrading this package
- upgrades the reported Spaced Linux version to match the release.
+Provides: debian-mate-default-settings (= 1.26.1-3), mint-mate-default-settings, ubuntu-mate-default-settings
+Depends: accountsservice, caja-admin, dconf-gsettings-backend, fonts-roboto-unhinted, gigolo, gnome-keyring, libcanberra-gtk3-module, mozo, pulseaudio-module-bluetooth, pulseaudio-utils, timeshift, tzdata, unrar-free, wmctrl, x11-xserver-utils, xdg-user-dirs, xdg-desktop-portal, xdg-desktop-portal-gtk, zenity, spaced-themes (= 11.26.3-1), spaced-wallpapers (>= 2026.10-2)
+Conflicts: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
+Replaces: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
+Filename: dists/spaced/main/binary-amd64/spaced-mate-default-settings_11.26.3-1_all.deb
+Size: 1470108
+MD5sum: 5aff26bbde8482e19755c93dd85e2283
+SHA1: 7016dceac2b4c85ed3f281aeb80952fe7c7b45fd
+SHA256: 43c8dda1a81b3c0fa04e939856a2ad14040a819bded939658feb25e34a0277ae
+SHA512: 0b9220fe8ec7610bb61cd610277b919b6c2bb911ca5ba3ae7fa32e6a37fd8c8d763bc8fa801671a98eed66060e38340deb710ca3cbb23f3858374ae204f850bf
+Description: Spaced Linux desktop settings and integration
+ Supplies the MATE defaults capability required by mate-session-manager and
+ the maintained Spaced desktop themes, icons, utilities, panel layouts, and
+ integration defaults. Upgrading this package delivers Spaced desktop fixes
+ to an installed system without requiring a new ISO.
 
 Package: spaced-meta
 Architecture: all
@@ -1427,6 +1689,48 @@ Description: Spaced Linux release version tracking
  installed version is written to /etc/os-release, and upgrading this package
  upgrades the reported Spaced Linux version to match the release.
 
+Package: spaced-meta
+Architecture: all
+Version: 11.26.3-1
+Priority: optional
+Section: metapackages
+Maintainer: Spaced Linux Team
+Provides: spaced-release
+Depends: base-files, anacron, flatpak, libpam-gnome-keyring, libfuse2t64, libmarco-private2 (>= 1.26.2-6+spaced9.26.1), spaced-mate-default-settings (= 11.26.3-1), spaced-nm-focus (= 11.26.3-1), spaced-themes (= 11.26.3-1), spaced-wallpapers (>= 2026.10-2), spaced-welcome (>= 0.1.23), spaced-monitor (>= 0.1.10), accountsservice, amdgpu-top, atril, avahi-daemon, bluez, bluez-firmware, bluez-tools, btop, ca-certificates, cairo-dock-core, caja, caja-admin, caja-open-terminal, caja-share, chrony, compiz, compiz-mate, compiz-plugins-extra, compiz-plugins-main, compizconfig-settings-manager, console-setup, cups, cups-client, cups-filters, cups-ipp-utils, curl, dbus-x11, dconf-gsettings-backend, devuan-keyring, dkms, dosfstools, efibootmgr, elogind, engrampa, eom, fastfetch, firmware-amd-graphics, firmware-atheros, firmware-brcm80211, firmware-intel-graphics, firmware-intel-misc, firmware-intel-sound, firmware-iwlwifi, firmware-mediatek, firmware-misc-nonfree, firmware-nvidia-graphics, firmware-realtek, firmware-sof-signed, fonts-dejavu-core, fonts-roboto-unhinted, gdebi, gdebi-core, gigolo, gir1.2-gtk-3.0, git, gnome-keyring, grub-efi-amd64-bin, grub-pc-bin, gvfs-backends, htop, iw, libcanberra-gtk3-module, libelogind-compat, libgl1-mesa-dri, libglib2.0-bin, libnss-mdns, libpam-elogind, lightdm, lightdm-gtk-greeter, linux-headers-amd64, linux-image-amd64, locales, mate-applet-brisk-menu, mate-calc, mate-control-center, mate-desktop, mate-media, mate-menus, mate-notification-daemon, mate-panel, mate-polkit, mate-power-manager, mate-screensaver, mate-session-manager, mate-settings-daemon, mate-terminal, mate-user-guide, mate-utils, mesa-utils, mesa-vulkan-drivers, mintstick, mozo, network-manager, network-manager-applet, nm-connection-editor, nvtop, openssh-client, os-prober, papirus-icon-theme, pciutils, pkexec, pluma, polkitd, pulseaudio, pulseaudio-module-bluetooth, pulseaudio-utils, python3, python3-caja, python3-gi, python3-packaging, python3-psutil, python3-xdg, rfkill, rsync, samba, smbclient, sudo, system-config-printer, sysvinit-core, timeshift, tzdata, unrar-free, usbmuxd, usbutils, util-linux, util-linux-extra, wget, wireless-regdb, wmctrl, wpasupplicant, wsdd, x11-utils, x11-xkb-utils, x11-xserver-utils, xbase-clients, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-user-dirs, xdg-utils, xdotool, xserver-xorg-input-libinput, xserver-xorg-video-all, xserver-xorg-video-amdgpu, xserver-xorg-video-ati, xserver-xorg-video-fbdev, xserver-xorg-video-intel, xserver-xorg-video-nouveau, xserver-xorg-video-radeon, xserver-xorg-video-vesa, xvfb, yelp, zenity, zstd
+Breaks: base-files (<< 13)
+Replaces: base-files (<< 13)
+Filename: dists/spaced/main/binary-amd64/spaced-meta_11.26.3-1_all.deb
+Size: 3844
+MD5sum: 7d836885dcda39457ecdfb59b7af0b33
+SHA1: 49076777079c0a60928a592aef15f5a680c0cd14
+SHA256: 4d3612c28826c66547287badee9ea55acf01752d143c3afc6122b5f8cbb4d89f
+SHA512: f8c4dc70f25835e1e28609edd4f222f2265baa556522e91291431a8fd67ebdbbeacce7bebe7b61b462f85b4318ae933b20be468ab37e90dd32a72392033c4d2c
+Description: Spaced Linux release version tracking
+ Tracks the Spaced Linux release version and independently maintained Welcome
+ package so that in-place OS updates deliver the complete desktop. The
+ installed version is written to /etc/os-release, and upgrading this package
+ upgrades the reported Spaced Linux version to match the release.
+
+Package: spaced-monitor
+Architecture: all
+Version: 0.1.10
+Priority: optional
+Section: utils
+Maintainer: Spaced Linux Team
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-cairo, python3-psutil
+Recommends: iproute2
+Filename: dists/spaced/main/binary-amd64/spaced-monitor_0.1.10_all.deb
+Size: 65976
+MD5sum: 814ed32ceb5791ba9707e02b5a7c62a5
+SHA1: 81125a06011aa005757fa2aacba8358842dd75cc
+SHA256: 08fb7fd2910a0f2c8ba19e5b8d003e69b2178837e385c974f96874577b97d5eb
+SHA512: 1ad53f811aca6ab783400db31403e43c890a135919a57e402ecb8efef82f362dc67003fec266e1fa6f50a65b213901801cdf2426b08a1713bf446839ecf8029f
+Homepage: https://github.com/crhy/spacedmonitor
+Description: See what your computer is doing
+ A system monitor for Spaced Linux: CPU, GPU, memory and GPU-memory
+ gauges, temperature graphs, disk and network activity, and the programs
+ using them, in one easy-to-read GTK 3 window. No systemd.
+
 Package: spaced-monitor
 Architecture: all
 Version: 0.1.8
@@ -1469,24 +1773,6 @@ Description: See what your computer is doing
 
 Package: spaced-nm-focus
 Architecture: amd64
-Version: 11.26.1-1
-Priority: optional
-Section: x11
-Maintainer: Spaced Linux Team
-Depends: libc6, libgtk-3-0t64, network-manager-applet
-Filename: dists/spaced/main/binary-amd64/spaced-nm-focus_11.26.1-1_amd64.deb
-Size: 2948
-MD5sum: ea78becdd699d3ec479dd5dc863897bd
-SHA1: ffb4cfa04d2cee76a055bae418ce12b243c6e5ac
-SHA256: 25fbb638b728d7e87e7193f9d003e4373c5daf8a420dcfd88b4f4552c893d876
-SHA512: 8e6378727ccb56e69237b4e8b748da49712e050f474df5dabc1a48403f7ccd62e0bf8e09849e778c651b1b334b04c54a67d328c5670333465987350dd6f073e2
-Description: Focus the password field in nm-applet's Wi-Fi dialogs
- A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
- password field when a Wi-Fi network asks for one. libnma 1.10 no longer
- focuses that field itself.
-
-Package: spaced-nm-focus
-Architecture: amd64
 Version: 11.26.1-2
 Priority: optional
 Section: x11
@@ -1521,24 +1807,23 @@ Description: Focus the password field in nm-applet's Wi-Fi dialogs
  password field when a Wi-Fi network asks for one. libnma 1.10 no longer
  focuses that field itself.
 
-Package: spaced-themes
-Architecture: all
-Version: 11.26.1-1
+Package: spaced-nm-focus
+Architecture: amd64
+Version: 11.26.3-1
 Priority: optional
 Section: x11
 Maintainer: Spaced Linux Team
-Breaks: spaced-mate-default-settings (<< 9.26.3-1)
-Replaces: spaced-mate-default-settings (<< 9.26.3-1)
-Filename: dists/spaced/main/binary-amd64/spaced-themes_11.26.1-1_all.deb
-Size: 3514316
-MD5sum: 2aef35f044db72f74b8f1894854e049e
-SHA1: c97a55259c1c4486b505c22934e8e73b75a3d8ee
-SHA256: ce400e30af89387b064717b0b0fd3f8af8ff9bb83f6e01ec95a2ddb3efe16724
-SHA512: 0eedb651de2cfe6c2f81a05333cc8e94299cffba1bed429a9972b069819de5827d389c01f7f640bf1a695ddb98b42bf359b7c252a0adc4fcea4fbfe1224be2fe
-Description: Spaced Linux MATE themes, icons, and boot artwork
- Supplies the selectable Spaced GTK/Metacity themes, icon themes including
- the Brisk start-here mark, the theme registry, and the GRUB theme.
- Upgrading this package refreshes the compiled icon caches.
+Depends: libc6, libgtk-3-0t64, network-manager-applet
+Filename: dists/spaced/main/binary-amd64/spaced-nm-focus_11.26.3-1_amd64.deb
+Size: 2944
+MD5sum: bf261174d008afd789a44cc077f36e0a
+SHA1: 6d10b25358e46f49b70fd58625af33c0a3f2b9c0
+SHA256: 3fc41083274938e90372e09c110f255013ac42c256e08b2321a90258d4ff13bc
+SHA512: 0fe0590f2791e9a3fd174d1cfa1629228dacd9080f8e7ddaa203c0f67267a5f8478935c4718cf66461bf4caa5c5d9f714245dc0b038b5c267513c3ddcca58c82
+Description: Focus the password field in nm-applet's Wi-Fi dialogs
+ A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
+ password field when a Wi-Fi network asks for one. libnma 1.10 no longer
+ focuses that field itself.
 
 Package: spaced-themes
 Architecture: all
@@ -1573,6 +1858,25 @@ MD5sum: 981045946394d6c4d4e7a579865c1889
 SHA1: 69ab6bfddde377aff176c29c2080d352d8a032cf
 SHA256: 9a5cc18269e3ce2658e9794136c7eafce0a2fbc9efa55c5aaa5b0a8c727c9678
 SHA512: 79edd557f3b72a3f48c2b209419a83b77aa8ceeaa00d6ffb0fa6d0078368147549a3d639bb06a0cfd981ac0eae9a0da8fe74a25bf5463399dc53e12148e26bad
+Description: Spaced Linux MATE themes, icons, and boot artwork
+ Supplies the selectable Spaced GTK/Metacity themes, icon themes including
+ the Brisk start-here mark, the theme registry, and the GRUB theme.
+ Upgrading this package refreshes the compiled icon caches.
+
+Package: spaced-themes
+Architecture: all
+Version: 11.26.3-1
+Priority: optional
+Section: x11
+Maintainer: Spaced Linux Team
+Breaks: spaced-mate-default-settings (<< 9.26.3-1)
+Replaces: spaced-mate-default-settings (<< 9.26.3-1)
+Filename: dists/spaced/main/binary-amd64/spaced-themes_11.26.3-1_all.deb
+Size: 3514480
+MD5sum: 61be6c009cb1542460d90751ab665bc3
+SHA1: c9dfb0960dbe3c999f96342326a84bc1ccbf6dd9
+SHA256: 4dea8f89765b7051f99052e10981acba44901c7cc18b51c0710fe382a033137d
+SHA512: 8c4530d724f61224cb3a10ea8c6fb98df1fed78bd9aa5c39931d39e09690966a38ced3f1c8a16fd105d0cb21e6245a8512f1029d3ee83ca16c387224ddd1a062
 Description: Spaced Linux MATE themes, icons, and boot artwork
  Supplies the selectable Spaced GTK/Metacity themes, icon themes including
  the Brisk start-here mark, the theme registry, and the GRUB theme.
@@ -1650,6 +1954,26 @@ MD5sum: 7746b047d3ca0fd3d6ddb389d792d746
 SHA1: c2dc23786b86d7c2127f9d4d65cf6c4a960fb2e7
 SHA256: 9039bd1ef659e70f8f7bb7ae64c4e83e13df53a907de6ea16bf3bf24767461a8
 SHA512: 0763b5f0de67736d4a5502b114eab03fbb67b3e3d93407fe20e5793d1288dc2f1e577e07ef3faaaa4979356a1418068a609ea30fba283e408b48c17d1297cf18
+Homepage: https://github.com/crhy/spacedwelcome
+Description: first-run application installer for Spaced Linux
+ Shows a source-aware application list on first login, installs SpacedBazaar,
+ and installs curated Flatpaks from Flathub and the signed
+ Spaced GitHub Flatpak repository.
+
+Package: spaced-welcome
+Architecture: all
+Version: 0.1.23
+Priority: optional
+Section: x11
+Maintainer: Spaced Linux Team <noreply@spacedlinux.com>
+Depends: ca-certificates, flatpak, gir1.2-gtk-3.0, python3 (>= 3.11), python3-gi, xdg-utils
+Recommends: spaced-meta
+Filename: dists/spaced/main/binary-amd64/spaced-welcome_0.1.23_all.deb
+Size: 483968
+MD5sum: 73b773dd72d92c38d3ef79fcac15682a
+SHA1: 0fa8430b4b1beea8fedacf2d3df11b6ec6abd28b
+SHA256: adc1f0be385fa0211a8db24c13e3e413000e24a85dfdaef91356895ad776b5cd
+SHA512: b6299766e404d9d31b659cc75bca95fd75a47adcf16f9a4b6274b95288bb35c5997320e99311d0a85b5c2fe75a29e2002136f01545b99dd72d2dfbe8663d8e69
 Homepage: https://github.com/crhy/spacedwelcome
 Description: first-run application installer for Spaced Linux
  Shows a source-aware application list on first login, installs SpacedBazaar,

@@ -4,44 +4,44 @@ Hash: SHA256
 Architectures: amd64
 Codename: spaced
 Components: main
-Date: Sat, 14 Nov 2026 23:14:48 +0000
+Date: Sat, 21 Nov 2026 18:57:44 +0000
 Label: Spaced Linux apt repository
 Origin: Spaced Linux
 Suite: spaced
-Valid-Until: Thu, 13 May 2027 23:14:48 +0000
+Valid-Until: Thu, 20 May 2027 18:57:44 +0000
 MD5Sum:
- c734676621bc22cc0abbf3c25fcea932           108733 main/binary-amd64/Packages
- acd4abd327349ecbbdd6e80c737cbfc7            27122 main/binary-amd64/Packages.gz
- 0183f11f5764146ea624a599c85f796c            44190 main/source/Sources
- 57c15bd1481f7035867923079a9c6fb8            10603 main/source/Sources.gz
+ 1babab0b4bb59612fc31f1a37868379a           124453 main/binary-amd64/Packages
+ 9cd31238d36ce100ffda2db56c122858            29898 main/binary-amd64/Packages.gz
+ b18c5d5318ca2dbe2332bd6f00c7a984            51741 main/source/Sources
+ c2452a96b90354a5382790c2cb219352            11780 main/source/Sources.gz
 SHA1:
- 553e291388e8ad8d8a675c02feea8fb76fc02573           108733 main/binary-amd64/Packages
- a09cc2b5bba67a41e00e475659de9f74fbef6fcb            27122 main/binary-amd64/Packages.gz
- 9c964a7c8fa5db4943772a204aa82525a57d7bd5            44190 main/source/Sources
- a750b6413bbbc528da9b90634cd29c481e360b6b            10603 main/source/Sources.gz
+ e005785b34636ebefec35fb39fda07bba965d9a4           124453 main/binary-amd64/Packages
+ 19b27ce249d775a280bb7c6c4792b982783b52bb            29898 main/binary-amd64/Packages.gz
+ 45744ed058289e9daf077546e89a605f8f7b653e            51741 main/source/Sources
+ 461b77c9af9b42ca16f25c5a6c69bc0a9b2756af            11780 main/source/Sources.gz
 SHA256:
- 18c8aacd290b88cf8663308bb679e2bd2912d437c67c3355ba3bbfd894416227           108733 main/binary-amd64/Packages
- be271abcc3e9ee6de65090b9f4adc991a108cddce2adc9588ad5a15420355f8a            27122 main/binary-amd64/Packages.gz
- 3b5a691f538c4e4b06063bba8602296caaa5ade4590fe2fc958e8f277487da26            44190 main/source/Sources
- 80fb3bac1bebf67e60b9b2fafc422885c53b38b93e37f8b5026689b6b8df959f            10603 main/source/Sources.gz
+ 27ff89e6088cd34093fdfbda94b7aa6826598bf30bd3a461884512d325fced26           124453 main/binary-amd64/Packages
+ 1fd6ea262e641732da42a529f804c2f22fe0fa11d5cc558a7123f638b780e305            29898 main/binary-amd64/Packages.gz
+ 880d1b23b39d707d663a68e288d2e44bf437e3afccba2d664a56c3141e5d521c            51741 main/source/Sources
+ 319abb98d1fd3acba59d56e5d083e4470ab16c2ad05b7cbabec9f059816ea3a1            11780 main/source/Sources.gz
 SHA512:
- 3eb67351dd48677f68f65b8b3c3fa15ce7c4aae4a1b5c558d2475c8014726bfc69dc9da099c65d4e304d1f5c4295c220dfbd8068f4a718d8e56b2ba63f0d2e85           108733 main/binary-amd64/Packages
- 4b808a21ec99a1769218277314ab1ce3bfa1c984db1b18f57707a1001bf05bdc18ebbe2419fe2dc8f7820934dfba93905bb5b7d0313252bfb737fdd2807b0c03            27122 main/binary-amd64/Packages.gz
- b77efd67c72a5144aa140cf803f49912fd98764dae476491f3e3137a597faf0db3b5dba66de5895347153b1cd2e0a1d8f2ed50f9ccd2dead40c4028d8649cbd3            44190 main/source/Sources
- 6f666a47b36561f3a47943d274e38315c655df44ad7209ac1ba44b737fc9a63a98ff2eb29d1c6fbf94a15bee352e9a0f2e67e212c20f72574ee045d568715a1a            10603 main/source/Sources.gz
+ 8393cef61670683c82cc200f72f430f347eabf995251a8c21e64791ff8933aad0f2cf4ca17e4c29e83ba40e7f310ff42e9617019577832f2e849b1a25f3880f8           124453 main/binary-amd64/Packages
+ 3ef2ff62d6a3925fdeef87afa0a66b59f68c5e87c4e33586dd58750bb00459d22bf9eb8fe62bcd1389f21c66a7eb70a29bb87d36e0dae6dfb459ac7c56ccab47            29898 main/binary-amd64/Packages.gz
+ 42524c2f588d4ce039717a9d4bc3361212a45a762ef4bc69f03ad4c52df5696c79ca9ce097e8fda784030e5b0835e9350920cd20b17fa1e7d81691c4c49f64ef            51741 main/source/Sources
+ a2cc5e9e365222b0d49820691d223f926a69bdff1fef5fd6bf335f5814389e9c29a74ea5c294b38afe8ee5e6c447e4a72602f15fd6db374562d5889f67a1c2aa            11780 main/source/Sources.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEEbBb3fC2uGdJiz9nwzAX4hVduuwUFAmr462gACgkQzAX4hVdu
-uwV6Kg/9FZWZzUx4Xz5iQyI9u124NsFqglBt2/uFbaQQMepjgGfoJo7de8wC9CbI
-SU3IJCkO6WU/v2W19dIv45vgHeEknA0wGlWc0IMnSDA8F0p+V1xwB0TVvGSaV+YW
-qYfBQIdEUoYJUpKKp4AFiBG2SFPffcHBTg5IE5bLJaprdp1kcGNpMmaUATWPyvQN
-yZyLWp2D2m23HaFvWFiZ8LhxiFnUUouAADkQAMTQfRRULu5dJV0nf9Ujq7Lk7MYG
-FgtEMM1XNWrF2EIaTTEPfI8swiwFWuWjOGJhM/+/gDzn/9QUOiA9gX19PFcs/8LK
-UcVhyVoNblQ5yt7obodTnaqrMvELEvf59c7uochB9oOanPc8QC3z1r52ZfDdhdwE
-5U+7D19TFcdZ4P3dptusVCR2Lhyv8X3Vco7SgKw/gQbQbrsIVV/nLJluv3nrsNFc
-sYtXz9MkWV2UzC+NpzJJbcrku/OCHvP0o9SJ1O/r4PTJNFE7gKeZRT2WNLNONbBC
-fMs9QPCCYAcDVhvyn2DdvvnZzTqLO4VadTT/werzu/vhToDMGE9tyXv2qWhcxF7h
-YEiA88W/6RpMnMPhpLbG53Q9F9Tx6rd3j9ccn91jisvo+z7PXyDTRk/fYiAqAhGp
-VB6a0IxlSnqPVRy6K4C5p9YLShTFhjS/m7IHZ/kRSyRTKDUFkwE=
-=8uM6
+iQIzBAEBCAAdFiEEbBb3fC2uGdJiz9nwzAX4hVduuwUFAmsB6agACgkQzAX4hVdu
+uwVyTxAAnUivuqWAqCra+bFQTWH/Gx6elVklTvjQxjlr7srKJ1IzLxABRxfoDFrc
+4UqE6wOVXFlQc4frj6Rz6U1zUcj6AfemYNLvfIm4QkDvEFLDHRqes/YBxKMg69JP
+YRPw19B9bGyqzC5u2OmqE2+PAQsjVpaoBgnAfJYO1NK4z69fr5CYQDwV0UFn8BSQ
+bgRygsjBYdmPYTZsQ6kB8yFwf1A4Csny+4J5/tlETpf5t35JZWBM9Cgf+qSSgJgm
+zUgX/Ma0cMjEhL8EFTeBVBiy8z/D64CYsyB+ncRdCg7Y1xNnaXTQbTHzypWAINgw
+gN++C9PGj0WZVj49+z3oBWY4wS8USa1kQ7X6OJ+uoSL9rlJu6sGiZQlE40KyPH7S
+7OI78oiAFiikrCLArjq/J0MCsOskRKoA1liEqDvLMzbLvjGf7bpq9eOPXsjQne+m
+93sz6zyPnyYcokhAY0qiuKZq05vYHWVcryHv6fo782lr6KGm2VRdwFVqIn0wQDJ5
+ul1pAk1vsDSIO2jKL1eb3zNX4ivhtNyQR2YOM0cjBzstm3A/qWna8D+1je3Qiws+
+om52EZK639bdQ+8A0dwWDxOEH5XaK3Ura09n7XSVa8CQGULqNZ6TUsCh6/mz6Ac7
+osAfN5smc61Z419FXed/tiP5Dr2dPNKUJNRYWRRRUZShZY4HcUQ=
+=0Vqi
 -----END PGP SIGNATURE-----
