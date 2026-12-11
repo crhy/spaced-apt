@@ -515,6 +515,44 @@ Package: compiz
 Format: 3.0 (quilt)
 Binary: compiz, compiz-core, compiz-dev, compiz-gnome, compiz-mate, compiz-plugins, libdecoration0t64, libdecoration0-dev
 Architecture: any all
+Version: 2:0.8.18-9+spaced12.26.1
+Maintainer: Hypra Team <bugs@hypra.fr>
+Uploaders: Samuel Thibault <sthibault@debian.org>
+Standards-Version: 4.6.2
+Build-Depends: dpkg-dev (>= 1.22.5), debhelper-compat (= 13), intltool, libcairo2-dev, libglib2.0-dev, libdbus-1-dev, libdbus-glib-1-dev, libfuse3-dev [linux-any kfreebsd-any], libgl-dev, libglu1-mesa-dev, libgtk-3-dev, libice-dev, libmarco-dev, libmate-desktop-dev, libpango1.0-dev, libpng-dev, libjpeg-dev, librsvg2-dev, libsm-dev, libstartup-notification0-dev, libwnck-3-dev, libxcomposite-dev, libxcursor-dev, libxdamage-dev, libxfixes-dev, libxinerama-dev, libxi-dev, libxml2-dev, libxrandr-dev, libxrender-dev, libxslt1-dev, x11proto-gl-dev, xsltproc
+Homepage: https://gitlab.com/compiz/compiz-core
+Vcs-Browser: https://salsa.debian.org/compiz-team/compiz-reloaded
+Vcs-Git: https://salsa.debian.org/compiz-team/compiz-reloaded.git
+Package-List:
+ compiz deb x11 optional arch=all
+ compiz-core deb x11 optional arch=any
+ compiz-dev deb x11 optional arch=any
+ compiz-gnome deb x11 optional arch=any
+ compiz-mate deb x11 optional arch=any
+ compiz-plugins deb x11 optional arch=any
+ libdecoration0-dev deb libdevel optional arch=any
+ libdecoration0t64 deb libs optional arch=any
+Files:
+ 44b8acc0719eb9daa9b6857a3ef42f93 1984 compiz_0.8.18-9+spaced12.26.1.dsc
+ 3b2ca47b08cefe2e5acc3242e350a8b8 1238908 compiz_0.8.18.orig.tar.xz
+ 7ac7e5130acc9581fe2bfa3fa910aa84 25392 compiz_0.8.18-9+spaced12.26.1.debian.tar.xz
+Checksums-Sha1:
+ 67673ce409098dc19968e70d07593b1cd885b163 1984 compiz_0.8.18-9+spaced12.26.1.dsc
+ 402bcea9cf525a1aef0c0e7c73798071d9080870 1238908 compiz_0.8.18.orig.tar.xz
+ 2f4a8dfdb8d13d7654e4f6b5831b634946e6cfff 25392 compiz_0.8.18-9+spaced12.26.1.debian.tar.xz
+Checksums-Sha256:
+ 5d905e13d0dbb3136254771727b91cf9e8b1b811c2ca98cd82ce69fbacc87446 1984 compiz_0.8.18-9+spaced12.26.1.dsc
+ b72744cc1ecef8bfa55d5994c7409e5178e34250b0f9f48fe0218184529a147f 1238908 compiz_0.8.18.orig.tar.xz
+ e393fece0c66b1e1cc6188ed8482726f6cfc1abda46b5e497a054bb975c9d340 25392 compiz_0.8.18-9+spaced12.26.1.debian.tar.xz
+Checksums-Sha512:
+ fc408ebf343b9b6f6011276f738245af9e6017996006a3f3a7b61c48db82626791ef684747b8e4ef0a75da4b4f693157dae44d99527aebb9bcc8ef0880f3e633 1984 compiz_0.8.18-9+spaced12.26.1.dsc
+ 6b827e5ecaae5dd7ecccbe7e12f1efbbbbb448a8ed276a03a537e2b2883435e92baf10e598d758212f7bfc8c50e29c5c96723bc1fdbbae9d8584a0ae13f2bb09 1238908 compiz_0.8.18.orig.tar.xz
+ 8593be6b3aee793cdfaafc868bb2b531ec32876792a9cd3682d2552ba001715e398cfe9c0d5ffccfb188dfd62738cdf555a032c46885f4b81f2ba4081eb8c648 25392 compiz_0.8.18-9+spaced12.26.1.debian.tar.xz
+
+Package: compiz
+Format: 3.0 (quilt)
+Binary: compiz, compiz-core, compiz-dev, compiz-gnome, compiz-mate, compiz-plugins, libdecoration0t64, libdecoration0-dev
+Architecture: any all
 Version: 2:0.8.18-9+spaced12.26
 Maintainer: Hypra Team <bugs@hypra.fr>
 Uploaders: Samuel Thibault <sthibault@debian.org>
@@ -696,6 +734,43 @@ Checksums-Sha512:
  f2d24facd488f6d4aed3e7058721d835f1d80dbe1533164b9c1365e8025a1897a35921aa0ffcc848db1e98bd6f3f8a9ba9d26d9453bff8be64e949e0e035bed1 1662 elogind_257.13-1+spaced11.26.4.dsc
  65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
  33d0209ef69e72f8f48163b8e0b10d454eff646fbf866e4262f63b762f6ff4178550cc1c9f0b18c7ff1062375b50c13350671d8e99a269b97f80c24de8581ba9 12028 elogind_257.13-1+spaced11.26.4.debian.tar.xz
+
+Package: elogind
+Format: 3.0 (quilt)
+Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
+Architecture: linux-any all
+Version: 257.13-1+spaced12.26.1
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Standards-Version: 4.7.3
+Build-Depends: debhelper-compat (= 13), dh-exec (>= 0.3), pkgconf, docbook-xsl, meson, gperf (>= 3.1), gtk-doc-tools, python3-jinja2, python3-lxml, libcap-dev, libudev-dev, libpam0g-dev (>= 1.1.2), libacl1-dev, libselinux-dev, libmount-dev, libglib2.0-dev <!nocheck>
+Homepage: https://github.com/elogind/elogind
+Vcs-Browser: https://git.devuan.org/devuan/elogind/tree/devuan
+Vcs-Git: https://git.devuan.org/devuan/elogind.git -b devuan
+Package-List:
+ dummy-logind deb admin optional arch=all
+ elogind deb admin optional arch=linux-any
+ libelogind-compat deb libs optional arch=linux-any
+ libelogind-dev deb libdevel optional arch=linux-any
+ libelogind-dev-doc deb doc optional arch=all
+ libelogind0 deb libs optional arch=linux-any
+ libpam-elogind deb admin optional arch=linux-any
+Files:
+ 7c1deb62cf32a53ba28509ee2cc35fca 1662 elogind_257.13-1+spaced12.26.1.dsc
+ d9a0f3abb5a844c718de132204412a23 2636358 elogind_257.13.orig.tar.gz
+ 02800496e979d8f2c3f803280f29bb7d 12032 elogind_257.13-1+spaced12.26.1.debian.tar.xz
+Checksums-Sha1:
+ ca6a4b6b5b36e4a8444709b2e743312bb739b05a 1662 elogind_257.13-1+spaced12.26.1.dsc
+ 5e5817d62eb821a230ca3d276525ffab2dcfa5d3 2636358 elogind_257.13.orig.tar.gz
+ 9a35ba994a64945501661ce8f8c4e9df83e9a92f 12032 elogind_257.13-1+spaced12.26.1.debian.tar.xz
+Checksums-Sha256:
+ 8fc66bcd2bd33c999da534bdbfd249001a0ec9883bf3fd1ff7dab7bc03df4c5a 1662 elogind_257.13-1+spaced12.26.1.dsc
+ 075db32e8997bc88cd74f9e06590edb860b94c734434f2699fa258f6ab72d097 2636358 elogind_257.13.orig.tar.gz
+ 337a06c10e4c6c9af085e576e6b97a80fbc33d1f45edb4ab0092a74e4b1d9cdb 12032 elogind_257.13-1+spaced12.26.1.debian.tar.xz
+Checksums-Sha512:
+ 12f8c2eca458ae9d26584f35a4164c79d7b3db1ac1e95daa21a403409dcbcffa15a93e8a01443c749e3a048d4729fe4348b5ceb14d77ed03de4ad2ecd7c21e31 1662 elogind_257.13-1+spaced12.26.1.dsc
+ 65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
+ 59f14052f1d676857304d9f2c1d0a0c6d4b7adba8158579830d64aca0f4eab567eb006a57bbc40f8cf228db92ee2c10942294bc9d76ec5d5a30c72094f97ce55 12032 elogind_257.13-1+spaced12.26.1.debian.tar.xz
 
 Package: elogind
 Format: 3.0 (quilt)
