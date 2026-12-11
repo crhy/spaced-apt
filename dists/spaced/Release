@@ -1,28 +1,28 @@
 Architectures: amd64
 Codename: spaced
 Components: main
-Date: Thu, 03 Dec 2026 22:01:14 +0000
+Date: Thu, 10 Dec 2026 23:10:27 +0000
 Label: Spaced Linux apt repository
 Origin: Spaced Linux
 Suite: spaced
-Valid-Until: Tue, 01 Jun 2027 22:01:14 +0000
+Valid-Until: Tue, 08 Jun 2027 23:10:27 +0000
 MD5Sum:
- f74c107ab7c632f7b9ed69db265f2ac2           121202 main/binary-amd64/Packages
- 154496e39cf75a7163d466b72fd71bf1            29021 main/binary-amd64/Packages.gz
- b6ba92933866cd5d47ee0ef551b24639            54201 main/source/Sources
- d44a9aa4ef6c658def4a2dac6e3f4774            12174 main/source/Sources.gz
+ 955506c4b77b033e989818a4152f31f1           151791 main/binary-amd64/Packages
+ 5d2da49583ddd1e8a1e3f5809ae06923            33825 main/binary-amd64/Packages.gz
+ f4aa359ac09e8ee704269dc191db148b            76226 main/source/Sources
+ 92f229a7fb2da7442e690902559e570f            15758 main/source/Sources.gz
 SHA1:
- 46656cb2c18c204e26c836ec9fefa406b07101e2           121202 main/binary-amd64/Packages
- 205a4603a5c47446278b7b7e09c1193b6c4a26d4            29021 main/binary-amd64/Packages.gz
- 4438acdac8bb60f20b5de025f41a9151540e2ae6            54201 main/source/Sources
- 45790a744ffc1d2a4fb15666b92c3ad011170c52            12174 main/source/Sources.gz
+ 1ea20272875d458c30ce9735028156734dbb1dc2           151791 main/binary-amd64/Packages
+ cbcb63920c2ac4afa83fd1eaeeb29991ab968ebf            33825 main/binary-amd64/Packages.gz
+ bb233632d06059e49fc5404002ecc417704b77c2            76226 main/source/Sources
+ bee3fc320b4bb57a99e973b641cdf90d83feb626            15758 main/source/Sources.gz
 SHA256:
- da0ca8c670a0b78d696ea354793d1006673c8a6d8d0fa5c7c2de41025c1ef07c           121202 main/binary-amd64/Packages
- 10a2b11d1d26b24e7b52beb23471d291027bc67b88739ea62b20408d5607e898            29021 main/binary-amd64/Packages.gz
- afc6429bdf58ff787475fc863abc5335f67d16c85dac725f411d04fd0c3e406d            54201 main/source/Sources
- 1a832b1f245992b47c262f6e8b0b1457cb5e7187981d1246d2dffe9d818e52ab            12174 main/source/Sources.gz
+ d0de9c39b0e94a8d11d0f227c55a3a0da6c48495413f39817b9aec8b7118492d           151791 main/binary-amd64/Packages
+ 28eb8bd0718bd2fcb47ccee48eabd0ff085697746159dd8669dbf8a0bf12570d            33825 main/binary-amd64/Packages.gz
+ f716585f76a9b69fef8790801869a84d6d2448129a72709fb9dcd3acdc2fa4ae            76226 main/source/Sources
+ 99c04dbc5ecf9406e4727d32e5728873f54de262827e3e42672be6e678a4d88c            15758 main/source/Sources.gz
 SHA512:
- 91e933e9aaed1189b0f990643106878c4a0e050ad4230dab868b79905a1d9a6613fe9fa5535c767c568248bed409a025d769e42df067a96d56c4c8abee21b2b4           121202 main/binary-amd64/Packages
- 83e0b07dd122d12942edc6de0183025b05b3ee75f35038f5d6d969e1463fcdfdaf8489f2af87f7c0741ee10950ab70ab747d88e2e1dd6a3bb6064a634b06cf38            29021 main/binary-amd64/Packages.gz
- 556340bba6cba1e23cb87084882f72f4676dd59d05850dc864719ce2d9aead32e94bed44c26d4fd2676cbd89c69c2a3bb065aa155511f8c223354c6b17c14ab0            54201 main/source/Sources
- c39f94df5e92fcc98f8820d5a2bfc0b4110a6b34907c432d50aa15d68830aeae9b0c812624329896ed5618f3eb070865f78c9eebc785543f1e9ef4c795fedf29            12174 main/source/Sources.gz
+ af66c64d0139b4bb9df841f1953725c0dc43689a0a3290f5e048a1e1bd53b3afe392731a853647aa968d302675b7819f5544e23c76310a02ed2bc56c989ee293           151791 main/binary-amd64/Packages
+ 6750b8e3b4b514513bec32a6a21ce5aa1d8ad68914a2c68b92479f7e77a6e450f930b516d47639a2b4713025460e40527c07f82e36ade975b5d47db2b54656c7            33825 main/binary-amd64/Packages.gz
+ 6eb2546d34b14aa21ad2d5d6a77006b45c6a0aa0ed998528cd8b3385f022b1fe98a51e001b1c87033649f161d3778c83cd9ff65615a8c842eac2fc871f827984            76226 main/source/Sources
+ 83b59448a524ba09b188f656bf649442d9eaea533b193de26da5383238d5548d182bc57e95cef61967e0a4768e807e322b7ffac1cdd4964df1039d349525726d            15758 main/source/Sources.gz
