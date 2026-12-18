@@ -1446,28 +1446,6 @@ Commands: mate-about-me, mate-appearance-properties, mate-at-properties, mate-co
 
 Package: spaced-mate-default-settings
 Architecture: all
-Version: 12.26.2-3
-Priority: optional
-Section: x11
-Maintainer: Spaced Linux Team
-Provides: debian-mate-default-settings (= 1.26.1-3), mint-mate-default-settings, ubuntu-mate-default-settings
-Depends: accountsservice, caja-admin, cups-browsed, dconf-gsettings-backend, fonts-roboto-unhinted, gigolo, gnome-keyring, libcanberra-gtk3-module, mozo, pulseaudio-module-bluetooth, pulseaudio-utils, timeshift, tzdata, unrar-free, wmctrl, x11-xserver-utils, xdg-user-dirs, xdg-desktop-portal, xdg-desktop-portal-gtk, zenity, spaced-themes (= 12.26.2-3), spaced-wallpapers (>= 2026.12-2)
-Conflicts: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
-Replaces: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
-Filename: dists/spaced/main/binary-amd64/spaced-mate-default-settings_12.26.2-3_all.deb
-Size: 4227392
-MD5sum: 8e413129fe9808564bcc8242f8e31e04
-SHA1: 000a9435bb0333d0ec0b65dec097d53f400ce930
-SHA256: 83cafe15067d84a125f1564b68e5e85a41b749147764081f1b4446b820207cb0
-SHA512: 78de7f1c28b54ba6c77b77ac27be7f47bf662a73df692217b0711ef35258b45304fabf05a61e308d90268abf63d260d788483bb022c10ea72c5e9b18aaedb759
-Description: Spaced Linux desktop settings and integration
- Supplies the MATE defaults capability required by mate-session-manager and
- the maintained Spaced desktop themes, icons, utilities, panel layouts, and
- integration defaults. Upgrading this package delivers Spaced desktop fixes
- to an installed system without requiring a new ISO.
-
-Package: spaced-mate-default-settings
-Architecture: all
 Version: 12.26.2-4
 Priority: optional
 Section: x11
@@ -1510,28 +1488,27 @@ Description: Spaced Linux desktop settings and integration
  integration defaults. Upgrading this package delivers Spaced desktop fixes
  to an installed system without requiring a new ISO.
 
-Package: spaced-meta
+Package: spaced-mate-default-settings
 Architecture: all
-Version: 12.26.2-3
+Version: 12.26.2-6
 Priority: optional
-Section: metapackages
+Section: x11
 Maintainer: Spaced Linux Team
-Provides: spaced-release
-Depends: base-files, anacron, eject, flatpak, libpam-gnome-keyring, libfuse2t64, libmarco-private2 (>= 1.26.2-6+spaced9.26.1), cups-browsed, spaced-mate-default-settings (= 12.26.2-3), spaced-nm-focus (= 12.26.2-3), spaced-themes (= 12.26.2-3), spaced-wallpapers (>= 2026.12-2), spaced-welcome (>= 0.1.23), spaced-monitor (>= 0.1.11), accountsservice, amdgpu-top, atril, avahi-daemon, avahi-utils, bluez, bluez-firmware, bluez-tools, btop, ca-certificates, cairo-dock-core, caja, caja-admin, caja-share, chrony, compiz, compiz-mate, compiz-plugins-extra, compiz-plugins-main, compizconfig-settings-manager, console-setup, cups, cups-client, cups-filters, cups-ipp-utils, curl, dbus-x11, dconf-gsettings-backend, devuan-keyring, dkms, dosfstools, efibootmgr, elogind, engrampa, eom, fastfetch, firmware-amd-graphics, firmware-atheros, firmware-brcm80211, firmware-intel-graphics, firmware-intel-misc, firmware-intel-sound, firmware-iwlwifi, firmware-mediatek, firmware-misc-nonfree, firmware-nvidia-graphics, firmware-realtek, firmware-sof-signed, fonts-dejavu-core, fonts-noto-cjk, fonts-roboto-unhinted, gdebi, gdebi-core, gigolo, gir1.2-gtk-3.0, git, gnome-keyring, grub-efi-amd64-bin, grub-pc-bin, gvfs-backends, htop, iw, libcanberra-gtk3-module, libelogind-compat, libgl1-mesa-dri, libglib2.0-bin, libnss-mdns, libpam-elogind, lightdm, lightdm-gtk-greeter, linux-headers-amd64, linux-image-amd64, locales, mate-applet-brisk-menu, mate-calc, mate-control-center, mate-desktop, mate-media, mate-menus, mate-notification-daemon, mate-panel, mate-polkit, mate-power-manager, mate-screensaver, mate-session-manager, mate-settings-daemon, mate-terminal, mate-user-guide, mate-utils, mesa-utils, mesa-vulkan-drivers, mintstick, mozo, network-manager, network-manager-applet, nm-connection-editor, nvtop, openssh-client, os-prober, papirus-icon-theme, pciutils, pkexec, pluma, polkitd, pulseaudio, pulseaudio-module-bluetooth, pulseaudio-utils, python3, python3-caja, python3-gi, python3-packaging, python3-psutil, python3-xdg, rfkill, rsync, samba, smbclient, sudo, system-config-printer, sysvinit-core, timeshift, tzdata, unrar-free, usbmuxd, usbutils, util-linux, util-linux-extra, wget, wireless-regdb, wmctrl, wpasupplicant, wsdd, x11-utils, x11-xkb-utils, x11-xserver-utils, xbase-clients, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-user-dirs, xdg-utils, xdotool, xserver-xorg-input-libinput, xserver-xorg-video-all, xserver-xorg-video-amdgpu, xserver-xorg-video-ati, xserver-xorg-video-fbdev, xserver-xorg-video-intel, xserver-xorg-video-nouveau, xserver-xorg-video-radeon, xserver-xorg-video-vesa, xvfb, yelp, zenity, zstd
-Recommends: fonts-noto-cjk
-Breaks: base-files (<< 13)
-Replaces: base-files (<< 13)
-Filename: dists/spaced/main/binary-amd64/spaced-meta_12.26.2-3_all.deb
-Size: 3872
-MD5sum: b64c9429c61a1979c84e1b71aa0de88c
-SHA1: a079d58fb2157091bca56a42584780fb112f6fbe
-SHA256: f191816b1077cb60a10fbd6d0ff623d6944162c29810c03778149e86dee7ab5b
-SHA512: 1af2fff9ba63306528c4f6f4a580e174dd3e92a18097a00b7ad588ca9fced29a1d3948beddc94a69ac6aaa398393b7d52d906750002a39a548d386658fceaba7
-Description: Spaced Linux release version tracking
- Tracks the Spaced Linux release version and independently maintained Welcome
- package so that in-place OS updates deliver the complete desktop. The
- installed version is written to /etc/os-release, and upgrading this package
- upgrades the reported Spaced Linux version to match the release.
+Provides: debian-mate-default-settings (= 1.26.1-3), mint-mate-default-settings, ubuntu-mate-default-settings
+Depends: accountsservice, caja-admin, cups-browsed, dconf-gsettings-backend, fonts-roboto-unhinted, gigolo, gnome-keyring, libcanberra-gtk3-module, mozo, pulseaudio-module-bluetooth, pulseaudio-utils, timeshift, tzdata, unrar-free, wmctrl, x11-xserver-utils, xdg-user-dirs, xdg-desktop-portal, xdg-desktop-portal-gtk, zenity, spaced-themes (= 12.26.2-6), spaced-wallpapers (>= 2026.12-2)
+Conflicts: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
+Replaces: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
+Filename: dists/spaced/main/binary-amd64/spaced-mate-default-settings_12.26.2-6_all.deb
+Size: 4232076
+MD5sum: 7ec35ac2412435909f49c9a1c0344012
+SHA1: 56f644fa7d2b35fdd33d66158351193f7bf991f7
+SHA256: e87c0ef5de4c7fad787d72f7cb9222b15bde2c3e740abe154104f4e3beeb6fed
+SHA512: cd66132dec0c999b6a5c49f3391faea7b8d440e6a544c889fd97e16bb002694930b339cb8eddc6559cb399749929275413d25431fa0c459cdf3a730740f21fa5
+Description: Spaced Linux desktop settings and integration
+ Supplies the MATE defaults capability required by mate-session-manager and
+ the maintained Spaced desktop themes, icons, utilities, panel layouts, and
+ integration defaults. Upgrading this package delivers Spaced desktop fixes
+ to an installed system without requiring a new ISO.
 
 Package: spaced-meta
 Architecture: all
@@ -1573,6 +1550,29 @@ MD5sum: 86b0ec1e713f7b2a5a92f9a0867088af
 SHA1: f9c00b5e6730fc7f4b6eb93986be326a9d86025c
 SHA256: 27802710476f0032f951d798186334437014d96c05dccdc18e7a65b854fc047f
 SHA512: 933e44c8169cb0009ff5fe3ef69f4019e7d216a9f47f5122133c5d64a5225707251862998b6b05772b77418fd73897b12cc0422eb85dd1baef69f0c918e68a95
+Description: Spaced Linux release version tracking
+ Tracks the Spaced Linux release version and independently maintained Welcome
+ package so that in-place OS updates deliver the complete desktop. The
+ installed version is written to /etc/os-release, and upgrading this package
+ upgrades the reported Spaced Linux version to match the release.
+
+Package: spaced-meta
+Architecture: all
+Version: 12.26.2-6
+Priority: optional
+Section: metapackages
+Maintainer: Spaced Linux Team
+Provides: spaced-release
+Depends: base-files, anacron, eject, flatpak, libpam-gnome-keyring, libfuse2t64, libmarco-private2 (>= 1.26.2-6+spaced9.26.1), cups-browsed, spaced-mate-default-settings (= 12.26.2-6), spaced-nm-focus (= 12.26.2-6), spaced-themes (= 12.26.2-6), spaced-wallpapers (>= 2026.12-2), spaced-welcome (>= 0.1.23), spaced-monitor (>= 0.1.11), accountsservice, amdgpu-top, atril, avahi-daemon, avahi-utils, bluez, bluez-firmware, bluez-tools, btop, ca-certificates, cairo-dock-core, caja, caja-admin, caja-share, chrony, compiz, compiz-mate, compiz-plugins-extra, compiz-plugins-main, compizconfig-settings-manager, console-setup, cups, cups-client, cups-filters, cups-ipp-utils, curl, dbus-x11, dconf-gsettings-backend, devuan-keyring, dkms, dosfstools, efibootmgr, elogind, engrampa, eom, fastfetch, firmware-amd-graphics, firmware-atheros, firmware-brcm80211, firmware-intel-graphics, firmware-intel-misc, firmware-intel-sound, firmware-iwlwifi, firmware-mediatek, firmware-misc-nonfree, firmware-nvidia-graphics, firmware-realtek, firmware-sof-signed, fonts-dejavu-core, fonts-noto-cjk, fonts-roboto-unhinted, gdebi, gdebi-core, gigolo, gir1.2-gtk-3.0, git, gnome-keyring, grub-efi-amd64-bin, grub-pc-bin, gvfs-backends, hplip, htop, ipp-usb, iw, libcanberra-gtk3-module, libelogind-compat, libgl1-mesa-dri, libglib2.0-bin, libnss-mdns, libpam-elogind, lightdm, lightdm-gtk-greeter, linux-headers-amd64, linux-image-amd64, locales, mate-applet-brisk-menu, mate-calc, mate-control-center, mate-desktop, mate-media, mate-menus, mate-notification-daemon, mate-panel, mate-polkit, mate-power-manager, mate-screensaver, mate-session-manager, mate-settings-daemon, mate-terminal, mate-user-guide, mate-utils, mesa-utils, mesa-vulkan-drivers, mintstick, mozo, network-manager, network-manager-applet, nm-connection-editor, nvtop, openssh-client, os-prober, papirus-icon-theme, pciutils, pkexec, pluma, polkitd, printer-driver-brlaser, printer-driver-escpr, printer-driver-foo2zjs, printer-driver-gutenprint, printer-driver-hpcups, printer-driver-postscript-hp, printer-driver-splix, pulseaudio, pulseaudio-module-bluetooth, pulseaudio-utils, python3, python3-caja, python3-gi, python3-packaging, python3-psutil, python3-xdg, rfkill, rsync, samba, smbclient, sudo, system-config-printer, sysvinit-core, timeshift, tzdata, unrar-free, usbmuxd, usbutils, util-linux, util-linux-extra, wget, wireless-regdb, wmctrl, wpasupplicant, wsdd, x11-utils, x11-xkb-utils, x11-xserver-utils, xbase-clients, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-user-dirs, xdg-utils, xdotool, xserver-xorg-input-libinput, xserver-xorg-video-all, xserver-xorg-video-amdgpu, xserver-xorg-video-ati, xserver-xorg-video-fbdev, xserver-xorg-video-intel, xserver-xorg-video-nouveau, xserver-xorg-video-radeon, xserver-xorg-video-vesa, xvfb, yelp, zenity, zstd
+Recommends: fonts-noto-cjk
+Breaks: base-files (<< 13)
+Replaces: base-files (<< 13)
+Filename: dists/spaced/main/binary-amd64/spaced-meta_12.26.2-6_all.deb
+Size: 3924
+MD5sum: 5d7a8f1bd20cc9789971764ae85bb73c
+SHA1: 8c63505e67550be24ce754cb37e87130b3b9d96f
+SHA256: de0a6e0e6093f86f93f2b48bd3ad121e961e57703e5ac91e7bc772b055a9798b
+SHA512: e988c6727036c97206d0032f683cd3501e6776dd1c8860d3fbd9cff3569551da2d75de58538ff24742254d4e470f8da624c34df3040e5365c5846bb563d24670
 Description: Spaced Linux release version tracking
  Tracks the Spaced Linux release version and independently maintained Welcome
  package so that in-place OS updates deliver the complete desktop. The
@@ -1621,24 +1621,6 @@ Description: See what your computer is doing
 
 Package: spaced-nm-focus
 Architecture: amd64
-Version: 12.26.2-3
-Priority: optional
-Section: x11
-Maintainer: Spaced Linux Team
-Depends: libc6, libgtk-3-0t64, network-manager-applet
-Filename: dists/spaced/main/binary-amd64/spaced-nm-focus_12.26.2-3_amd64.deb
-Size: 2948
-MD5sum: 1914f160ca5f32957fde5fb2d5ee8f17
-SHA1: e74140a2851b53976cc68addd50212271e3288df
-SHA256: 7f21f942df2608bc825d4c68c2e75017e05e3b3a4e24e04f7c20852e2a7db684
-SHA512: 35eea255714a23676a528a1d1f5890b94ae3ad22e1b25ebf4b052ab7e52082309d42af0d2286c15411248afe45a4096b52f239d605d8714af0031c17ebec37bf
-Description: Focus the password field in nm-applet's Wi-Fi dialogs
- A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
- password field when a Wi-Fi network asks for one. libnma 1.10 no longer
- focuses that field itself.
-
-Package: spaced-nm-focus
-Architecture: amd64
 Version: 12.26.2-4
 Priority: optional
 Section: x11
@@ -1668,6 +1650,24 @@ MD5sum: 273e5c372e5fcff735b55db10a452183
 SHA1: 3669e65d7fabaaba8118b859a9ea7468f77dceb6
 SHA256: a1c3f96f9e82489e963df848eafd849dbcd167fdb15872fc3675f3f25c174c4d
 SHA512: 979b5b8fb2781cdfcebe892d36e85496c05e748c98b2db30ba1668e8190fa61cb704190afdfac117e774ec4b1d82d85c1b8199d12bb737cf9fc3a3323ebe0109
+Description: Focus the password field in nm-applet's Wi-Fi dialogs
+ A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
+ password field when a Wi-Fi network asks for one. libnma 1.10 no longer
+ focuses that field itself.
+
+Package: spaced-nm-focus
+Architecture: amd64
+Version: 12.26.2-6
+Priority: optional
+Section: x11
+Maintainer: Spaced Linux Team
+Depends: libc6, libgtk-3-0t64, network-manager-applet
+Filename: dists/spaced/main/binary-amd64/spaced-nm-focus_12.26.2-6_amd64.deb
+Size: 2948
+MD5sum: a60f2edd0392dabdf967a529bc341673
+SHA1: add99b68ceefe0d62bf1e74920a88b8a151ee1cf
+SHA256: 7811f1a6df60298878c6f5ec1ff7ed082d2f26634f65b41a8c5ef5a553671027
+SHA512: 0d7c7cc39ace7fc77c3baa889f49c1a31b5ea4e12b191074a3b0d1f1e79f894fc52431e0a318a98575ac7e6abb8be27e099c9788ba93d931468f94f00dda4b61
 Description: Focus the password field in nm-applet's Wi-Fi dialogs
  A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
  password field when a Wi-Fi network asks for one. libnma 1.10 no longer
@@ -1703,25 +1703,6 @@ Description: Per-workspace wallpaper and Conky theming for Spaced Linux
 
 Package: spaced-themes
 Architecture: all
-Version: 12.26.2-3
-Priority: optional
-Section: x11
-Maintainer: Spaced Linux Team
-Breaks: spaced-mate-default-settings (<< 9.26.3-1)
-Replaces: spaced-mate-default-settings (<< 9.26.3-1)
-Filename: dists/spaced/main/binary-amd64/spaced-themes_12.26.2-3_all.deb
-Size: 4710296
-MD5sum: c6e979fdfb602e564e3ce1fc1b8e71ae
-SHA1: 5955aad01452cad5993ed6202c2081afce7cd871
-SHA256: 315be496a6d0c1b2f592bcae486b1ee9bbd56e92f7f67447a526d286f8daa6bb
-SHA512: 0adaa1f39cde6b7673e4c5ef99ac416fb6f86cfb0e571f5414cf8ebb6141f223bb7bc5803ea98182ef23f5509e2c573b9734a6b723783257e34a64f7f8a86a94
-Description: Spaced Linux MATE themes, icons, and boot artwork
- Supplies the selectable Spaced GTK/Metacity themes, icon themes including
- the Brisk start-here mark, the theme registry, and the GRUB theme.
- Upgrading this package refreshes the compiled icon caches.
-
-Package: spaced-themes
-Architecture: all
 Version: 12.26.2-4
 Priority: optional
 Section: x11
@@ -1753,6 +1734,25 @@ MD5sum: 178f4769ab7ede65c94b279e3b185012
 SHA1: e6e56c1ea55bfdbce339f24d20f905a5b40157bb
 SHA256: 8249b400874f39570c9930db1fb665d00a94c84234d993e1ba0291ad378abfcd
 SHA512: 5b5315ef20c266be97bee173eeea9a59744c08baeab2c7f70e67a97bfcd9baaa9424f232b9fd32dcb568a753c1641848ac97da846d2ffade0dc30f051e11ef9e
+Description: Spaced Linux MATE themes, icons, and boot artwork
+ Supplies the selectable Spaced GTK/Metacity themes, icon themes including
+ the Brisk start-here mark, the theme registry, and the GRUB theme.
+ Upgrading this package refreshes the compiled icon caches.
+
+Package: spaced-themes
+Architecture: all
+Version: 12.26.2-6
+Priority: optional
+Section: x11
+Maintainer: Spaced Linux Team
+Breaks: spaced-mate-default-settings (<< 9.26.3-1)
+Replaces: spaced-mate-default-settings (<< 9.26.3-1)
+Filename: dists/spaced/main/binary-amd64/spaced-themes_12.26.2-6_all.deb
+Size: 4710364
+MD5sum: d78f70dae32d58cebf37be6e7037db21
+SHA1: 5c00c346033b201a74309114b9f594d89a83323a
+SHA256: a62780e0aeadecf2f34578178994ef47b11b5e0130d130fab4d960acfa06db53
+SHA512: 8898af74710f20a189156e8490e49d28954f3e064e7edd5c86d59bf3db3db6cf657b4d37015b890ac75348806ff005f0e011401c488f54c9d100abef459b0e04
 Description: Spaced Linux MATE themes, icons, and boot artwork
  Supplies the selectable Spaced GTK/Metacity themes, icon themes including
  the Brisk start-here mark, the theme registry, and the GRUB theme.
