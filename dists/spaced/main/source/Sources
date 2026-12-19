@@ -849,6 +849,43 @@ Package: elogind
 Format: 3.0 (quilt)
 Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
 Architecture: linux-any all
+Version: 257.13-1+spaced12.26.3
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Standards-Version: 4.7.3
+Build-Depends: debhelper-compat (= 13), dh-exec (>= 0.3), pkgconf, docbook-xsl, meson, gperf (>= 3.1), gtk-doc-tools, python3-jinja2, python3-lxml, libcap-dev, libudev-dev, libpam0g-dev (>= 1.1.2), libacl1-dev, libselinux-dev, libmount-dev, libglib2.0-dev <!nocheck>
+Homepage: https://github.com/elogind/elogind
+Vcs-Browser: https://git.devuan.org/devuan/elogind/tree/devuan
+Vcs-Git: https://git.devuan.org/devuan/elogind.git -b devuan
+Package-List:
+ dummy-logind deb admin optional arch=all
+ elogind deb admin optional arch=linux-any
+ libelogind-compat deb libs optional arch=linux-any
+ libelogind-dev deb libdevel optional arch=linux-any
+ libelogind-dev-doc deb doc optional arch=all
+ libelogind0 deb libs optional arch=linux-any
+ libpam-elogind deb admin optional arch=linux-any
+Files:
+ 217b669a73fb5436249bcf5262776962 1662 elogind_257.13-1+spaced12.26.3.dsc
+ d9a0f3abb5a844c718de132204412a23 2636358 elogind_257.13.orig.tar.gz
+ 38fe7ca465df1b77cdc811f461c04dad 12028 elogind_257.13-1+spaced12.26.3.debian.tar.xz
+Checksums-Sha1:
+ 2ccbdd653b02e38f4d074123d124e3dc1de4fd8f 1662 elogind_257.13-1+spaced12.26.3.dsc
+ 5e5817d62eb821a230ca3d276525ffab2dcfa5d3 2636358 elogind_257.13.orig.tar.gz
+ f0d7b85cf862d62d9d632a9b4c86127b2ffc1fca 12028 elogind_257.13-1+spaced12.26.3.debian.tar.xz
+Checksums-Sha256:
+ c64a6aa2cd1dd85858d0fa8ec05a77b346f85daec951bc726200bc665b8b13e4 1662 elogind_257.13-1+spaced12.26.3.dsc
+ 075db32e8997bc88cd74f9e06590edb860b94c734434f2699fa258f6ab72d097 2636358 elogind_257.13.orig.tar.gz
+ eb55d7b00bfaeda007ecbb505847bdfbdd929d3f105b380781797a17c079c223 12028 elogind_257.13-1+spaced12.26.3.debian.tar.xz
+Checksums-Sha512:
+ 192c5c0e2de2c5fd4b7c135edd89940532ca9b41233680dc8f7e7a6c5bfa3948d19f803f3cbe2fe0e2e525bc4ef4ef69a7dc3178ac8f791001ff403cffc9a9c2 1662 elogind_257.13-1+spaced12.26.3.dsc
+ 65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
+ eece353265b7cad1ff19add85be359adf398be1f7309bcbe050965ad8d188716c929945ec001902c3b75b0cea3deb7f9f866d8ffd17bddf9a2935ecb9224f434 12028 elogind_257.13-1+spaced12.26.3.debian.tar.xz
+
+Package: elogind
+Format: 3.0 (quilt)
+Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
+Architecture: linux-any all
 Version: 257.13-1+spaced12.26
 Origin: Devuan
 Maintainer: Mark Hindley <mark@hindley.org.uk>
