@@ -95,6 +95,37 @@ Package: brisk-menu
 Format: 3.0 (quilt)
 Binary: mate-applet-brisk-menu
 Architecture: any
+Version: 0.6.2-2+spaced12.26.4
+Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
+Uploaders: Martin Wimpress <code@flexion.org>, Mike Gabriel <sunweaver@debian.org>, Vangelis Mouhtsis <vangelis@gnugr.org>
+Standards-Version: 4.6.1
+Build-Depends: debhelper-compat (= 13), dpkg-dev (>= 1.16.1.1), intltool, libglib2.0-dev, libgtk-3-dev (>= 3.14), libmate-menu-dev (>= 1.22.0), libmate-panel-applet-dev (>= 1.22.0), libnotify-dev, libxml2-utils, meson (>= 0.40.0), ninja-build, pkg-config
+Homepage: http://www.mate-desktop.org/
+Vcs-Browser: https://salsa.debian.org/debian-mate-team/brisk-menu
+Vcs-Git: https://salsa.debian.org/debian-mate-team/brisk-menu.git
+Package-List:
+ mate-applet-brisk-menu deb x11 optional arch=any
+Files:
+ 5926ecad8c1a6824615038b78a1a5578 1423 brisk-menu_0.6.2-2+spaced12.26.4.dsc
+ 2a40c5c75aba4460d54a406c7efc3f72 76692 brisk-menu_0.6.2.orig.tar.xz
+ 86beefc4760e279d816dae6b89e4f65b 18960 brisk-menu_0.6.2-2+spaced12.26.4.debian.tar.xz
+Checksums-Sha1:
+ 20993197d4da324c2f149db5dc3d1a4ea9286929 1423 brisk-menu_0.6.2-2+spaced12.26.4.dsc
+ ace600e2a618b7dacba6fd97ed3205d52766e445 76692 brisk-menu_0.6.2.orig.tar.xz
+ 6752eb145603c1aa618c10253ff9dd0b462f55dd 18960 brisk-menu_0.6.2-2+spaced12.26.4.debian.tar.xz
+Checksums-Sha256:
+ 6514334da3a544ff77808520577606231fec206e913d12056b386a5add9ebd42 1423 brisk-menu_0.6.2-2+spaced12.26.4.dsc
+ 5a87f4dcf7365e81a571128bf0b8199eb06a6fcd7e15ec7739be0ccff1326488 76692 brisk-menu_0.6.2.orig.tar.xz
+ 59515d70e903712a8ee46a13c96cd0e831e98695331118c7388d24d9eae1283a 18960 brisk-menu_0.6.2-2+spaced12.26.4.debian.tar.xz
+Checksums-Sha512:
+ b615c5a4e921bbeff146eb4f9ce543b5c708d62905c970d29030194d28ceee7bf1dca4a8024cfe2c4acad1e6c770800997fcfe627a95ce19ceb1658b0680ca2a 1423 brisk-menu_0.6.2-2+spaced12.26.4.dsc
+ 9a696b677036691e9dadf97f72076ea18d755928b577b79025e6b2fa88cc66f00d6dda5448613845075a15fa389069f70df945c0a6c3915b0e6ded4e7bcca5a5 76692 brisk-menu_0.6.2.orig.tar.xz
+ 8da95538aece132c3cda33a14646e3f0a61edc70ea72ae4d06091e2617387ab7f00621da922ce31dd0abc330ac76f7bd09fb313c6548a64ad15f2e776feca293 18960 brisk-menu_0.6.2-2+spaced12.26.4.debian.tar.xz
+
+Package: brisk-menu
+Format: 3.0 (quilt)
+Binary: mate-applet-brisk-menu
+Architecture: any
 Version: 0.6.2-2+spaced12.26
 Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
 Uploaders: Martin Wimpress <code@flexion.org>, Mike Gabriel <sunweaver@debian.org>, Vangelis Mouhtsis <vangelis@gnugr.org>
@@ -1114,6 +1145,42 @@ Checksums-Sha512:
  832b03bd647282003f5e0c84b9e7ddda3c28fd607ded7a32224dd2d72da707158280404766d470b4c0db2030a65762a238e68dffb5173258e4c451d6615e60c5 2059 mate-control-center_1.28.1-2+spaced12.26.2.dsc
  d6a3e24a3f9500b5b3d226b548c8ee0fa521c3b36ff27b8d66efa766b0b23b4132fc1528e0ddaeab607e9fdf41f548f7f86b4a235a0895f77436cbb821f7cfc4 3735888 mate-control-center_1.28.1.orig.tar.xz
  711dfa10412075c58c8909ae121b7adf025749eb9bef6867a3538707731e606d632791198b4410f4a64b84f7a01c9daad504dc0760a0872c21f9e6d7bf94a676 18588 mate-control-center_1.28.1-2+spaced12.26.2.debian.tar.xz
+
+Package: mate-panel
+Format: 3.0 (quilt)
+Binary: mate-panel, mate-panel-common, libmate-panel-applet-4-1, libmate-panel-applet-dev, libmate-panel-applet-doc, gir1.2-matepanelapplet-4.0
+Architecture: any all
+Version: 1.27.1-6+spaced12.26.4
+Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
+Uploaders: Mike Gabriel <sunweaver@debian.org>, John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>, Stefano Karapetsas <stefano@karapetsas.com>, Vangelis Mouhtsis <vangelis@gnugr.org>, Petr Baudis <pasky@ucw.cz>
+Standards-Version: 4.6.2
+Build-Depends: autoconf-archive, debhelper-compat (= 13), dh-sequence-gir, dpkg-dev (>= 1.16.1.1), gir1.2-gio-2.0-dev, gir1.2-gobject-2.0-dev, gir1.2-gtk-3.0-dev, gir1.2-freedesktop, gobject-introspection (>= 1.80), gtk-doc-tools, libgtk-layer-shell-dev (>= 0.1.0-3~) [linux-any], intltool, libatk1.0-dev, libcairo2-dev, libdconf-dev, libglib2.0-dev, libgtk-3-dev, libice-dev, libmate-desktop-dev (>= 1.24), libmate-menu-dev (>= 1.22), libmateweather-dev (>= 1.18), libpango1.0-dev, librda-dev (>= 0.0.3-2~), librsvg2-dev, libsm-dev, libwnck-3-dev (>= 3.32), libx11-dev, libxau-dev, libxrandr-dev, lsb-release, mate-common (>= 1.18), mate-submodules-source (>= 0.0~git20210623.f3091f9), yelp-tools
+Homepage: http://www.mate-desktop.org/
+Vcs-Browser: https://salsa.debian.org/debian-mate-team/mate-panel
+Vcs-Git: https://salsa.debian.org/debian-mate-team/mate-panel.git
+Package-List:
+ gir1.2-matepanelapplet-4.0 deb introspection optional arch=any
+ libmate-panel-applet-4-1 deb libs optional arch=any
+ libmate-panel-applet-dev deb libdevel optional arch=any
+ libmate-panel-applet-doc deb doc optional arch=all
+ mate-panel deb x11 optional arch=any
+ mate-panel-common deb x11 optional arch=all
+Files:
+ b22d1bf59db55f6b0199896d3e1109d0 2350 mate-panel_1.27.1-6+spaced12.26.4.dsc
+ 722dfe6c2be024ea2aa014e84c1dd2d3 2127564 mate-panel_1.27.1.orig.tar.xz
+ cc7400193d22f446a35c75f90bb8f7b0 27596 mate-panel_1.27.1-6+spaced12.26.4.debian.tar.xz
+Checksums-Sha1:
+ d0a190a442f7b42f758f60b88fe2e27b292d25b9 2350 mate-panel_1.27.1-6+spaced12.26.4.dsc
+ 88401e4a7348f3c3e27d440a0620a137eb6c07ae 2127564 mate-panel_1.27.1.orig.tar.xz
+ 31a77d9e1d0920fe434f7e680c8976b9c8cc20b5 27596 mate-panel_1.27.1-6+spaced12.26.4.debian.tar.xz
+Checksums-Sha256:
+ 27eacf4b501190fbde3e1b3865f50f70ded45f66277090861ef10bb07974f7d5 2350 mate-panel_1.27.1-6+spaced12.26.4.dsc
+ 0b967db541839113a0a5856902f3c2aed08fff545e35a17ef0c80639f2adb677 2127564 mate-panel_1.27.1.orig.tar.xz
+ 8e1387d724fd51f4344fc720743ea876e8e4c82580fb54fdf6ed4c440c3c326a 27596 mate-panel_1.27.1-6+spaced12.26.4.debian.tar.xz
+Checksums-Sha512:
+ 31e226f4e676610aac71f479fe1cf903d3d9e7b2bc255632983541373012d6df3fbc0a651b0185c03bd88b77cc97cd4d2d7b2d865067c63f5ca57bb72979c8d7 2350 mate-panel_1.27.1-6+spaced12.26.4.dsc
+ cb497027237e494d8178dd9e8adf2d44d6dd9807b4fd8be661c9489bdd343db92b2b2fe12165eef975546c66c007d3807956cd5660c0a496e0be7c7c39cc0122 2127564 mate-panel_1.27.1.orig.tar.xz
+ 62a5e6b770829283aec41d8c887bf6c93805d28bce6ac68045dc798f3abe67dcf0c4dbff9efc7a88e80fec53c5938545c4699c01576798c77e827b750b205753 27596 mate-panel_1.27.1-6+spaced12.26.4.debian.tar.xz
 
 Package: xorg-server
 Format: 1.0
