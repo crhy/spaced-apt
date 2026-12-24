@@ -369,6 +369,7 @@ Description: Tool to displays AMDGPU usage.
   * [ROCm/amdsmi](https://github.com/ROCm/amdsmi)
      * [Getting to Know Your GPU: A Deep Dive into AMD SMI — ROCm
  Blogs](https://rocm.blogs.amd.com/software-tools-optimization/amd-smi-overview/README.html)
+X-Spaced-BT1: cZl2Ook27Q/9afrde29AOFmC5Tf/WMUYs4Hf2BeSCjlUEHVKXOhpuSYLfSkse4Pcxd+LeHa7tlkiusE2
 
 Package: caja-common
 Architecture: all
@@ -394,6 +395,7 @@ Description: file manager for the MATE desktop (common files)
  desktop. It works on local and remote filesystems.
  .
  This package contains the architecture independent files.
+X-Spaced-BT1: Ei0iNIR8UWBEummIZbETS9x+yhVqV5K9haLuYKzeRVNpV//NFViD+Lz81uDaEtt4ePtXaMh4KdNnaqF1vQyEyaDEo7uQjzJCWaSyZZlfs6td1Tc3X3PEPlsyjA/PVhPK5lrUoqnnwFhBTI5bYh06ebAlqlk3RFdTMXa/M4LAo3ScNMK02CkR/nBCvT2oBI246EpwrKE288Bkhg1iJBbaOrkhouHKQGNthGIZzGVF2QZj7Crn
 
 Package: caja-common
 Architecture: all
@@ -419,6 +421,7 @@ Description: file manager for the MATE desktop (common files)
  desktop. It works on local and remote filesystems.
  .
  This package contains the architecture independent files.
+X-Spaced-BT1: 4Qe9lObjazQelTSwolulQsRjsLZIX36k+aDBcrvOfJgPrc48tUoGDdc8bUVLW3bJhlvT55HqSr6y2HrWiAuaZ4cKtEdlR6n6m9r9kSFc4qg0Ki/cOo6UFtIs3kpQrTDY8ZX1MYe3q3jQhkzsD3JVr+6OcqoLyKnDHI3at520QJidY3ZSNdWOrpTB9+QcufPTsVkTyrk4V+yeeEsj9B9xkn/JNnlypPMhZv3RNzd+ilcoWw7H
 
 Package: caja
 Architecture: amd64
@@ -443,6 +446,7 @@ Description: file manager for the MATE desktop
  to browse directories, preview files and launch applications associated
  with them. It is also responsible for handling the icons on the MATE
  desktop. It works on local and remote filesystems.
+X-Spaced-BT1: 2IUASra1BQ2jyt1yp6RLV3njEOrPRmN8/r3aszhqGYcgtoricaIMsQx/5IJdIPphaqKgrNKcUXAdQkum6GCRS2TdDkNe4nSf/pPIuTQBj08=
 
 Package: caja
 Architecture: amd64
@@ -467,6 +471,7 @@ Description: file manager for the MATE desktop
  to browse directories, preview files and launch applications associated
  with them. It is also responsible for handling the icons on the MATE
  desktop. It works on local and remote filesystems.
+X-Spaced-BT1: r5ELr2e/WsYDu+0CUkMZFQFt7WG6/E312zFcbJfB/WAN9dQmQJVz8pqM6Ic17fb/52CysxX2QYztj8L9HW2Y6fBTifnWRfZ9zMinnITYXFM=
 
 Package: compiz-core
 Architecture: amd64
@@ -500,6 +505,41 @@ Description: OpenGL window and compositing manager
  "composite manager" allows windows and other graphics to be combined together
  to create composite images. Compiz achieves its stunning effects by doing
  both of these functions.
+X-Spaced-BT1: lu64elF4CB0qnhJmuLd4jb41PZvWaodG/DE3TOsRJDXEUYLpVi4shNWdCBaslQ61GReUx1H7Y04Px7oB
+
+Package: compiz-core
+Architecture: amd64
+Version: 2:0.8.18-9+spaced12.26.4
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 3248
+Provides: compiz-core-abiversion-20180927
+Depends: libc6 (>= 2.38), libgl1, libice6 (>= 1:1.0.0), libsm6 (>= 2:1.2.6), libstartup-notification0 (>= 0.7), libx11-6, libxcomposite1 (>= 1:0.4.6), libxcursor1 (>> 1.1.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxml2-16 (>= 2.14.1), libxrandr2 (>= 4.3), mesa-utils
+Recommends: compiz-plugins (= 2:0.8.18-9+spaced12.26.4), compiz-plugins-main
+Suggests: nvidia-driver
+Breaks: libcompizconfig0 (<< 2:0.8.16-3~)
+Filename: dists/spaced/main/binary-amd64/compiz-core_0.8.18-9+spaced12.26.4_amd64.deb
+Size: 780404
+MD5sum: 70b70664f29c808f8d5792611008bc28
+SHA1: a2636b568b5931f955156972eaf27e65e8717a18
+SHA256: 982263176a58b4b3e108ad1c32fbc536737e73e8800384a0fbd4671c2481da50
+SHA512: 1bc6841bb60da42c50267ec0d3652684c4b19919007732485fe20e43f7c88cfdfcf0dbdc0a6e5076de294f981c02ace9c6bb744113c970d9ccb883a25d1dbb8d
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ Compiz combines together a window manager and a composite manager using
+ OpenGL for rendering. A "window manager" allows the manipulation of the
+ multiple applications and dialog windows that are presented on the screen. A
+ "composite manager" allows windows and other graphics to be combined together
+ to create composite images. Compiz achieves its stunning effects by doing
+ both of these functions.
+X-Spaced-BT1: B3IjUm4YmhSDRNWEXRYFZvfnZLC1cVn7ObW1PYkt1YpUKisPWJpt9hRC8eAE0xiduXIO1J+aOeO7pUt7
 
 Package: compiz-core
 Architecture: amd64
@@ -533,6 +573,7 @@ Description: OpenGL window and compositing manager
  "composite manager" allows windows and other graphics to be combined together
  to create composite images. Compiz achieves its stunning effects by doing
  both of these functions.
+X-Spaced-BT1: jFzON83FypAAUuN/C1WlzfygX3fqHT+XwGayBB5t/EgFkpAyHeewkhRGx4NNle8RtLImtR4JqXqv3I7v
 
 Package: compiz-gnome
 Architecture: amd64
@@ -559,6 +600,34 @@ Description: OpenGL window and compositing manager - Gtk window decorator
  .
  This package contains a window decorator that uses Gtk to provide a look and
  feel similar to that of the marco window manager.
+X-Spaced-BT1: LV7Hq+sSoE7Y6q+YTHR6nje2F/ZOi2KZ6RAXFf8HyLgZ0XIOcb3Xbg==
+
+Package: compiz-gnome
+Architecture: amd64
+Version: 2:0.8.18-9+spaced12.26.4
+Priority: optional
+Section: x11
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 503
+Depends: compiz-core (= 2:0.8.18-9+spaced12.26.4), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.4.10), libdbus-1-3 (>= 1.10), libdbus-glib-1-2 (>= 0.78), libdecoration0t64 (>= 2:0.8.14-0~), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.32.0), libgtk-3-0t64 (>= 3.21.4), libmarco-private2 (>= 1.22.2), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwnck-3-0 (>= 2.91.6), libx11-6, libxi6 (>= 2:1.2.99.4), libxrender1 (>= 1:0.9.13), libcompizconfig0
+Recommends: compizconfig-settings-manager
+Suggests: emerald
+Filename: dists/spaced/main/binary-amd64/compiz-gnome_0.8.18-9+spaced12.26.4_amd64.deb
+Size: 365360
+MD5sum: 3d0d563d044eed42515afa07fefceb11
+SHA1: 7df9a9d40bdce89062950faba51013066bb32087
+SHA256: f6139419de8ceeaf98204d49f42c196d3f7d25b7ae4b72cd6faa41b5d45f5c5c
+SHA512: b483593538874875c9d56ea100474dd2cc5a378250593200e55124d328927af193214e0e09113ed639e7f4b01505d0e37d373fe03c296758823ee0c80e89bc5d
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager - Gtk window decorator
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ This package contains a window decorator that uses Gtk to provide a look and
+ feel similar to that of the marco window manager.
+X-Spaced-BT1: uZQzC2RTr6WhmBmCJLeTLX+vZV5XX0uUdGbYnNQ68m4t/Dtwb3L4yA==
 
 Package: compiz-gnome
 Architecture: amd64
@@ -585,6 +654,7 @@ Description: OpenGL window and compositing manager - Gtk window decorator
  .
  This package contains a window decorator that uses Gtk to provide a look and
  feel similar to that of the marco window manager.
+X-Spaced-BT1: WE5sH3qXvqU34OjZexLclcsFrE+VlGxj6lvtE0aTlPQtroxaHE3OoQ==
 
 Package: compiz-mate
 Architecture: amd64
@@ -610,6 +680,33 @@ Description: OpenGL window and compositing manager - MATE window decorator
  .
  This package contains files needed to integrate compiz with the MATE desktop
  environment.
+X-Spaced-BT1: nLPs1tjpIlcQVjF+Ppg5q9WI3Tjd2VjpRsKst79Ad//WX+pO9T1iHA==
+
+Package: compiz-mate
+Architecture: amd64
+Version: 2:0.8.18-9+spaced12.26.4
+Priority: optional
+Section: x11
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 403
+Depends: compiz-gnome (= 2:0.8.18-9+spaced12.26.4), libc6 (>= 2.4), dconf-gsettings-backend | gsettings-backend, marco
+Recommends: mate-themes
+Filename: dists/spaced/main/binary-amd64/compiz-mate_0.8.18-9+spaced12.26.4_amd64.deb
+Size: 318872
+MD5sum: 894bd8dcb5b4c66265e60bc0d09e180b
+SHA1: 8d611cbc3694262b332fa9ab92c28c44a01a6022
+SHA256: ce95ab546c171386dacd46326d226d77e97f8993712fb5e48cbe90385e2b555f
+SHA512: 3e62f0793b19002d64a2f110d5bf58f5ff615d89bf6e2910d3603204cd1bd422f163fecde76f809fdabe51210ddf588bf4ef8af9450f10c49c1c085b55048025
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager - MATE window decorator
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ This package contains files needed to integrate compiz with the MATE desktop
+ environment.
+X-Spaced-BT1: EAUIlpSc7+1K9pCMvtdWCunV4Shtv4Zq1xwArcVxxkkc0kH4kUQfyA==
 
 Package: compiz-mate
 Architecture: amd64
@@ -635,6 +732,7 @@ Description: OpenGL window and compositing manager - MATE window decorator
  .
  This package contains files needed to integrate compiz with the MATE desktop
  environment.
+X-Spaced-BT1: 2u5iAcwrXlNh7T5ZUjXNLEW9XbBEe2jIajeNanECpGl8MYMbjro/6g==
 
 Package: compiz-plugins-main
 Architecture: amd64
@@ -660,6 +758,33 @@ Description: Compiz Reloaded plugins - main collection
  .
  This package provides the primary and most well tested set of plugins
  from the compiz project.
+X-Spaced-BT1: qnTZEj69FJOzsgaveQ6eM7hkV8z3/0FW5J1R1zkDG+jLQ4aDu/wgJFxk9GbvlbbWPszlk2OkLPORKImuM3LJbbaM9bI0Grs7pAnQmgR89Rk=
+
+Package: compiz-plugins-main
+Architecture: amd64
+Version: 2:0.8.18-8+spaced12.26.4.1
+Priority: optional
+Section: x11
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 5760
+Depends: libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.22.0), libglu1-mesa | libglu1, libjpeg62-turbo (>= 1.3.1), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstdc++6 (>= 13.1), libx11-6, libxfixes3 (>= 1:4.0.1), libxml2-16 (>= 2.14.1), libxrender1 (>= 1:0.9.13), compiz-core-abiversion-20180927
+Filename: dists/spaced/main/binary-amd64/compiz-plugins-main_0.8.18-8+spaced12.26.4.1_amd64.deb
+Size: 913728
+MD5sum: 37350c70ed75781edd45a367c7ee4eb2
+SHA1: 216b884e60215a472f6ec8bd942156d20bbdc964
+SHA256: 600ec4c1de0fcd8f8c20958cdd6d16d6fb2a09eb0473e0ba17e0f28f3252cc12
+SHA512: 0b536f87ca1c1c107d4253af14b613c4038953f316eaa38fec58ac38d8337c83de4c7e4cf1723212f15fe488af557879fff8984c8d970970019a7712de1e0b53
+Homepage: https://gitlab.com/compiz/compiz-plugins-main
+Description: Compiz Reloaded plugins - main collection
+ Compiz Reloaded is the result of the re-unification of the Beryl-project
+ and the community around the Compiz Window Manager. It seeks to provide
+ an easy and fun-to-use windowing environment, allowing use of the
+ graphics hardware to provide impressive effects, amazing speed and
+ unrivalled usefulness.
+ .
+ This package provides the primary and most well tested set of plugins
+ from the compiz project.
+X-Spaced-BT1: vMxSE/6SrU2naZjtGB0KJ9xbvExEO5wa85YZsVG63kf1qAfJR+M8JEhJNKJ+TGYdWX2k6IDblVXQvOxAeOAjCsR0+IRS/YPN7zoKkvNSllc=
 
 Package: compiz-plugins-main
 Architecture: amd64
@@ -685,6 +810,7 @@ Description: Compiz Reloaded plugins - main collection
  .
  This package provides the primary and most well tested set of plugins
  from the compiz project.
+X-Spaced-BT1: qMJ0wSTbZICbHeYxduaJ/CGpy//5Q93cuUyhcWyWUmU+jQoqET3majgEjk5y2+ckyEFwr0JXZNw8EiJIKakjQfdRZIMwVigJh7VXYG9iSR8=
 
 Package: compiz-plugins
 Architecture: amd64
@@ -709,6 +835,32 @@ Description: OpenGL window and compositing manager - plugins
  .
  This package contains the standard plugins that come with compiz. Compiz
  without these plugins is not very useful.
+X-Spaced-BT1: JXbGOtOrReHcmlkg5cDtj8RyEfjCPqR4WLxyavxTTMtTf51ptDiCuP1/nH/Adl7CuZvbnswMR84y6xd/
+
+Package: compiz-plugins
+Architecture: amd64
+Version: 2:0.8.18-9+spaced12.26.4
+Priority: optional
+Section: x11
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 4527
+Depends: compiz-core (= 2:0.8.18-9+spaced12.26.4), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdbus-1-3 (>= 1.10), libdecoration0t64 (>= 2:0.8.14-0~), libglib2.0-0t64 (>= 2.12.0), libglu1-mesa | libglu1, libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.14.4), libx11-6, libxml2-16 (>= 2.14.1), libxrender1 (>= 1:0.9.13)
+Filename: dists/spaced/main/binary-amd64/compiz-plugins_0.8.18-9+spaced12.26.4_amd64.deb
+Size: 784156
+MD5sum: bfcabd1dfc1a71e952c26bcd8b10bb5f
+SHA1: 985d34d82d2b1ca9f9dae3dda207156134fea0bd
+SHA256: 5191728abb5f74874f601697e16ace95b07d15ac612f607027fbaa2839956e69
+SHA512: ac777fa73c9a1284ec220c4783eda2316ce301ba2ff085dca49e1063f2c2eeb98e890017c999a4bf19e43bc6022669b682d809812e8d8a96a88be98366ed575e
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager - plugins
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ This package contains the standard plugins that come with compiz. Compiz
+ without these plugins is not very useful.
+X-Spaced-BT1: Gud0vTEErUXdECDGfZa7jg8CqNt5wvuW8bbILnV9wqM4AdBpnn9uyt/G1LAY0RxyeOsZXaV3ykrREitG
 
 Package: compiz-plugins
 Architecture: amd64
@@ -733,6 +885,7 @@ Description: OpenGL window and compositing manager - plugins
  .
  This package contains the standard plugins that come with compiz. Compiz
  without these plugins is not very useful.
+X-Spaced-BT1: mAkeGabY0epSxRp3n7HMJyeSUR3eCR59z8tbxgSo57FZc/Q9agJmHnly1Hpd/fDj2QHKFuD01x37sUn6
 
 Package: compiz
 Architecture: all
@@ -760,6 +913,35 @@ Description: OpenGL window and compositing manager
  This metapackage provides the components necessary for running compiz. It
  provides the compiz core, a set of standard plugins, a window decorator using
  the Gtk toolkit and a settings manager.
+X-Spaced-BT1: k0wB2cQvTuyydhdl5wmcD45cR5JXlnV7mHMtRd31uCBGjiGRqjc9rg==
+
+Package: compiz
+Architecture: all
+Version: 2:0.8.18-9+spaced12.26.4
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 313
+Depends: compiz-core (>= 2:0.8.18-9+spaced12.26.4), compiz-plugins (>= 2:0.8.18-9+spaced12.26.4), compiz-gnome (>= 2:0.8.18-9+spaced12.26.4), compiz-plugins-main, compizconfig-settings-manager, libcompizconfig0
+Recommends: compiz-mate, compiz-plugins-extra
+Suggests: compiz-plugins-experimental, emerald, fusion-icon
+Filename: dists/spaced/main/binary-amd64/compiz_0.8.18-9+spaced12.26.4_all.deb
+Size: 307784
+MD5sum: 61402008d443ec904377974285be90d6
+SHA1: de8ab1b0bfff88378fa763bddad460518cce6c50
+SHA256: 12c5198578d5b3e20b736b4a6231443b94420bf76ba1a1249ad32552657097eb
+SHA512: 42c4440e853e65f98458be707b30a186fe2a8b572f8fad9713273eb5334ea608801faf43fe03f1f8d944acd771a4a89d0f838ca2da9b26ac28a21ea4fcb30a1b
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: OpenGL window and compositing manager
+ Compiz brings to life a variety of visual effects that make the Linux desktop
+ easier to use, more powerful and intuitive, and more accessible for users
+ with special needs.
+ .
+ This metapackage provides the components necessary for running compiz. It
+ provides the compiz core, a set of standard plugins, a window decorator using
+ the Gtk toolkit and a settings manager.
+X-Spaced-BT1: X+K4773/euDBO407mxSbslzZs45U78mloivqDqKVzhSNBJXoTIMFiw==
 
 Package: compiz
 Architecture: all
@@ -787,6 +969,7 @@ Description: OpenGL window and compositing manager
  This metapackage provides the components necessary for running compiz. It
  provides the compiz core, a set of standard plugins, a window decorator using
  the Gtk toolkit and a settings manager.
+X-Spaced-BT1: 8wCpsiQXCYvsonUkGrJxmANsfdhwUFjkXgV/+dA8oBNZol3rrAJYHQ==
 
 Package: elogind
 Architecture: amd64
@@ -812,6 +995,7 @@ Homepage: https://github.com/elogind/elogind
 Description: user, seat and session management daemon
  elogind is a session management daemon extracted from systemd project's
  "logind"
+X-Spaced-BT1: haxji4c5hm3XJKszjM+oZn8UsaF9fFrFLgIuFxgAKQ32y+3drTTgSI5jZ5rf9IgTFb5f77E870bPecj5QVtdKDgVuPA/b4SSM7lCs3GJLxc=
 
 Package: elogind
 Architecture: amd64
@@ -837,6 +1021,33 @@ Homepage: https://github.com/elogind/elogind
 Description: user, seat and session management daemon
  elogind is a session management daemon extracted from systemd project's
  "logind"
+X-Spaced-BT1: Rk/8EAvSFUP50Rf2Dl+gZCK1kzxa9fsEezzfucVhzuZPFiNOE5djQm8xaPY0UEyb3tT3FOpnA8M7/0Fb8NO5e3sdwVXTNii/LvTmbmjcRbs=
+
+Package: elogind
+Architecture: amd64
+Version: 257.13-1+spaced12.26.4
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 3419
+Pre-Depends: debconf
+Depends: libacl1 (>= 2.2.23), libaudit1 (>= 1:2.2.1), libc6 (>= 2.39), libcap2 (>= 1:2.10), libmount1 (>= 2.19.1), libpam0g (>= 1.1.2), libselinux1 (>= 3.1~), libudev1, libelogind0 (= 257.13-1+spaced12.26.4), default-dbus-system-bus | dbus-system-bus
+Recommends: libpam-elogind, polkitd
+Breaks: udev (<< 1:3.2.2+devuan1)
+Replaces: udev (<< 1:3.2.2+devuan1)
+Filename: dists/spaced/main/binary-amd64/elogind_257.13-1+spaced12.26.4_amd64.deb
+Size: 1005596
+MD5sum: 632b613ab246eb3348d9ac76ecf5a9f8
+SHA1: f47950231147ba610837d743d30194c6ec47c307
+SHA256: 6eb27011feb4b57efdc4b3a34c4d96b14e1b9d4c34af2d1b2d25d39877740ae8
+SHA512: 085660d75450b4c0d368f2d19d71e27c2480c808a2a56e2cd5e42dadd64fbffa3ad51581b1d1ff894a405500eeff42c0bc1732891fbc07c3117016860f58f704
+Homepage: https://github.com/elogind/elogind
+Description: user, seat and session management daemon
+ elogind is a session management daemon extracted from systemd project's
+ "logind"
+X-Spaced-BT1: 8gF/lVSz+h8s23Ax8LzWO4CgVfOHy0GSdsjWzzORZDEex3pNblOBfEngY6T6iDfG5XxyoZ6Ot3wFmnfJD3O6ecR5dAVXyFkLUijm0+zkaIg=
 
 Package: gir1.2-caja-2.0
 Architecture: amd64
@@ -865,6 +1076,7 @@ Description: GObject introspection data for Caja
  .
  It can be used by packages using the GIRepository format to generate
  dynamic bindings.
+X-Spaced-BT1: ClQBLV6vOc2McNoExwEbZId3fN4=
 
 Package: gir1.2-caja-2.0
 Architecture: amd64
@@ -893,6 +1105,7 @@ Description: GObject introspection data for Caja
  .
  It can be used by packages using the GIRepository format to generate
  dynamic bindings.
+X-Spaced-BT1: Ljkn1yqe9jb3Aqc7AG3uDjpcTj4=
 
 Package: gir1.2-matepanelapplet-4.0
 Architecture: amd64
@@ -925,6 +1138,7 @@ Description: GObject introspection data for MATE panel
  .
  It can be used by packages using the GIRepository format to generate
  dynamic bindings.
+X-Spaced-BT1: YpbE8kccLfMr+zlNKIDg8QnlsHk=
 
 Package: libcaja-extension1
 Architecture: amd64
@@ -952,6 +1166,7 @@ Description: libraries for Caja components
  .
  This package contains a few runtime libraries needed by Caja's
  extensions.
+X-Spaced-BT1: BDy1ls0zlRlDo73q+ncJcO+4pcQ=
 
 Package: libcaja-extension1
 Architecture: amd64
@@ -979,6 +1194,7 @@ Description: libraries for Caja components
  .
  This package contains a few runtime libraries needed by Caja's
  extensions.
+X-Spaced-BT1: FiXbdoM5LZHHGBJKkEVztHWmdso=
 
 Package: libdecoration0t64
 Architecture: amd64
@@ -1004,6 +1220,33 @@ Description: Compiz window decoration library
  The window decoration library is responsible for drawing the window borders
  and title bar of windows managed by Compiz. It is used by window decorators
  like gtk-window-decorator.
+X-Spaced-BT1: RsxY2mCC37kAuHtKLoIOH8v248u++wLDvffzBzoCEN5IqUHJzaif+Q==
+
+Package: libdecoration0t64
+Architecture: amd64
+Version: 2:0.8.18-9+spaced12.26.4
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: compiz
+Maintainer: Hypra Team <bugs@hypra.fr>
+Installed-Size: 363
+Provides: libdecoration0 (= 2:0.8.18-9+spaced12.26.4)
+Depends: libc6 (>= 2.29), libx11-6, libxrender1 (>= 1:0.9.13)
+Breaks: libdecoration0 (<< 2:0.8.18-9+spaced12.26.4)
+Replaces: libdecoration0
+Filename: dists/spaced/main/binary-amd64/libdecoration0t64_0.8.18-9+spaced12.26.4_amd64.deb
+Size: 321932
+MD5sum: 81c0cf417bc1fcd1a395271f15fd9f22
+SHA1: fbe783376c537917154e0064a8e43b25bdef9bca
+SHA256: 3b57b14bdbf97f1e598e4971c76b230e152ef487dc18b954907728f7b84ab3ad
+SHA512: ffad1134d6d88a1a0db2c8baffadca1806666873075fdf1adb816606c434731d51dc53778fb75fbbaca3fa1e25b9cc1b248e9b43adeb85ec67e01960ee5e66ce
+Homepage: https://gitlab.com/compiz/compiz-core
+Description: Compiz window decoration library
+ The window decoration library is responsible for drawing the window borders
+ and title bar of windows managed by Compiz. It is used by window decorators
+ like gtk-window-decorator.
+X-Spaced-BT1: OCS46i+5cBvFiRkgaovbnaXqvJyfgRXXn74ddHLoJIjBREESh1vCeg==
 
 Package: libdecoration0t64
 Architecture: amd64
@@ -1029,6 +1272,7 @@ Description: Compiz window decoration library
  The window decoration library is responsible for drawing the window borders
  and title bar of windows managed by Compiz. It is used by window decorators
  like gtk-window-decorator.
+X-Spaced-BT1: wiL6uZbwHnqTB1eLZG2OKIFGJWbzK3rbxP3TZshubV5ZC0uGgRgk8Q==
 
 Package: libelogind-compat
 Architecture: amd64
@@ -1057,6 +1301,7 @@ Description: user, seat and session management library compatibility
  provides the necessary symlinks to allow binaries linked against libsystemd0
  to work with libelogind0. For full details of the compatibility see
  README.Debian.
+X-Spaced-BT1: mJY+BtEaCaN4umLhvmCR64CnPrk=
 
 Package: libelogind-compat
 Architecture: amd64
@@ -1085,6 +1330,36 @@ Description: user, seat and session management library compatibility
  provides the necessary symlinks to allow binaries linked against libsystemd0
  to work with libelogind0. For full details of the compatibility see
  README.Debian.
+X-Spaced-BT1: u35OICWJf6HqA2mFbKj+HJbmW9Y=
+
+Package: libelogind-compat
+Architecture: amd64
+Version: 257.13-1+spaced12.26.4
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: elogind
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 17
+Provides: libsystemd0 (= 257.13)
+Depends: libelogind0
+Conflicts: libsystemd0
+Breaks: libelogind0 (<< 246.10-4~)
+Replaces: libsystemd0
+Filename: dists/spaced/main/binary-amd64/libelogind-compat_257.13-1+spaced12.26.4_amd64.deb
+Size: 5344
+MD5sum: 80a4e9bd92e304abe68e8a2ddfabdfdb
+SHA1: b73187f6c8593db2bd05382b026a830dafeed970
+SHA256: eaa789ba18cca9ac92892db2452c02c37d61ac27132a43793adacc4efb4a1d63
+SHA512: 99f7fe43805f9abbc512bb92a8b68d1ae6dc6f0a539b720c74ec37ebf5af954ade7aa56ad70320ce677e4d44b6b38b3683ce7a720e952c862991b7c02ab02586
+Homepage: https://github.com/elogind/elogind
+Description: user, seat and session management library compatibility
+ The libelogind0 library is ABI compatible with libsystemd0. This package
+ provides the necessary symlinks to allow binaries linked against libsystemd0
+ to work with libelogind0. For full details of the compatibility see
+ README.Debian.
+X-Spaced-BT1: tzGH9shZPbK9BTgrAmqDDa/u2XA=
 
 Package: libelogind0
 Architecture: amd64
@@ -1106,6 +1381,7 @@ SHA512: 1aca7285330dd47717d800b468e5fcea9123ce6b87540bcd2070317fa9456065923cd173
 Homepage: https://github.com/elogind/elogind
 Description: user, seat and session management library
  This library provides runtime access to elogind session management.
+X-Spaced-BT1: cNudx6q9IpEBSX1pCUoFfHVj/sDAMAuQPWZNk0SsU9VOwZULGY3DtA==
 
 Package: libelogind0
 Architecture: amd64
@@ -1127,6 +1403,29 @@ SHA512: 4f00fbb961dbe2512953a2e04bc6d44ad0f7f21386be7089ed6ec2963a0055f9e97045ec
 Homepage: https://github.com/elogind/elogind
 Description: user, seat and session management library
  This library provides runtime access to elogind session management.
+X-Spaced-BT1: L+4A5EcIJQbf+ivN1IbJaVBGfa9r+XgRC7j9E+tvGekPHnTP/SehQA==
+
+Package: libelogind0
+Architecture: amd64
+Version: 257.13-1+spaced12.26.4
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: elogind
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 1154
+Depends: libc6 (>= 2.39), libcap2 (>= 1:2.10)
+Filename: dists/spaced/main/binary-amd64/libelogind0_257.13-1+spaced12.26.4_amd64.deb
+Size: 410576
+MD5sum: 74462a3cb763fc4df77e0ed0907ec7e7
+SHA1: c8e799f5d118a81795643a1b7d3021af4a999f24
+SHA256: 3fbd4d4bdebdd04da7fd6d7ad54e53b72d83f9482d6e536678f6cb703a4a21ef
+SHA512: d6bf4e4bc5efcdc1b0d03e906cebaaee8a0903d164695329a8ee9a33eb9a1feeccaaf25515b5bd887446a320c310ddfc61eeb4cda08250832b02baa914dcac97
+Homepage: https://github.com/elogind/elogind
+Description: user, seat and session management library
+ This library provides runtime access to elogind session management.
+X-Spaced-BT1: kFLtNue9BYw8zMw2cO6/OeFrZXJkFFKRTncDPH/KArZNmi0BrjwuXA==
 
 Package: libmarco-private2
 Architecture: amd64
@@ -1152,6 +1451,7 @@ Description: library for Marco window manager
  developed mainly for the MATE Desktop.
  .
  This package contains the library.
+X-Spaced-BT1: g4Xraa6VXHXxuBT6u+yPOJnTSPTf8yvyXemcg004fAd5UCCBqm1xRA==
 
 Package: libmarco-private2
 Architecture: amd64
@@ -1177,6 +1477,7 @@ Description: library for Marco window manager
  developed mainly for the MATE Desktop.
  .
  This package contains the library.
+X-Spaced-BT1: KshJ4iYG9Qh9/zXuuOJG5Y76aHyowUruLvv61Foy1Xdi9sTsq+voug==
 
 Package: libmate-panel-applet-4-1
 Architecture: amd64
@@ -1207,6 +1508,7 @@ Description: library for MATE Panel applets
  from weather forecast to system monitoring.
  .
  This package contains the MATE Panel applet library.
+X-Spaced-BT1: Ox47CvCBCskw3b6bPm4ZoPygUvM=
 
 Package: libpam-elogind
 Architecture: amd64
@@ -1232,6 +1534,7 @@ SHA512: 5ba8cc4656692f0cc892793272b8e81b4e87182354520f5585939e707533214c466332d8
 Homepage: https://github.com/elogind/elogind
 Description: elogind PAM module
  Plugable Authentication Module to register a session with elogind
+X-Spaced-BT1: IwUPXSsLd7n1QpK167DDSy8fpHr+zb3/tfgzMQ+h2A3b6rr3OsiRoA==
 
 Package: libpam-elogind
 Architecture: amd64
@@ -1257,6 +1560,33 @@ SHA512: 8f05f1c4ae8bb1f76bb670a1380894e164cb837fccdddc80ee3845da20e1ea5a51708f78
 Homepage: https://github.com/elogind/elogind
 Description: elogind PAM module
  Plugable Authentication Module to register a session with elogind
+X-Spaced-BT1: mqlAl+naUXx8/FawJ3Q3kDGyyksM/mA+3dJdCCfXhK6LVeNtjNEo7w==
+
+Package: libpam-elogind
+Architecture: amd64
+Version: 257.13-1+spaced12.26.4
+Multi-Arch: same
+Priority: optional
+Section: admin
+Source: elogind
+Origin: Devuan
+Maintainer: Mark Hindley <mark@hindley.org.uk>
+Installed-Size: 762
+Provides: default-logind, libpam-systemd, logind
+Depends: libc6 (>= 2.39), libcap2 (>= 1:2.10), libpam0g (>= 1.1.2), elogind (= 257.13-1+spaced12.26.4), libelogind-compat, libpam-runtime
+Conflicts: libpam-ck-connector
+Breaks: libpam-systemd
+Replaces: libpam-systemd
+Filename: dists/spaced/main/binary-amd64/libpam-elogind_257.13-1+spaced12.26.4_amd64.deb
+Size: 294572
+MD5sum: 379e39c78341afe5a28014272629e1f4
+SHA1: 237ebaf504597824608d8f0b23d73e8db6b39fa2
+SHA256: 9190ad501f9c8d14e84ccbe44ce7fee0cdc85f7f3fbac0ae28cbcd07b64895e5
+SHA512: a8909dea89ae5ce1be90cd2c014703e5a6df2a4a10c1434a3c25d915065a82aba3ad9eb4958db1e5eb448e89a1384154888b47ee9f94a73d0c35216dc867ab2b
+Homepage: https://github.com/elogind/elogind
+Description: elogind PAM module
+ Plugable Authentication Module to register a session with elogind
+X-Spaced-BT1: /FmoGhRc9BozmMfDaarCndJ6vp7CAcZezStTKrld/evF0YUobqqdxA==
 
 Package: marco-common
 Architecture: all
@@ -1280,6 +1610,7 @@ Description: lightweight GTK+ window manager for MATE (common files)
  developed mainly for the MATE Desktop.
  .
  This package contains the architecture independent files.
+X-Spaced-BT1: 3bGr5AcVzpI55UKA+//epYFHwyqR1+HihxppM7iV8nQBJe0F6FOrHIPTkmPnko7hiAH2eR9m7/BOfi1Q
 
 Package: marco-common
 Architecture: all
@@ -1303,6 +1634,7 @@ Description: lightweight GTK+ window manager for MATE (common files)
  developed mainly for the MATE Desktop.
  .
  This package contains the architecture independent files.
+X-Spaced-BT1: jxTgjSwbjZLY2w9j5p9D+xWz0tsGMOScsE8VMmEiTc11xuum2PMMvNBHQVMWNVpUVAPILlfLGAjvX7Ng
 
 Package: marco
 Architecture: amd64
@@ -1326,6 +1658,7 @@ Description: lightweight GTK+ window manager for MATE
  developed mainly for the MATE Desktop.
  .
  This package contains the marco window manager itself.
+X-Spaced-BT1: yvHSMxcfQn2OSN1HpiajDTeAabw=
 
 Package: marco
 Architecture: amd64
@@ -1349,31 +1682,7 @@ Description: lightweight GTK+ window manager for MATE
  developed mainly for the MATE Desktop.
  .
  This package contains the marco window manager itself.
-
-Package: mate-applet-brisk-menu
-Architecture: amd64
-Version: 0.6.2-2+spaced11.26
-Priority: optional
-Section: x11
-Source: brisk-menu
-Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Installed-Size: 417
-Depends: mate-panel (>= 1.22.0), libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.40.0), libgtk-3-0t64 (>= 3.19.12), libmate-menu2 (>= 1.22.0), libmate-panel-applet-4-1 (>= 1.22.0), libnotify4 (>= 0.7.0), libx11-6, dconf-gsettings-backend | gsettings-backend
-Filename: dists/spaced/main/binary-amd64/mate-applet-brisk-menu_0.6.2-2+spaced11.26_amd64.deb
-Size: 68156
-MD5sum: 08058b0cbb352c295eb74c2f3a58a053
-SHA1: a0be4cd5718bce68a34d210325d614fde1488f5f
-SHA256: 3606a8baaf58cb9f0c37ebc3a573c6066980a914d9d2aec97a5519d06558221e
-SHA512: 32d1d9e585004e4424f276a53b0c8d9f1655348c6fc3fead280d821064002e48ffb350f730a953a853f350a33417596bb6605cd7f6616a4bfddef1a41ae8dc87
-Homepage: http://www.mate-desktop.org/
-Description: Solus Project's Brisk Menu MATE Panel Applet
- The MATE Desktop Environment is the continuation of GNOME 2. It provides an
- intuitive and attractive desktop environment using traditional metaphors for
- Linux and other Unix-like operating systems.
- .
- Brisk Menu is a modern desktop menu for the MATE Desktop Environment
- providing the MATE Desktop with a first-class application and system
- menu applet.
+X-Spaced-BT1: TPct/TX2nejkWfCOrVZ+mk1nXx0=
 
 Package: mate-applet-brisk-menu
 Architecture: amd64
@@ -1399,6 +1708,7 @@ Description: Solus Project's Brisk Menu MATE Panel Applet
  Brisk Menu is a modern desktop menu for the MATE Desktop Environment
  providing the MATE Desktop with a first-class application and system
  menu applet.
+X-Spaced-BT1: vaGxR5C+Z+z6lOxG6Rh9l6U209Q=
 
 Package: mate-applet-brisk-menu
 Architecture: amd64
@@ -1424,6 +1734,7 @@ Description: Solus Project's Brisk Menu MATE Panel Applet
  Brisk Menu is a modern desktop menu for the MATE Desktop Environment
  providing the MATE Desktop with a first-class application and system
  menu applet.
+X-Spaced-BT1: P28CylaXalgP6sxOv7PTB7z3HM0=
 
 Package: mate-control-center-common
 Architecture: all
@@ -1450,6 +1761,7 @@ Description: utilities to configure the MATE desktop (common files)
  .
  This package contains the architecture independent files of MATE
  control center.
+X-Spaced-BT1: VpMCACB0CIfIampOn9FkkFOzGHtq8OdKmQGlOUJWeQfNa0rlYStJTX+jbOb//Ul1rv4AmJXAXzdVvcOM19xzFSbNzqXPFuHN/JtjfIurVDTZEacaxD3moUDuQbJqzaf7hEKEdCnaRt0dNeCY5boDOwySSvTUs0oJ
 
 Package: mate-control-center-common
 Architecture: all
@@ -1476,6 +1788,34 @@ Description: utilities to configure the MATE desktop (common files)
  .
  This package contains the architecture independent files of MATE
  control center.
+X-Spaced-BT1: sLFHY9seGutbWpFxA/ANsKdd6nEzJjYBXxmI6vdRHLaR4Br2OSJoamSNERa01MsMayC/IiYNvYKlKhwNwHKkT4IKBauAv4+4DxJnaAc3R+Fxh1eop47xWIEQ3ZMbhLb7b9zsv6EmUSuBFN2amsxzuC6m7KRpQAha
+
+Package: mate-control-center-common
+Architecture: all
+Version: 1.28.1-3+spaced12.26.4
+Priority: optional
+Section: x11
+Source: mate-control-center
+Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
+Installed-Size: 14528
+Depends: dconf-gsettings-backend | gsettings-backend
+Breaks: mate-control-center (<< 1.11.0)
+Filename: dists/spaced/main/binary-amd64/mate-control-center-common_1.28.1-3+spaced12.26.4_all.deb
+Size: 1312960
+MD5sum: ee446fd341de87a82ba27ac6c6cb0b9e
+SHA1: bd2b2eb69a8f21cf322afecf4515824c64f39a0a
+SHA256: c9e80235a6c4b6d1b5430a66552c9fb060c1240e8ef0a5cebc407cd9073eefa3
+SHA512: ba124753d4554c39968013fb91c25ad1906fa39cce0238754576d8d86f32ce0204a6931743d726c87e7ba92dc25e9fe18589b9b544de1b8b3fe7c81b1464267e
+Homepage: http://www.mate-desktop.org/
+Description: utilities to configure the MATE desktop (common files)
+ The MATE control center contains configuration applets for the MATE desktop,
+ allowing to set accessibility configuration, desktop fonts, keyboard
+ and mouse properties, sound setup, desktop theme and background, user
+ interface properties, screen resolution, and other MATE parameters.
+ .
+ This package contains the architecture independent files of MATE
+ control center.
+X-Spaced-BT1: jd4VPYsc6UcG95PmF5saVMDqwtUVl3rM7AIAXQc7zC67mW6tHEmRyVYgGWKNrgfSbl5eGZW3RfN30SrPtOX4uEESGTBHC8iC0/WUon9IJZ6oGJrTjMLAFzw9TJQVB3rWEmRvwe1BXe2yBoThhRYALRma3TCxXjCx
 
 Package: mate-control-center
 Architecture: amd64
@@ -1503,6 +1843,7 @@ Description: utilities to configure the MATE desktop
  It also contains a front end to these applets, which can also be
  accessed with the MATE panel or the Caja file manager.
 Commands: mate-about-me, mate-appearance-properties, mate-at-properties, mate-control-center, mate-default-applications-properties, mate-display-properties, mate-display-properties-install-systemwide, mate-font-viewer, mate-keybinding-properties, mate-keyboard-properties, mate-mouse-properties, mate-network-properties, mate-system-info, mate-thumbnail-font, mate-typing-monitor, mate-window-properties
+X-Spaced-BT1: c1KIbMkCMDAfAPn4ztp0MsXQeGYOh1XpOsBq72ZgE1NHTsChqYG2kA==
 
 Package: mate-control-center
 Architecture: amd64
@@ -1530,6 +1871,35 @@ Description: utilities to configure the MATE desktop
  It also contains a front end to these applets, which can also be
  accessed with the MATE panel or the Caja file manager.
 Commands: mate-about-me, mate-appearance-properties, mate-at-properties, mate-control-center, mate-default-applications-properties, mate-display-properties, mate-display-properties-install-systemwide, mate-font-viewer, mate-keybinding-properties, mate-keyboard-properties, mate-mouse-properties, mate-network-properties, mate-system-info, mate-thumbnail-font, mate-typing-monitor, mate-window-properties
+X-Spaced-BT1: DdhUmTtAExlUDx+JTzWzmMrHBC0pBraGxP/+LSE6aWOv0RLCAgT+qQ==
+
+Package: mate-control-center
+Architecture: amd64
+Version: 1.28.1-3+spaced12.26.4
+Priority: optional
+Section: x11
+Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
+Installed-Size: 1236
+Depends: caja-common (>= 1.8.0), desktop-file-utils, gsettings-desktop-schemas, libglib2.0-bin, marco-common (>= 1.18), mate-control-center-common (>= 1.28.1-3+spaced12.26.4), mate-desktop (>= 1.22), mate-icon-theme, mate-menus, mate-settings-daemon (>= 1.22), libaccountsservice1 (>= 26.27.3), libatk1.0-0t64 (>= 1.12.4), libayatana-appindicator3-1 (>= 0.2.92), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.10.0), libcanberra-gtk3-0 (>= 0.25), libcanberra0 (>= 0.2), libdconf1 (>= 0.14.0), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libgtop-2.0-11 (>= 2.22.3), libmarco-private2 (>= 1.22.2), libmate-desktop-2-17t64 (>= 1.28.2), libmate-menu2 (>= 1.22.0), libmatekbd4 (>= 1.18), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libudisks2-0 (>= 2.0.0), libx11-6, libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.0), libxklavier16 (>= 5.0), libxml2-16 (>= 2.14.1), libxss1
+Suggests: gconf2
+Breaks: ubuntu-mate-default-settings (<< 16.04)
+Filename: dists/spaced/main/binary-amd64/mate-control-center_1.28.1-3+spaced12.26.4_amd64.deb
+Size: 341864
+MD5sum: 04ff612a9eaa658b83ef0c2860877e4f
+SHA1: 6c4a486723a383a7e3b713f2aa101657781110a3
+SHA256: 79f1d0ac3e28dd69ed245e92ed3c1c6e94f4978e563061e70143fb4bbf941e12
+SHA512: 9c0cc47dfe9538e58826208531f5fc821ad21390d1dec018cf818ae188bd28232e46206002bacf4e7197fb9b6b3e339b934b5d9cb16124aa14f79c4690be53cc
+Homepage: http://www.mate-desktop.org/
+Description: utilities to configure the MATE desktop
+ The MATE control center contains configuration applets for the MATE desktop,
+ allowing to set accessibility configuration, desktop fonts, keyboard
+ and mouse properties, sound setup, desktop theme and background, user
+ interface properties, screen resolution, and other MATE parameters.
+ .
+ It also contains a front end to these applets, which can also be
+ accessed with the MATE panel or the Caja file manager.
+Commands: mate-about-me, mate-appearance-properties, mate-at-properties, mate-control-center, mate-default-applications-properties, mate-display-properties, mate-display-properties-install-systemwide, mate-font-viewer, mate-keybinding-properties, mate-keyboard-properties, mate-mouse-properties, mate-network-properties, mate-system-info, mate-thumbnail-font, mate-typing-monitor, mate-window-properties
+X-Spaced-BT1: N5DadvyCr59dTartiHYhkIT5XxU5+OEphxRoYky9UXHYmwYyTVKfIA==
 
 Package: mate-panel-common
 Architecture: all
@@ -1557,6 +1927,7 @@ Description: launcher and docking facility for MATE (common files)
  from weather forecast to system monitoring.
  .
  This package contains the architecture independent files.
+X-Spaced-BT1: oZqKrSJldEeMnx3cgOH8c5Yj8+4PB3X9Hzo4Yhgf3PrUZ0IaBdeYpH8E4ImWrIhBAK5nDyeBvJha7t7H71bTEIIU9FxmCobUiuGXxG9eaqS4yq1SKlsB/i48QmAJM8rLFPXdic+AtMyGCc6svW5wDOUW4R7+8ZCr
 
 Package: mate-panel
 Architecture: amd64
@@ -1582,28 +1953,7 @@ Description: launcher and docking facility for MATE
  functions, such as quick launch icons, the clock, the notification area,
  volume controls and the battery charge indicator, and utilities ranging
  from weather forecast to system monitoring.
-
-Package: spaced-mate-default-settings
-Architecture: all
-Version: 12.26.2-6
-Priority: optional
-Section: x11
-Maintainer: Spaced Linux Team
-Provides: debian-mate-default-settings (= 1.26.1-3), mint-mate-default-settings, ubuntu-mate-default-settings
-Depends: accountsservice, caja-admin, cups-browsed, dconf-gsettings-backend, fonts-roboto-unhinted, gigolo, gnome-keyring, libcanberra-gtk3-module, mozo, pulseaudio-module-bluetooth, pulseaudio-utils, timeshift, tzdata, unrar-free, wmctrl, x11-xserver-utils, xdg-user-dirs, xdg-desktop-portal, xdg-desktop-portal-gtk, zenity, spaced-themes (= 12.26.2-6), spaced-wallpapers (>= 2026.12-2)
-Conflicts: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
-Replaces: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
-Filename: dists/spaced/main/binary-amd64/spaced-mate-default-settings_12.26.2-6_all.deb
-Size: 4232076
-MD5sum: 7ec35ac2412435909f49c9a1c0344012
-SHA1: 56f644fa7d2b35fdd33d66158351193f7bf991f7
-SHA256: e87c0ef5de4c7fad787d72f7cb9222b15bde2c3e740abe154104f4e3beeb6fed
-SHA512: cd66132dec0c999b6a5c49f3391faea7b8d440e6a544c889fd97e16bb002694930b339cb8eddc6559cb399749929275413d25431fa0c459cdf3a730740f21fa5
-Description: Spaced Linux desktop settings and integration
- Supplies the MATE defaults capability required by mate-session-manager and
- the maintained Spaced desktop themes, icons, utilities, panel layouts, and
- integration defaults. Upgrading this package delivers Spaced desktop fixes
- to an installed system without requiring a new ISO.
+X-Spaced-BT1: cpWGL02/9gGUkM+xQ3Fj94r4LwOyFKrNalsEqYzatcvgN8e6ZmHCIdVWVsnVt4tvCdndJYm844xIu6no
 
 Package: spaced-mate-default-settings
 Architecture: all
@@ -1627,6 +1977,7 @@ Description: Spaced Linux desktop settings and integration
  the maintained Spaced desktop themes, icons, utilities, panel layouts, and
  integration defaults. Upgrading this package delivers Spaced desktop fixes
  to an installed system without requiring a new ISO.
+X-Spaced-BT1: ZSZ9Q8YwamGz8jwlLv0smL5RB2gA0txvYmh2LwuIeuR4K/rcNel+w0Hkoyh/vUX1wvY/x174Bl5SLfd+YArEXoyLzz48LucKA9HrtfMHZGaAX9GOT6lZlvm1+tL2CKBenatkhpXI7n1yo95fVR/yvu1wBrLeeQeGumxHRNxmB7rm1IMaIMP0GlqfDyN2hsYogFWaFRn2LcgYJMIb1EqczRN8X0FkE3rKfbn62ftNQNV5yqxSr+r7AIjwKSj6CLlRXWf1l/PDY6rn8o7LJcWqJNcILE5m32KH+QB2X/MlLhAidjAqPoW/XH88mIM+Ucq6IMJOfkkMeEjHRLXNFm2wXeU6FqIrqqG6tW2GqzE3pcjylnQpj4owD9Vj5uayOrFuRgDUBf68d83PmcFngY44Vb8qcpW6wfKxJ3F98a0q7kb2EyLcbVk/RAvBSwdUD3d5RJ1nxw==
 
 Package: spaced-mate-default-settings
 Architecture: all
@@ -1650,29 +2001,31 @@ Description: Spaced Linux desktop settings and integration
  the maintained Spaced desktop themes, icons, utilities, panel layouts, and
  integration defaults. Upgrading this package delivers Spaced desktop fixes
  to an installed system without requiring a new ISO.
+X-Spaced-BT1: 0JguPnfaEIWorDY9T76YdfQpbr4F9eV7UWG3OcON5Cgv+SfqmTwc5zB3Wb83F6NaoeBX7F+qkdplOWdzb+FhSJmpfGleEcPSsb6XTJqbMHHfua6cD7h4J5GmL9cTKjgbYBeqQb6dom0x32lHK43RnY0flXk27a71EH0DQe1hbNYkZDyEFUeDFRVb67WItsfxFVlO/Ol4TbaT4nG5FBdeKxc5K2ZsxG0B7WiJjAzp7KSrJcMq0L9/k6lBtStPJW3HZNOvs6XQPsDUk9eGjavjcUxuGyfnFagv5PuN0JSMqY6FTKCVVVrNSLAQPdzBcwpRtOcIUSB3Im+W5VplVRd2PMqmnI9g+OolvRnuPLBSwlOBzJowX5A9zAFLsBT08u1z5Uh6TJnyMzCfgvEgQU7phQ0Kc4SZi84MkaNTsRZReCyt5TTu+a4lnfSwSao7OKZUTptkvw==
 
-Package: spaced-meta
+Package: spaced-mate-default-settings
 Architecture: all
-Version: 12.26.2-6
+Version: 12.26.4-1
 Priority: optional
-Section: metapackages
+Section: x11
 Maintainer: Spaced Linux Team
-Provides: spaced-release
-Depends: base-files, anacron, eject, flatpak, libpam-gnome-keyring, libfuse2t64, libmarco-private2 (>= 1.26.2-6+spaced9.26.1), cups-browsed, spaced-mate-default-settings (= 12.26.2-6), spaced-nm-focus (= 12.26.2-6), spaced-themes (= 12.26.2-6), spaced-wallpapers (>= 2026.12-2), spaced-welcome (>= 0.1.23), spaced-monitor (>= 0.1.11), accountsservice, amdgpu-top, atril, avahi-daemon, avahi-utils, bluez, bluez-firmware, bluez-tools, btop, ca-certificates, cairo-dock-core, caja, caja-admin, caja-share, chrony, compiz, compiz-mate, compiz-plugins-extra, compiz-plugins-main, compizconfig-settings-manager, console-setup, cups, cups-client, cups-filters, cups-ipp-utils, curl, dbus-x11, dconf-gsettings-backend, devuan-keyring, dkms, dosfstools, efibootmgr, elogind, engrampa, eom, fastfetch, firmware-amd-graphics, firmware-atheros, firmware-brcm80211, firmware-intel-graphics, firmware-intel-misc, firmware-intel-sound, firmware-iwlwifi, firmware-mediatek, firmware-misc-nonfree, firmware-nvidia-graphics, firmware-realtek, firmware-sof-signed, fonts-dejavu-core, fonts-noto-cjk, fonts-roboto-unhinted, gdebi, gdebi-core, gigolo, gir1.2-gtk-3.0, git, gnome-keyring, grub-efi-amd64-bin, grub-pc-bin, gvfs-backends, hplip, htop, ipp-usb, iw, libcanberra-gtk3-module, libelogind-compat, libgl1-mesa-dri, libglib2.0-bin, libnss-mdns, libpam-elogind, lightdm, lightdm-gtk-greeter, linux-headers-amd64, linux-image-amd64, locales, mate-applet-brisk-menu, mate-calc, mate-control-center, mate-desktop, mate-media, mate-menus, mate-notification-daemon, mate-panel, mate-polkit, mate-power-manager, mate-screensaver, mate-session-manager, mate-settings-daemon, mate-terminal, mate-user-guide, mate-utils, mesa-utils, mesa-vulkan-drivers, mintstick, mozo, network-manager, network-manager-applet, nm-connection-editor, nvtop, openssh-client, os-prober, papirus-icon-theme, pciutils, pkexec, pluma, polkitd, printer-driver-brlaser, printer-driver-escpr, printer-driver-foo2zjs, printer-driver-gutenprint, printer-driver-hpcups, printer-driver-postscript-hp, printer-driver-splix, pulseaudio, pulseaudio-module-bluetooth, pulseaudio-utils, python3, python3-caja, python3-gi, python3-packaging, python3-psutil, python3-xdg, rfkill, rsync, samba, smbclient, sudo, system-config-printer, sysvinit-core, timeshift, tzdata, unrar-free, usbmuxd, usbutils, util-linux, util-linux-extra, wget, wireless-regdb, wmctrl, wpasupplicant, wsdd, x11-utils, x11-xkb-utils, x11-xserver-utils, xbase-clients, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-user-dirs, xdg-utils, xdotool, xserver-xorg-input-libinput, xserver-xorg-video-all, xserver-xorg-video-amdgpu, xserver-xorg-video-ati, xserver-xorg-video-fbdev, xserver-xorg-video-intel, xserver-xorg-video-nouveau, xserver-xorg-video-radeon, xserver-xorg-video-vesa, xvfb, yelp, zenity, zstd
-Recommends: fonts-noto-cjk
-Breaks: base-files (<< 13)
-Replaces: base-files (<< 13)
-Filename: dists/spaced/main/binary-amd64/spaced-meta_12.26.2-6_all.deb
-Size: 3924
-MD5sum: 5d7a8f1bd20cc9789971764ae85bb73c
-SHA1: 8c63505e67550be24ce754cb37e87130b3b9d96f
-SHA256: de0a6e0e6093f86f93f2b48bd3ad121e961e57703e5ac91e7bc772b055a9798b
-SHA512: e988c6727036c97206d0032f683cd3501e6776dd1c8860d3fbd9cff3569551da2d75de58538ff24742254d4e470f8da624c34df3040e5365c5846bb563d24670
-Description: Spaced Linux release version tracking
- Tracks the Spaced Linux release version and independently maintained Welcome
- package so that in-place OS updates deliver the complete desktop. The
- installed version is written to /etc/os-release, and upgrading this package
- upgrades the reported Spaced Linux version to match the release.
+Provides: debian-mate-default-settings (= 1.26.1-3), mint-mate-default-settings, ubuntu-mate-default-settings
+Pre-Depends: cups-browsed, network-manager
+Depends: accountsservice, adduser, caja-admin, cups-browsed, dconf-gsettings-backend, fonts-roboto-unhinted, gigolo, gnome-keyring, gpgv, libcanberra-gtk3-module, mozo, pulseaudio-module-bluetooth, pulseaudio-utils, python3-libtorrent, timeshift, tzdata, unrar-free, wmctrl, x11-xserver-utils, xdg-user-dirs, xdg-desktop-portal, xdg-desktop-portal-gtk, zenity, spaced-themes (= 12.26.4-1), spaced-wallpapers (>= 2026.12-3)
+Conflicts: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
+Replaces: debian-mate-default-settings, mint-mate-default-settings, ubuntu-mate-default-settings
+Filename: dists/spaced/main/binary-amd64/spaced-mate-default-settings_12.26.4-1_all.deb
+Size: 4288064
+MD5sum: 75c49a62afad8ca7915519753414af17
+SHA1: 81ad8ad862eb5eca866b3811bf22bc40baca7a9b
+SHA256: a50d7fada20665a5d2048693a8b32369afecd76c980931475aac38c1ce37b1d4
+SHA512: fdd46e458e1cc7f25d23e28ddc18f4e85cf507cc789a664c87726604171196b3ad4834d2dde71e15ffacdd70ab724b8a8149ff57e4866a8e013ca5f7b996d422
+Description: Spaced Linux desktop settings and integration
+ Supplies the MATE defaults capability required by mate-session-manager and
+ the maintained Spaced desktop themes, icons, utilities, panel layouts, and
+ integration defaults. Upgrading this package delivers Spaced desktop fixes
+ to an installed system without requiring a new ISO.
+X-Spaced-BT1: xUMfYrssjuCRknzR7r6jK8GBCRfZ0s8m+3YBEtqbQx17jgmzVenl70NHeizLvDDOdPx7Lj3pO169mqEtF6709ZT3gfhzXLXhdJFm12z9439MrRnAMPCmruirzx17vPgOgzGcHncJnGkqFJUsfzEVOTJuE7qnADDXklEKSEb8H/Ku1MIGxy4m6x0RWrfg322gzlFVRXOsiV6xwJ7jOIH5ldx/7Et174/4nWcZ8HmVlpi+RGX42w8sKjGkRUHeM7NZygMM+mrkvFwiqHgMrfxkqa+J3u9iEfbjmHtp0hsrtiW1yXKUKl91HTLpXymC3tgFqdJTgXopMUIrCGXLnU6WrgxujGGL+JqWMYcSsEnfunmb23Fx8P3h2oQjxd172wP9B70oO4kPQkMdcfzKWtBRQFwhzOGB6KDUv3xY1X35bQyRuBOLYJ9gy5C1daVsRG+Su4CZSw==
 
 Package: spaced-meta
 Architecture: all
@@ -1696,6 +2049,7 @@ Description: Spaced Linux release version tracking
  package so that in-place OS updates deliver the complete desktop. The
  installed version is written to /etc/os-release, and upgrading this package
  upgrades the reported Spaced Linux version to match the release.
+X-Spaced-BT1: +uXT64wYvYZFgEIa29wW4MdFwwE=
 
 Package: spaced-meta
 Architecture: all
@@ -1719,6 +2073,31 @@ Description: Spaced Linux release version tracking
  package so that in-place OS updates deliver the complete desktop. The
  installed version is written to /etc/os-release, and upgrading this package
  upgrades the reported Spaced Linux version to match the release.
+X-Spaced-BT1: uqALAjm493UOh5oEaXYkcYG8lv0=
+
+Package: spaced-meta
+Architecture: all
+Version: 12.26.4-1
+Priority: optional
+Section: metapackages
+Maintainer: Spaced Linux Team
+Provides: spaced-release
+Depends: base-files, anacron, eject, flatpak, libpam-gnome-keyring, libfuse2t64, libmarco-private2 (>= 1.26.2-6+spaced9.26.1), cups-browsed, spaced-mate-default-settings (= 12.26.4-1), spaced-nm-focus (= 12.26.4-1), spaced-themes (= 12.26.4-1), spaced-wallpapers (>= 2026.12-3), spaced-welcome (>= 0.1.24), spaced-monitor (>= 0.1.12), accountsservice, avahi-daemon, avahi-utils, bluez, bluez-firmware, bluez-tools, ca-certificates, caja, caja-admin, caja-share, chrony, compiz, compiz-mate, compiz-plugins-extra, compiz-plugins-main, compizconfig-settings-manager, console-setup, cups, cups-client, cups-filters, cups-ipp-utils, curl, dbus-x11, dconf-gsettings-backend, devuan-keyring, dkms, dosfstools, earlyoom, efibootmgr, elogind, firmware-amd-graphics, firmware-atheros, firmware-brcm80211, firmware-intel-graphics, firmware-intel-misc, firmware-intel-sound, firmware-iwlwifi, firmware-mediatek, firmware-misc-nonfree, firmware-nvidia-graphics, firmware-realtek, firmware-sof-signed, fonts-dejavu-core, fonts-noto-cjk, fonts-roboto-unhinted, gir1.2-gtk-3.0, gnome-keyring, grub-efi-amd64-bin, grub-pc-bin, gvfs-backends, ipp-usb, iw, libcanberra-gtk3-module, libelogind-compat, libgl1-mesa-dri, libglib2.0-bin, libnotify-bin, libnss-mdns, libpam-elogind, lightdm, lightdm-gtk-greeter, linux-headers-amd64, linux-image-amd64, locales, logrotate, mate-applet-brisk-menu, mate-control-center, mate-desktop, mate-media, mate-menus, mate-notification-daemon, mate-panel, mate-polkit, mate-power-manager, mate-screensaver, mate-session-manager, mate-settings-daemon, mate-terminal, mate-utils, mesa-utils, mesa-vulkan-drivers, network-manager, network-manager-applet, nm-connection-editor, openssh-client, os-prober, papirus-icon-theme, pciutils, pkexec, polkitd, printer-driver-brlaser, printer-driver-escpr, printer-driver-foo2zjs, printer-driver-gutenprint, printer-driver-hpcups, printer-driver-postscript-hp, printer-driver-splix, pulseaudio, pulseaudio-module-bluetooth, pulseaudio-utils, python3, python3-caja, python3-gi, python3-libtorrent, rfkill, rsync, samba, smbclient, sudo, sysvinit-core, timeshift, tzdata, usbutils, util-linux, util-linux-extra, wget, wireless-regdb, wmctrl, wpasupplicant, wsdd, x11-utils, x11-xkb-utils, x11-xserver-utils, xbase-clients, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-user-dirs, xdg-utils, xdotool, xserver-xorg-input-libinput, xserver-xorg-video-amdgpu, xserver-xorg-video-ati, xserver-xorg-video-fbdev, xserver-xorg-video-intel, xserver-xorg-video-nouveau, xserver-xorg-video-radeon, xserver-xorg-video-vesa, zenity, zram-tools, zstd
+Recommends: fonts-noto-cjk, amdgpu-top, atril, btop, cairo-dock-core, engrampa, eom, fastfetch, gdebi, gdebi-core, gigolo, hplip, mate-calc, mate-user-admin, mate-user-guide, mintstick, mozo, nvtop, pluma, system-config-printer, unrar-free, yelp
+Breaks: base-files (<< 13)
+Replaces: base-files (<< 13)
+Filename: dists/spaced/main/binary-amd64/spaced-meta_12.26.4-1_all.deb
+Size: 5452
+MD5sum: 4d3b2ca03c19da6b54fccba19b346b0f
+SHA1: 879cae7df987b664d424d1105d6acb31ebfe7778
+SHA256: 33582340117a34a0ad2b1101ee63ec1e3a63e115b448d8369764efacf1dc4812
+SHA512: 3a587370fcd290d42bd137a3937c5878784b885fb8b576df4d483e46ba1c68e6670a442f58727744e09721e87cf2147051ff901082b3c1c7f22294c6e9018554
+Description: Spaced Linux release version tracking
+ Tracks the Spaced Linux release version and independently maintained Welcome
+ package so that in-place OS updates deliver the complete desktop. The
+ installed version is written to /etc/os-release, and upgrading this package
+ upgrades the reported Spaced Linux version to match the release.
+X-Spaced-BT1: h5yuffmHtmTUJNEQXWrLMev+d3g=
 
 Package: spaced-monitor
 Architecture: all
@@ -1739,6 +2118,7 @@ Description: See what your computer is doing
  A system monitor for Spaced Linux: CPU, GPU, memory and GPU-memory
  gauges, temperature graphs, disk and network activity, and the programs
  using them, in one easy-to-read GTK 3 window. No systemd.
+X-Spaced-BT1: gRJaBgEaoAV1f6Kqy6g1iELddcw=
 
 Package: spaced-monitor
 Architecture: all
@@ -1759,24 +2139,28 @@ Description: See what your computer is doing
  A system monitor for Spaced Linux: CPU, GPU, memory and GPU-memory
  gauges, temperature graphs, disk and network activity, and the programs
  using them, in one easy-to-read GTK 3 window. No systemd.
+X-Spaced-BT1: uvFIRWrUJFmBN9w8svObzS0bdyQ=
 
-Package: spaced-nm-focus
-Architecture: amd64
-Version: 12.26.2-6
+Package: spaced-monitor
+Architecture: all
+Version: 0.1.12
 Priority: optional
-Section: x11
+Section: utils
 Maintainer: Spaced Linux Team
-Depends: libc6, libgtk-3-0t64, network-manager-applet
-Filename: dists/spaced/main/binary-amd64/spaced-nm-focus_12.26.2-6_amd64.deb
-Size: 2948
-MD5sum: a60f2edd0392dabdf967a529bc341673
-SHA1: add99b68ceefe0d62bf1e74920a88b8a151ee1cf
-SHA256: 7811f1a6df60298878c6f5ec1ff7ed082d2f26634f65b41a8c5ef5a553671027
-SHA512: 0d7c7cc39ace7fc77c3baa889f49c1a31b5ea4e12b191074a3b0d1f1e79f894fc52431e0a318a98575ac7e6abb8be27e099c9788ba93d931468f94f00dda4b61
-Description: Focus the password field in nm-applet's Wi-Fi dialogs
- A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
- password field when a Wi-Fi network asks for one. libnma 1.10 no longer
- focuses that field itself.
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-cairo, python3-psutil
+Recommends: iproute2
+Filename: dists/spaced/main/binary-amd64/spaced-monitor_0.1.12_all.deb
+Size: 74708
+MD5sum: 03ca046d05c3128f3c5785841dd31dd7
+SHA1: ac06a6401a70d8648e8d117637303bc115e2c10b
+SHA256: de6e3c019da0b73754995d4fb895b2784f17d67d69a7157b6a5c237bc9cfabba
+SHA512: b1bbc1728a8c5c6dbb37ad252883ebbcda0f4715890142b9d19445adebcd5e9bd1f9691ff880076e6b0aa058c73192f776c54df41c17f8c0385ff949da284302
+Homepage: https://github.com/crhy/spacedmonitor
+Description: See what your computer is doing
+ A system monitor for Spaced Linux: CPU, GPU, memory and GPU-memory
+ gauges, temperature graphs, disk and network activity, and the programs
+ using them, in one easy-to-read GTK 3 window. No systemd.
+X-Spaced-BT1: rAamQBpw2GSOjRF2NzA7wRXiwQs=
 
 Package: spaced-nm-focus
 Architecture: amd64
@@ -1795,6 +2179,7 @@ Description: Focus the password field in nm-applet's Wi-Fi dialogs
  A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
  password field when a Wi-Fi network asks for one. libnma 1.10 no longer
  focuses that field itself.
+X-Spaced-BT1: zgHA801fnoBpsPmI8D1c85sTgVU=
 
 Package: spaced-nm-focus
 Architecture: amd64
@@ -1813,6 +2198,26 @@ Description: Focus the password field in nm-applet's Wi-Fi dialogs
  A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
  password field when a Wi-Fi network asks for one. libnma 1.10 no longer
  focuses that field itself.
+X-Spaced-BT1: DWhnFBS49DAu4ek0MhgFjW8+hVY=
+
+Package: spaced-nm-focus
+Architecture: amd64
+Version: 12.26.4-1
+Priority: optional
+Section: x11
+Maintainer: Spaced Linux Team
+Depends: libc6, libgtk-3-0t64, network-manager-applet
+Filename: dists/spaced/main/binary-amd64/spaced-nm-focus_12.26.4-1_amd64.deb
+Size: 3912
+MD5sum: 4a9254d7dfdda3ae099103be52be3ab5
+SHA1: 9e3467664ffa7c79f3d3e2864b702461e5dede74
+SHA256: c0b4566899b6ea940890c01712f713a9394494830b98dac0fad7233eb45788f8
+SHA512: 6a680583eec67e8524f2fee2c6bc28c13a26ee7c7721c65b336cbc3310a48259b9d711ce564c4ab67e74c06f7c1d33aaa24a064d0b98ed4a66ca741b0a22e675
+Description: Focus the password field in nm-applet's Wi-Fi dialogs
+ A GTK 3 module, loaded only into nm-applet, that puts the cursor in the
+ password field when a Wi-Fi network asks for one. libnma 1.10 no longer
+ focuses that field itself.
+X-Spaced-BT1: njRnZk/6fHnz0+KGS3AkYeXe3nQ=
 
 Package: spaced-themer
 Architecture: all
@@ -1841,25 +2246,36 @@ Description: Per-workspace wallpaper and Conky theming for Spaced Linux
  have it start with the session; "spaced-themer disable" turns it back off.
  Conky itself is optional: install it with "sudo apt install conky-all" for
  the workspace Conky widgets.
+X-Spaced-BT1: NZ5OueMfVTsZRNUq2SsVGB3fQCg=
 
-Package: spaced-themes
+Package: spaced-themer
 Architecture: all
-Version: 12.26.2-6
+Version: 1.6.0
 Priority: optional
 Section: x11
 Maintainer: Spaced Linux Team
-Breaks: spaced-mate-default-settings (<< 9.26.3-1)
-Replaces: spaced-mate-default-settings (<< 9.26.3-1)
-Filename: dists/spaced/main/binary-amd64/spaced-themes_12.26.2-6_all.deb
-Size: 4710364
-MD5sum: d78f70dae32d58cebf37be6e7037db21
-SHA1: 5c00c346033b201a74309114b9f594d89a83323a
-SHA256: a62780e0aeadecf2f34578178994ef47b11b5e0130d130fab4d960acfa06db53
-SHA512: 8898af74710f20a189156e8490e49d28954f3e064e7edd5c86d59bf3db3db6cf657b4d37015b890ac75348806ff005f0e011401c488f54c9d100abef459b0e04
-Description: Spaced Linux MATE themes, icons, and boot artwork
- Supplies the selectable Spaced GTK/Metacity themes, icon themes including
- the Brisk start-here mark, the theme registry, and the GRUB theme.
- Upgrading this package refreshes the compiled icon caches.
+Depends: python3, python3-gi, gir1.2-gtk-3.0
+Recommends: conky-all
+Filename: dists/spaced/main/binary-amd64/spaced-themer_1.6.0_all.deb
+Size: 35176
+MD5sum: adcbd3e7a1b3bbe4d8e36aa949a0a5d4
+SHA1: 2e34e26df023cbbf1fe9f88b204cde3024345991
+SHA256: 88cdf19705be32846c1ccc4d90ff4bff783bec889918e060efc05512c212eefd
+SHA512: 502d99d3ffb4345583259fd270a8abbe5804de02d795bc1536947b885cfecb9efa866816ec2a7e5ede700b12f37e22102258a2fc0be2f9eb4b111e570f5e8232
+Description: Per-workspace wallpaper and Conky theming for Spaced Linux
+ Spaced Workspaces (the spacedthemer component) gives each Compiz cube face
+ its own wallpaper, Conky widgets, desktop icons, icon theme, mouse pointer,
+ fonts and apps-menu button. It detects the current workspace from X
+ properties without polling, so it idles at no CPU cost, and its settings
+ window is a plain GTK 3 tool that follows the active desktop theme.
+ .
+ The component is installed but OFF by default: it has no autostart entry
+ until it is enabled. Run "spaced-themer enable" (or the "Start at login"
+ switch in its settings window, menu > Preferences > Spaced Workspaces) to
+ have it start with the session; "spaced-themer disable" turns it back off.
+ Conky itself is optional: install it with "sudo apt install conky-all" for
+ the workspace Conky widgets.
+X-Spaced-BT1: LjTibfAjy78f6fiLIEzeMCQ0WZE=
 
 Package: spaced-themes
 Architecture: all
@@ -1879,6 +2295,7 @@ Description: Spaced Linux MATE themes, icons, and boot artwork
  Supplies the selectable Spaced GTK/Metacity themes, icon themes including
  the Brisk start-here mark, the theme registry, and the GRUB theme.
  Upgrading this package refreshes the compiled icon caches.
+X-Spaced-BT1: kkheX+1sO87wywKshTs3agSPxinPjwplJ6jgdWHOZG97XDw09J0HwPGPCiIbSyfSNJVesnwJrk+fCTV+foGppiNqp5hMsY8nLDxLjACL7go0/CRjotTOUWgGy+0QW6WS/HBpk35lS5i9y+TscvFy6Urikp7HM1GaeK9efKh0jNWK+04mlm3vKb0p35SKoWFLWUZU2+eX1NeYMWkCj3XpQWa+ZKf9uXca7dp0Ndud/kRI83xiBBN0aq3xJfJlXgsQgsSajzumZqB6L8Q96StYrb4JN+YaX/wFvWci3/Uj81LcC2RiVYK9DVsV3gpzFccJfbjPumfEyY1IeLAI6SOQaYkrWrIuvuYzao0A+aC2fSeo1q09c7t1ckS9SXBmvUQzWwiI1nlWEu+ImaGuFWmzXHp9qWtsqGWgEWK8wGpm/d2sGff50+acvL+tUafeCiwW8dYViK0+pgPlnFZMR04lmshvuGdclAKY
 
 Package: spaced-themes
 Architecture: all
@@ -1898,6 +2315,27 @@ Description: Spaced Linux MATE themes, icons, and boot artwork
  Supplies the selectable Spaced GTK/Metacity themes, icon themes including
  the Brisk start-here mark, the theme registry, and the GRUB theme.
  Upgrading this package refreshes the compiled icon caches.
+X-Spaced-BT1: nomYO7qZeodwW8LyRE/QzR00OYx6ysKq3Qn3q6/IphlqqrJD2nQ8+VY5+RxqurAT1kYf9yydglkhbJ2X0W02ivfx0cnbJB77C0a3qz0/vzcUyud+Y9DldOE/S/rFzrXpqwWX9rx/7z6Wsq2gryOSG6thd5A94Gsrv2/9QcuJTzIAClxM9/O7rkExZ14jAnCCe8k4qz5mZKnk5NC3zM8QnLPmKUO8dURnDkny76ul2KEIOMhucxq3lfS2grbdy4suL33YBlq1fMnSU+QwQoIU7KhMzNCUyimpQmpSMrdAnI/oRZEbEgLeSmM/4lPRC5Unw7zkGaErQbmkX9H/iyfebt8zId4evZ3ZAgOeNj7Ho/1AuCXV3N5j9XKq/QDrl6gdrFIgdf2Rf0utzlZIib0vqDLTQOs2EolXe/yP3rIa/95WlxO8Qfgqk7nWhUbkVHWaovVQD9B8uKDOWNvZWWxTuhaFsPsgIFA/
+
+Package: spaced-themes
+Architecture: all
+Version: 12.26.4-1
+Priority: optional
+Section: x11
+Maintainer: Spaced Linux Team
+Breaks: spaced-mate-default-settings (<< 9.26.3-1)
+Replaces: spaced-mate-default-settings (<< 9.26.3-1)
+Filename: dists/spaced/main/binary-amd64/spaced-themes_12.26.4-1_all.deb
+Size: 5201344
+MD5sum: 89581b1ba89c8397893ba11920817462
+SHA1: 1b9d29307e0aaa05a15274a23a2748218a25e7c1
+SHA256: 3d97397054f203df7a60eea60e178b7f1f0c782c98e7c8a74dd319587816c035
+SHA512: 053fc9cc194c31a836f044e7f8e1ba6469b3af2817ebbf96ab85ac7b7614615c502959abde1ff7ca066a6e436a5b0ce9c7910ec34265f41de4691cf19627ec26
+Description: Spaced Linux MATE themes, icons, and boot artwork
+ Supplies the selectable Spaced GTK/Metacity themes, icon themes including
+ the Brisk start-here mark, the theme registry, and the GRUB theme.
+ Upgrading this package refreshes the compiled icon caches.
+X-Spaced-BT1: 1gdvDs7CUyaaZFnelauabrqQG7E77p19x35dw4rwiwQlkYwxAGjRMkahjHb6Aii6nZ+LTSc0uBUuKGDYADZr25Onu+37iM34yG38JuTFTrS9cFwQvnx6HQ5RB/6DhPuTxlnap507dkvZ2VQUROe2j1SGaLHgbewbzFWVmOXs81hFJcG2wKb7048en5pytM6bdixqFGnekuLKlPbppSbgU/sXqqXOJYP57HAhlH05641kaiGtBfuk/0TO+PRLrFAwHpgdrKHMoGwjh64ta8KZclhC+Gzeu2jUADfcTAHCoo9m7osvcy1RdkQfZ2/UXzc7YnIHPwFzp4QUGqma2/Gqc5uNCC4yIocJnH+ihNmvpMwXYX6LcUzAg/lUjQ57eZJbA17g4zxyJ1pQRc5lqZSrz2e6PdTweszN0jyezahJ5h3tHQBaCUsnyjF0SHXoDADq9tYBn89bJDYTgUgYiWDvMS1Q73Aao44TQzmV6aV+YJ7HL+eJ1/X7G8l6QseNqdZuRxPfiDPKW6UM6IVD1LaGXQ==
 
 Package: spaced-wallpapers
 Architecture: all
@@ -1917,6 +2355,7 @@ Description: Spaced Linux wallpapers and background catalog
  Supplies the Spaced wallpaper collection and the MATE background catalog
  that registers it. Versioned independently of the OS because the artwork
  rarely changes.
+X-Spaced-BT1: JDN5o2ckh6LfQ+7sPlZPaUeVVDiAzR2QfNYy8Q8Gc45MjO6t44sxfq68avx9rTEEjIozV2Ke7v+X0vzbCeJFp2iGRJEjIxDjOTOW7K5cmt+3McR+pA7SPNeQbEBJZ9lA8wsWisoEFSohrehgaNOb/GUpR7XBf1Vg8SdY5E2M7H0qu9Nnao1FGOiCHlO5No2gcRw1f8B9jGa7yM5RTWzFswMGZw1J3GR00nLtTuXN4engZV5yNRu/8tf9Igi4Q+KvV3y8d0U/Gwjt6mYqYQ+zK5T1EtuDlEe3i5OlWF8HOXE3ytd1on8i3HRSZ409jk3R41GfRNsGlVvLyez1AtjY2A4gTSQQ6mgrCvdGQCRmmmj90YvWtIlzsR+yeKm8lhwvIajkv6kdALRchzM+ds9DgtOplfPJeghxExSMRv5voyncisu4Zx0tjSxPjP23QYfHYwfCNFv/lIPsJacYdgF7Ccm8jfyAbg9LczD/P7+rLlwwbuNlkisF6saEC9JksHPML8Kl3mLvu/VmnH0fWMoOLvN/jFrMiE8o+ac0wdsZNV4RpNDJzVH0NsGcBROKYn3/L3q9zpHowLq1N+bPVnjy1CLrriB9izAY/677B5F78YAMAwQmeFCAAlKTLJadZPdNNZYDip7RS0Y8JOo30mlQRprhXIqYz4wFiTN5EdI7WQlJEwGp5XtqnvdjNSCZrpXeruagTNOZ7L2o7EbglEz4qw85C9gBLpSdVSDTq7NGhy26hQwzlAyfHkg3AqaUIzGEAUMgRrKAGCXkGkbEAq/tRWQUyY66i0gxhzBo463iSpwM3M2/0woNTs3EhePr9CcCDEWtNkzdBJwF5nPus4wfjAu68C1+BtzUKG+71ProNC8nhPxtjYDk6AOKB+xD5SIVsVz8DPTsqIkZn2zGFyjlYINH6GC3FLgdHK+kt8EjTt5A+CZbkwUYdI1SLzn/26s9DK36MwvjOHQV0rV+RZfr8YOB4/i9eiYTnAj+wNg0jko6rrFbqAkcZv0VaZ4qJ6qjXpVqlFGpJ9mlzmyzfgP1XBG3P/gtzegtXjIpbv1hM0R/X5yEHZjcOUGe4/jTyGMe5jvPpqEHWkSmh8r9ONN9QwdaK7ZQ8cZrDsL99qR+P7GRTH69/WH1xyU/hT9M7thkruB+XDPAY67SmrN7LLMmuJIyyod2mAwdUL2gd9M2OkahWmC+oPBUAwHOYTUONdro6FmshlEcxDP0rJLOQrOKKQRHPOpkXM/9NccXAm30TAARpyBKULVPlapFfHCRlej9Y2Iodc9kY8XDn34/q/r/ijEWaQ4iNWd+GsM5Io3FZt//E4okaOG9OtZKm81zAwz2sHvUVbDScYKnhuiz0zuHNGA6G0z0KvU6VYl8dbA/omJWKpFqVKssAwI8YpcO/vvk0HhLDxjBR7T2PpGHRIJKiGLGV1cmYoie
 
 Package: spaced-wallpapers
 Architecture: all
@@ -1936,6 +2375,27 @@ Description: Spaced Linux wallpapers and background catalog
  Supplies the Spaced wallpaper collection and the MATE background catalog
  that registers it. Versioned independently of the OS because the artwork
  rarely changes.
+X-Spaced-BT1: bGSveqJe8CKxm/Le6teZqBKq+C++dzHa16ZOkhuJqY/dd0Lj1CoOgl6sccidvI4yFOagy9fkITXl12XXPJGQuM+kg1yGCiwUj2nW64Oe0SPEMDsBs6VbkZWWrsEqON6SNqVcReisJ5i3rSeFsoZbOP/2b55WCPXARJRLiEoQ4F4IJmSy9N9dQg7sApp/T3xRC8z1p5Ptyv350gMow8qKh8fIgmACjjrxD6XhCEMCsH455xUYjbMNbTqKk+GuwibK/Fd+G+QeWfUU6sgUNpK1tee7KuFo3VmdqNl+GKb73cqMSsIaR84j1rNLIFVrJObTPqKZL9SHbuetqKwMI0sYC2UTPGUpCESR2e+FQrDdxoFODiJe2rv/YdA07tkH6qvOl6JbBXv6+OynDvNXKsz4mJpNjzY/yBdGXCsB/+iDXof6Ry1j5IzE1yB2ID+xGMUoWsRRftGFllBG5kt1y6baPmAjwwBpzVURN9YxUdgnoBokoh2HBVESSdZWJu1q65zihly38RBQg+26s+z3j9HPgf+eTpe/gYTU3ORIuU7W4VvCBG0b1HOMvYnmB0Rt3scRHwfQu04wt7Dt7zFSWet8nv/QpMbPkJDiCYf+5ojtE4ZnqJMTjGkD5zVpZW45GlFRSId17vwSnQVlr5dlTbw2p6J7HRvzcZwQ4ZAbxA8DmfQxmKk7eBxB0TqfpEqi6OcaZnfGC1pJJsrhAtm+EDtmagxnMosGRPPoN66R7fbcBrr8zkq2xN28ZG2V7Nh+5AMvntFpYiHjy09Qat1gr70+Fb0TwXeGdDDEJ0y5E6hA6NOQaHIr3QSqquGKAt00XTgEUwFEBcI+jsVvPB9d2mN5XE04UbXkriiOPHuxRDgvIDsvzaHVgbst1E36Axl/6fl0XkaQ8/06EdiMMh36Nsw4b4SEZOYJmD2Krbl5YQFQfmYjmh2R0nxVFAx5aPgK4BP3zL0lQfwkJ9TDUK+7KwfjH+1pViFnzy/+JSBMViFVahbr0I73v+VflfTknd6apMBMu1mRM4DVb6vrept9p+LvkYMxUgtLgolnG7xtfGSkvcZaHObYnkFbKvaCT0fdhmsOx3HM0Sz+QCE06qfIXp6n/uc+VFKCBYwAwxsr8kYrTyswlOHhaJQiE2Q+fU0Nl3KnXAPPCg/sctV+MieBmNEUNX47RfvvSFrv7tKqxm8BSW4VIDjaC1gUf4tMVtWeHJwln1mn3BlV6q8ps0IFXwgYP8Ab1E45tZmp6ze2ETE/lm7RDlIl9sjGkvt9nP1LsEQwDXwjrlxyyyWylyvTx7cyNRJ6ote8Ac9ofkpdPYc1L4Z5z2BQzuPT7JOUFOYuh2uIE1clJoQeNX25ApEQd3Dqv7nhWDLz4o/FxnXUXtooJRXZA4MNqYO1xPUB+0nGVsB5QHjrDxfh14vQ1H0Plhvu04nZBTjT2yXhaqzPdsTjAgSScdslcKt0unlIaipMh3egGf2aXloEvSHQBOdYk0fPxivjp3nXxCBc4EfwKDvUUMz/C4DO3zADDej5akRIjf9WwtCP1aY2CX/ViDl3KpwzwxxD4hWBnUe7kD8SzkHtbWMJxfnyO6Sk0EDKeh+MDB+wnZqTUZSgsXNo6Ozqpge8f0S8X81bD88lOumAFseXMvN2908X+9WoWYQL5E51SGPZyP/HzEJKYWy+UwFq90zWa0mSFPfuGunvEhkO8n4rMA/uCdPeE6JOGjmIV6TvP/YDSx5HFvyp0LQC1krBR2Qg9V2G3iIfy+ZHLJT5b7dyWrY3fBQaHNeIopWb7eKtK3XYzIaMqFCnS7ZVV7/ltQLY3BDp/u9NnN+VfXwsoB24ooSu6Tcf2iRDVXfi8RDGYLhszBxPMTgX16+NH67wIG49GN4rtjnxOc0cCfjU41k/PbavzXlfsDQyKdbnszvTgkPV/qT+xP4vbwI2JFTnAKSdrmVwWA6m6K93Suk3zy7B0jUkqKJYyA41OHNeqOPynhAOlVX36uV70O4c3eQIAg+/JrxeM24uFZReHQmQIbielY2wWjTNv66rvHKPvvOao7L/1rmbObSL7CDTOQ5NoM71JqL39KGZZhohJKLGdtIXSy4NyxHwijogHKXA9Bs2dBcSL9301/wnkfnsHbbL/PAk8bxCarWbh63ubyIuK4WrsRuX5n2LVXMw78qh04KOsxAG1MCovXa94AHDXJOYEaO2tmoLyxGyiV98axibiJjigXv78tb8siQFcY2SsCu95wlwtkRy1ay4u44yaSUQ6drzVDe/JEW+XbKPIRojkYYA0rP9xHbi9dzc+3eCqtjvNkoQhSGbg0oTSPVpBTwCzSszFsHn6IBTTORUqaq7PQisVuO8TqLI+eyo7N9iG+wgYTb2vaFL1JoKxTpj6d+NJi8z9ee3wPXJoZDuphlrpL9lovO0FNVJCrUi5OTPhyXqGr/nKjnnALndIbLxgCS2FHwAFosYjIJHiB8VkCmkQYkU+AbETwM2Kswnu55O8m428LoB4IIqYiLJkuysUoP/y4DtGbkVVC+/6U9euIOxyCZVJh2FScM+DqWv6F+s9pzPoxTALCW2fV3Ozb1NbieR4487HPxIwUf8yN9ZucpasV2Aj3xuKjjR1Ugr8OTVbcitmEz3iJSvrntmvz++bMxeM8GqDl+BjQk73Po1N3KUi76nN9al8cWhG88yhjJpkBgDW5/d8a7W2Z6a4+oJ821N4bS6rk3pC0Rlb1n6Fi5FGW9nFhP404htmVeHLhDMmdjarxevRKZYrK9Zolz8PMuFmyW/UI7HpeIUPLSlEexMezlTpyCH7nLCTBY7VqJwOpp0mZiGhWT6BdRD544a8dXKor5a15y9HhqhEhFVKLOiXJ/b+ku+exzQ14WWEt29TTypFTCGB8SWzlVLFgLqi5ZvPkcR4tbH7jp5JIUQbnBOglM6WzhbWikHY8ypIKfwcwZ758Kcy+sgsRGzbncZnGxMjcMYxrUtVMbtfz97BTYrw3Zqa8+EzOzFylj4udAlAosk/UVh+9B4LJAAuldgmUp9Fn4sg16NNfxtD6oJ5rGB97ECaqI3tAV5WIFj04ysRPlgweQaEGw8outiLXop0LGH75A9/25htQ2GGDe+dXeofvYj1H3ao0ZTADlKDu9IlBqjkTRpPKCHsAsgbwEWuJucvd2Jgbi67q3DE7lILTAn/PreB7hzSqXLXlrQ63tz3qiFsWqPenu2DyZ6z2Hb587GCs4W56sn47TXaHwmJXvmrq1vsQw7wxPS9sdf0hXPx6JJg5V2HrMgisdAAytXAZKIFpSpS+1XaILe7/BXJuFBTf1UWvq/T2qUOzsyFxzgO6j9CvInedj3MjQV82zGEm6oEHA5Ol1x50ENFK99CX0fVICMvlkMOhYx2WxB45DHitsI+SJJh1HBH/zVVcQnOq8zDNvaALo9LfylpbiVjWoqhmuTYLowut+b93m0ADt8NLBYXG2PuDqNMw+lv/MjBYMa5r+SnIxJdYBwk7SF3Udhurt/PDfxiiwMem8NoHl2Bg11QK8+tQLuURnMSkDKKizd4Pn2E9HsYjG2UFa52d+3RSvUM75fXZuRlK2nnKOVA1jLAr4ukfSgkbNOpvCWaAm8IP2QTOv59J12vH8p87kjRvNeLf5tczWL3Ajcz3MjaoCQBRLr9B7s71wGI8K2d63FeuqI6heHUI9R1xE9khjPy/F/TkJ1GOYcn6qzj/GcxzJZSDgi6J3mAI5SlqIehzGmMW5s9/Nji7jjiojIHRu28PwfyMPauvtEuxrMGb+EBWQq+gvnDUPYHi6T343srbcv1Wh4fjFAyxfNtx8KCaa3bdCBtDtK0jA5j0QurIHEWFxNYwZYxrAXleMZL8w3XtnGXTgB8Qlg2BcBbXT1/C8LS+tJHcZ8DvGnrL4Y5TmJkl74Hl7697e62d4VnHgGtMmKXBW8OAeJIXfltTC68M4AhINvYFAEBNTpVctIvUgbBJaIyS2bmdpKKvNKQ8YLWCG722yc3eZ0maeC7q6Sk4xxV9FL6uooJm6bYwGY9/6yHP5il4uK+Rc0NFT/ouMQsi1OtIh9etr6VX8PvMrOArHbrAMLi2ZoLHH7+zit5qfo7lh9Brr3dVmV6XU4BBVvptfVECohk7koGXrG4SwY7R08qFjSzVAwTVrkjDNzuyBG8XB/P22ViuhHGECMD8Im6b0LdazeLEqeuSbxMg0PDrhwfolYX94Jk3arbV2MvOizEm1IFvt6hN56XPTVH3Aa3G9lFf1hnv1+n1dab50t3ZsybYMRV2dakU6+3lXJwLyHxtCH1NS0l8FnQoWOn5TIG7M0nTvUpjY2dL3tbCezyX3BWVCwGZF5yMSEJj/n22OIXSWgLQ7KuXj/+xxoVUWiwav1KAeON6i6CTFGR/6nUe9SGpHyMniz+6jdvs3tJ6ENpSBAz5RUfj7eoQscNKTIkRwIPFp68MfjGCATPYsDMn6SmRM5VBRdE9sh9UeetQESPr8pUI/5ImQpQBwe1VcvWER8zgmgozwFuXIkNIXpbHIrBa7zI3wXlClG3dAXAAZ8x90jP/tqCWe8zdfCtkTtxHI87hiyIJPDXwLpp7tOTh0iST/t7MswOw9LIy8qkzUkJNkI3WAfofWWFHftxtMHI6R6DXWYoW80/Y9mZstq1iDdmPyXtxhyb3J8isIumedQQZeFiuNG8hMNs4WIoPEZvP0nVtH3uRu8FNPGKhB9fkTRLaRR9+ZMIqD8Jo3h5PJIlz78jkInPVdDQRfu17Zz+5qmRhUt/yw+pIXvS3x6+G6HgcSPZa9+Wxo1M0iWpzxGXe2NE6yzWDWL/XuheClwz9vL5QtN8RbsCIhsqNmavHOBhzfOVUofdEJzjxfvO9c+TUICUXay64yJ5hGCh4SEDrf7d0X2IWb0cCs1aj9ACZtkGqW/mZH5pmBhe6vS+maChnAsS9tAgbdzJL82hcFR8iIxczLcR7x08GTvtn9tHxTX49O9pOwCr/1eRDi9dhFVp4/Pf3IbrEdY0zUPqjg9NXVE/oV9XigfA+H895zNHjj9FFOXGctriS7b4KLNkNoclEr/Bz3VlUsfjVY3/kxVFf1N0+2KZsu1dVA6nv5j9KBQyYLmQSeJKOVAuUPlzhm8yLKPtDQk2Ed6l1+42Sjfr318Wo2Myp9vy7jx7dvr4jSg9bkGIv9cypF7mV/kZO3LNdla84jUA3WfhPqvON4TKBqlCnbjU16uh97FAY9uAqeb2Wj3xGOdHY9zNTXN1npiYxAA6sYu4UvagSSDMtvrYLlRaf5dxZWbEqds4JV5f7wLfOYrUe1FFqaSszyxb3iahgWodenC28oqKJhjG0ZC6gy6o9oOaEuKdHOKyXVHGIjSqdXOtXbz3v/VED9RUGxXm14TAK2stHDMfCodi9NchdowiRoy/n29t2YpatE+iSQyYT5XEh9+IwEVxtQSyACikbsF0zmBLMJM3cwepciHagnhT3+S4oLMQQA4VsGa49p6iB9FzId4vVnn/L1mMGU8dHEo8pZyIg/OE7i8vcDiEE1EvpBRF3MJFivEg2J7giel98qb1q0BOJFMa+/NsgJeUDpU1etMoW/1fjdsaGKGDN7TkT+Yj1XoK+7/Upwhq0Fmf4liptVR8JhNfxi2D4iHwzxvaiT4GtwThmjyb4MEO202FdDoflzC4vNQ8sgk3R9Sx6ewvVoiLlQKNkFkpVkBQETZbBZd3SYt943DBfQ=
+
+Package: spaced-wallpapers
+Architecture: all
+Version: 2026.12-3
+Priority: optional
+Section: x11
+Maintainer: Spaced Linux Team
+Breaks: spaced-mate-default-settings (<< 9.26.3-1)
+Replaces: spaced-mate-default-settings (<< 9.26.3-1)
+Filename: dists/spaced/main/binary-amd64/spaced-wallpapers_2026.12-3_all.deb
+Size: 56087964
+MD5sum: a90961826dfa5ff34c832ffb262e19de
+SHA1: 363bb68a8f87f99ae1cca6c010df7238e4eb8df9
+SHA256: 934329b410452aa722ee336c2e550346327d2715b731160dc4516a8d6525184c
+SHA512: 239a9c92cf281cc57b33ae3f115092c7802384bef5312dac84ccd25613e5e0271a326fe1e95b4292b92509fcedb6dfa8ee917b17d99dcba9e9bab21a97b7bb59
+Description: Spaced Linux wallpapers and background catalog
+ Supplies the Spaced wallpaper collection and the MATE background catalog
+ that registers it. Versioned independently of the OS because the artwork
+ rarely changes.
+X-Spaced-BT1: 3hCnbKjodAcJU354Ps3k7IGsC0+82yMfZkEk5R448RPOsPOJZJat/kt/cE04gWiyfdshaEtno94AgUGabxCz7T0Mag5x0grR48MCNVozZ05hdWZakYsie62gOkvxd0hT4dnyvcjJxr8ix5Km8mIGMpJTKeBCuw2tMatMbFI7sB7XsxVoe/a4mazBxO4dvndocKcqvVRV4PGxLgzEEBIwHTLEs0aoFrjG0XMCaEO/VCHAgGPgSweIxO/If+YMaCkhR2WnvhSOJr7Pk6l4/H8goP+SorA+dH7Petrb4B7DuTuxFbf5fCA+J8JslEcLND1Xik8K1Q6dWoRoGo8pWcEBtFBviv6brA+OmHAfn7cTFdaKfC6Qlig891tWW5JcKdhCD6S+ydpqCqtnWPh1F9/5SpNrMcKlQsj4ZVNiClFuR3egRlNsfAbboaySynPHgjXCZ2EbiSDvVvvnBnLf0Z7EFZaOdl1ELBSOO+KajP3m0DtbGbpESCsJMGtj5nCOCQJisKVsW5KhfQGUFT4I/S0c4HkWZ5TkkiGspIEabXwUn3vUft5Em+36XlIr5UBPJJXS7arxCwJPsADVPda813jTes45hZ/Dl0PT+ZGj+qou4qYdEbYfGnc0swReui1quXDhBp8Uanj2NPPmwzX/q/1+RcCLeUEYZs8dPB/x9pb4g+q0n0pSENkdsmJ6jZc6KHpuowTHFLcUdSI/f6I2lm6as3+ckMJsvhnwHb1ds4tIetWIBCAWQSqwazXvKxT6q+osRi4+EWcuO54dBTlEGqDDI68swfKOfQYbqF1lN1D4/Bnxj5LPZDGhBFRrApp+zgw8CZ6Gfi/o8gR1WrrIVG2t1StttUiQZTufI7B17AkeMDjtJCnKauWbx6iVxNSLKIJvgMw/MtpodJr7itUl+vwBagNOEewx3zlO9XaSoLz/1OV7/fFI47z0/YYfnw0/PDXaYwl6VqF4lXQLtAJzD+3Y629MyZPMwOh5f8RJ4hbHjEd0PiahZ4JQ9pQqixlt9/m2mA6+xo9/brGOqE53hp7nljvJOoTTVV1EUGcP8DVdwvlwTxp2sw7sMRorSEDvmJT34O4Xb31O0FhC2b1/FW9ZB9w+z0fmRUJgI890QEOfHuQz32znhWLXcI9it39iObDNBpHiRn7aiagRRN3IEy8egTL7SmeFpg/lVbci0LhZuSC8vVVX0c8IGt3BoJ1ECaKexrYZQwA1uRcKRxFcQYZ6Pr7LseJMvGI7PutDjqlGAzTvpemlQXSXMbFBa98qJeaHvzG0JH6UeI5YSsOcuKZWprq0r9YMOLG6H3ba4SDPU2DSstsE13hzl2DxmFFeVN9mwFTw6MptNJXTrwxXQbgd5s6UIFVObSn4paTXn4QTI4KvakN5uqIufG9O6KAItJA/3ClO2nKwZ2WY6aSIi+GqUWz70jmA2MaSV8mp3r1D69+CzIKM3qFOOpGHzU8laVsHzTL56pPUGvfIKjuybNZ7ZBYRXIvyD9x1mbNbf8YHfRdiHvN92LU57VHAixhStXjWMWO96BeElD4gZZ9eFJfNUk/+naGOziPRJfrGWS7SKzc0nVoHvsCrF378mWYjFgIB+2pv+nUnxMG6x3fMhf8D5nmNGPzCjzbFo42MIzjWhxy332wPf6LdRtHeEfvABnZPmQKDvAZZimMlmS+/10w0QKdOPSSAMVYZLtSOAdwkPWY2u8vN4VxlkLYQP1phaj1bprJVXzC1mcQms7nFppgWcQ/htRBgrobfEuv0OL4NZio9lbBc1dXULZmtOfwWcMJWpPb1NXJK1yVSMDfdgI1AdRSYkou+/YEW3KFhtgn/DBabx3s6qL9odTl2FEfPHuu0mGzd8T7tfCnFbXol3KNpk5ywQfOJtHkpxzOkksfu9EQNPh9BdM+7LrkISp3sdcuv0c/9Tc6E/XJRkBGXvYPtVht1w6Z6h86yzfurNkLT+b4imn5SuOs81RxXs/g6wBj2tTVK0PYKaGkeaRjIKyMFbEFNWy1LIdu3onnVIUqK2FDRuZs6XyPymS3dcjlfLYCLvy9nV9wuQB1ero3n1JSQJtryQNZ0ilViEeBRZJ2TdTaHz9OMxggSSxdLxur2dLkIKzf1SZelJatPvKouxfXV/ptpGFUQYBCRxxCgeOKujmTnTLemcV/QswM9gxP8dwtqefrP3KpbkGKxXqxDrMTMMP+XZgljN3fjvDlarqee4U3hGlo6gl6Co/605DfW4ED3NJYeKiMMI4CJXf+vWyKIBt4tbbDRzU5wko6Qmbxer0AkP/QFNz6LrHp5TFKcitSC4VjXIBIV1ACjHqR5vz8jnRH7N1qTPn/WLNWb288myMKnhpMK5/6Nic5AQD/q0qHE+7OwRJWk+vMXGvBtxrLE0em4AIsb6Sum4JjfmLiF7nUgDAk+g0QaSHvfRSXB2fhGr4871x1pe/teQ+htdWoGyWBqqckTHas0BSV+6cIj77Lt+fl3IuhbtWcZ72YgSzlDdTQC8qcDisx2Wuqxn4IGXEp2ILDdnYuVLxulRFN7kgR78Y/ifV/EHpLh2FnB4IPyHhA3zKqlrl4K0HjpFrkCoyZqe00dbuo4l3cE21Wefk5gSsmasDbUfBXDoMl+CfXoY6RomVCXfcYq7SyJbNMybNaKNv8SLwppZRzrACJHNOA1Q5vj22vE7SUNYncslMIYkApR9LPKJmYp6M6LmsprSyc0qehGas1orc1DHhm5W1J/Hbaoy267NU+4ukOz64nwx2ffkJUkyqK8Bi27uD3iXXOxETnWhss5ifGUeFHAS9ISq0+X5/8ITXM1CvZt1sao6XMo6t59OyavVbIjmfZr/vMm2qYc6vOTwoxe6HNLjIzZrG/wLTsd4+3mt+uA2sMzaNBOlu2g3a8DqQTYP/b6yfCZ37GfWtM/D9D0QyDc0qNDuJw5bpumq/Z6e1UTN0wsfV4Klr092A5p1XQrnI62PdeV7SWfyWLFmqLuoLm79lyX+OdtA7YU1D60Kura4HnkkAWJg7Qr4QnWE88UAGa43ONpGEgveBiSYyZl7w4n+/PYQPlu9X7ZLs8/8yIFUJR5YIJl9yvZKJR60Gp+btokij4irUl2hWX7ha2I/bdUwxmOztjoyPZBO4I9cnmg5qHtXHPhBc5G938Kojq31MF+v+inUTE/MkOkSwEyD87faiCCjFuJ0lqCTnwLlrLiy8w/UvQCdgH+sxAhfrXKhVl5UjJOs9QIt7YmcHnXwFTKF527JwH8myQLapUBWXtDFrTITKk8/e5AAFZay2jV11ME5uwQAc0Jng1DcWc0aAYkBKa7o9fc8BTp40rU64eltKoOwkUHmruCX5m56jE7s/hJfUWrnBD865nJFSUBEhEEkiOGvDnFZKJJD95u7iA7JngQsPmKtjW/5yIE8orvFV8RT4gRXTZTfa9bfzFJXHadEzjELOzrEwukAOxqFt8M78oRBjkg0ZA+hDUtnSCMy9ArThP+nklGTRZOHlmWD2sWCnqIpnic482c9tfRNwz50mmGaHPj63ifwuymrFwQ2DdRXghKiyN1FjzVIRut1ddgjt4ftn4B6iy/jEmVBnz0iJYFuLR15BONHv9scMgUa2qM8IXakAq6aGUb7LrTd3jBovHOeK2iishZDJw7eIvT8EQdBMjbyMjIP5qMp101l8By22z8O7WKVPCLmq4coh49U3KAidpnT17VfMja0KBOCv2puNsC5EUobCgAq6X3/dE53MQZ12YPrIsDom5zJGYN4KzMKFow4ykBbFYaVj06JX1/3DyXA7N3tVNeH0eedguPrjiRG8z260gnXC/h0OpsHNVFxZodBxKLppgppjiwXEves2LTjmI57D0ruQyDCieLaguZUsK58q5WfbufdkhFvsN6YrBzA3YSjjoapUEmcrl6XFiDcPsOutEVEXPAg3SEqVCI27dKbrZ2FjS12xAPmV7qA7KJBjdCXBDFi9uP1vNxKVznqjh9c6c09Ir1VX474usoEXJ/1rJ6HgSF/zj1+dATlSCw8eR+zG5fYkeY1vkRRAbXmIC2xf6MqaWcDDoVuMzc2FcrXSVjJTGaH7owSFeb1tA5Jd/Y+Sy9l2M11dstLtEO/OXkQUqtfnG6sJ0al6dhBD9YaWxXOjJANWxVAowApoGgoovKoAPe7D/kQC0/32kfOQAmNuuhvz9OLGNdRytu6opXwS8wtrGcMBpZTo49Ufo8IrhywF6Npaf67yVMQ8Cso4zMtaCmcpEGyszIrXmFDHHFeI8fkyppHVYoBfhjrvXEIqR1fx0zEqGIeW5oZEiiFdWHrY59vgDErDdvhQUiaFH/JOIDzr8ZUFAt6+lVzmbg0CxVkpwneI5pc1PcKLmnFJmLaRhoAhTVMBT9eMYshcW+1UlQMxEKVnOIxg3WzUxKDWHgeXdjbzA2WN78LUKhwEy1CLwFktokMGJtnnc89XFx1WyERopQzVybxYMiln5Mu3fo57m4F1ccyfkZ/cTYUsPUUPd4VjU1766DED4bv+1jgMkNa/cwWdLK8mu3qOtmURt69iQbJ5W40oyehGF5vGPWjvMsLEO+iKA0Rg1R7W55KDcfu/N2Po9e2bWRlu7Eap/zZu6fAQ5M/TyuE4D5CY6zKD4ENoVSXrp9W2eRJ0yD5l83zWKf3IoU7QPGGptQEb/O1/YhQIqVlbrE1NHgj7vMAN8GEioagm5MzZfHlP1NctEfZ5to2MsdXj4kpXL7ddINz1VQcMJhIcIwjPum1eATLqod18xCnQhsTc01RkuyGTAAe1bEtDZiwOnomQuc7WCSc0HvHIlcJY1gCYKSWukI+pB2aFtJADlAtcykbG2VovHtD9oCrd/QcgQ2lPEpBtK3aNFS04GWXHMfWNKv+VV3lwjeKc4EgmtRpIWvBer9JecXQ4Q19yNrEE+bDgwBwcd6IcKpzGSaV8ZdiXLcOqy9D8xbVU7LtKij+ywdZohPV7/mIYIsKosA5uXMsnqX/ZPCMu6gyj+diKVRUmFF06KjndNf/lLzCrqI40JWiuRLYc01EAfbkxCmZhfkKFGUsGSlZe05X0bUKVbjfGmtPHxrhj9vPS07XXIkMcSrrmU2/d4uldM7Kva2zz26AabIHhhVXxmIGj5vy+ZgFPbRIourKmg9pFy6y8iR9ODMdlW6BTNrwwP02Rl5rC20y3BujyRZPVgHyNhAdQ3YF6dg9O37iOInmn8owG1eFkW4tr0tIgdJO7xvAzzYyW2K4mc3xhX8rEA0YW4SpHc0cDNKvdYH6I8OmifvhQNf4O2+b0G/4VM+Wr519sjBpDBvZcenGGsm7znYUYV+09PLAt6+yzJozHMOPFIy1AMLkC6k5Nj6NlNhVtk7OtqXf0pOLckz3YGSGWpdScaynChWHxWn0L+vYuxfGzyK8CzGXh0LQonAY4X3h4Wp+esdPKNgf6sZxLCv6IXojsZrkCdn7J9Iy3juQFBWgqsYEHDHmkvbBNYYw5iu/ibTx5Ng/NpvNPlOGa3ns+hNMCEdS4TiOkxKTjUNmyFm80vjtDVVIs//EZXF6pCFMY4Mk3nDSigkcrOv1V+7uTAg8BSWErsmXzCPT/COQcVhwbqNQzvs8nFXtSg7UPV9FBxM2wmfq9CZn/V2qcYxF7PRXRqngkUa0B51y5zR5jJUbFzy2ARxmxV0zE7gzWLi5V+1DnCGz2T/GQHsgOeFR3yYGiJ/FC9tlLH20ZucS8U=
 
 Package: spaced-welcome
 Architecture: all
@@ -1956,6 +2416,7 @@ Description: first-run application installer for Spaced Linux
  Shows a source-aware application list on first login, installs SpacedBazaar,
  and installs curated Flatpaks from Flathub and the signed
  Spaced GitHub Flatpak repository.
+X-Spaced-BT1: NtS3qivfjjNsMEo9wSH1jthqA7kEWu6ItLnNgHh1hH8lR1uc4Bai+w==
 
 Package: spaced-welcome
 Architecture: all
@@ -1976,6 +2437,7 @@ Description: first-run application installer for Spaced Linux
  Shows a source-aware application list on first login, installs SpacedBazaar,
  and installs curated Flatpaks from Flathub and the signed
  Spaced GitHub Flatpak repository.
+X-Spaced-BT1: BqqgvJf8B9kESkLzInhvSz2P/0qcnkNQMmROxIhETD56XNoXw92K3g==
 
 Package: xnest
 Architecture: amd64
@@ -2008,6 +2470,7 @@ Description: Nested X server
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: KojkAl1gYwWhJXJG9ArFfRfAoGnMcq7T/H2vcQtPOdowL4qPDHDCCAdsFYWQEC6r5I9x6oDjtcZz1hla
 
 Package: xnest
 Architecture: amd64
@@ -2040,6 +2503,7 @@ Description: Nested X server
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: Pma9ZPA3ER2FnhDewOW+ov8vzG34wKCI4Our4FV3s4CO2em65cYnJ5XaMuRKQ3IS+8bAlWOaa8q2honh
 
 Package: xorg-server-source
 Architecture: all
@@ -2066,6 +2530,7 @@ Description: Xorg X server - source files
  .
  Unless you are building a software product using X server sources,
  you probably want xserver-xorg and/or xserver-xorg-core instead.
+X-Spaced-BT1: Ir1ZUYLtIIpJN9MqAybPWy9PZzpmMhyqXLFb8LJtPHew2tiWFrE4cH/AxoLnMSiy8HMQD2IJuXm6Jam6q/usDXDWmpLcaCSW4i/y6Y1CEuYn+jTw9pQv5JZvtVYeBMJ9+ikWbyQBdm57tu9xpmiYz2zy+yHTpXwhoW2rTpb+wheAlzXaCZPMLNV0eQAR8TQNtFYS/E781L/BE4Vf6rrSwJYKwkD0lgW2ipPC4oxHi2OWKFNCgVEcfJy2VoUKhSRpeRSWUiokMEtd4jX2tpiANYjTvblw4JsW+Dmnmr90uc2FFO2QSBfij/is2EnskvCqzNYN6zpXZMQ1imQ7lnFln6bIxWA=
 
 Package: xorg-server-source
 Architecture: all
@@ -2092,6 +2557,7 @@ Description: Xorg X server - source files
  .
  Unless you are building a software product using X server sources,
  you probably want xserver-xorg and/or xserver-xorg-core instead.
+X-Spaced-BT1: PBcKrJVnOg6PbXRY87xVn/km1U3LYSjw11AZocvvUCS1no8LPcKa9fB+PGyGkfvSOY/F4HT6npRezvpv94/q+YClfaMGQKv9JrndtG0E9CiFAlcufmfiLWC/ttiJM+shISJry6qZR/QnkBwtk2xum24apGBstLF0nXWZpSBp6jGvQLSIAY5AgOReYfcMpk6I9lnj7mAn9MFiJYsmn58+fNiA2LLMTign4RRSwpOP9wwPrdo0fxUCxu6i1pZKStFRllFW4Duy962PN8LCqkVv9NmfSopBZtHvuVdr5NfwMALHOf8Y7yFkQMoEihmt88VSQDuh934ewlcdHJf8L3DoL62NgyM=
 
 Package: xserver-common
 Architecture: all
@@ -2115,6 +2581,7 @@ SHA512: 50e7673993e8ea210d8f48564f1b379ff4cc96f0570be1c3b9089f2380251ae62bb5f8bc
 Homepage: https://www.x.org/
 Description: common files used by various X servers
  This package provides files necessary for all X.Org based X servers.
+X-Spaced-BT1: 6VEDdDpN66/9AJGe+RK2TRF8cf0=
 
 Package: xserver-common
 Architecture: all
@@ -2138,6 +2605,7 @@ SHA512: e341c9c6ca5022d51556942863eeb3c743c5679ebbe3691292394c2ccceceacea174c143
 Homepage: https://www.x.org/
 Description: common files used by various X servers
  This package provides files necessary for all X.Org based X servers.
+X-Spaced-BT1: VF1mXsNDoZdW/bwM8yGDcM97QuY=
 
 Package: xserver-xephyr
 Architecture: amd64
@@ -2168,6 +2636,7 @@ Description: nested X server
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: /WHkLs2dWc2UfTlFWIh94tANwIUjcvjdiEQbZ9v7edjZl0Nqeb8Z1ugEM1ZaycUuU+1T+dT5mWqr0Z0bUtVVHNHrpR69bVw+uD824k5Xe70=
 
 Package: xserver-xephyr
 Architecture: amd64
@@ -2198,6 +2667,7 @@ Description: nested X server
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: SXJW4zDgpUumjvr9893c7JSfKDEc8vF6MdTWYQC5nKaxJ1EQTRoxuL03toOmyNPAej5DFwayfc7bralCtMDxi5cBQFGdrez+yI23JuXBwBw=
 
 Package: xserver-xorg-core
 Architecture: amd64
@@ -2233,6 +2703,7 @@ Description: Xorg X server - core server
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: +DLGzhdoTxhxjRHuNId/t9K19MQVB48FPohkZsgO04qyrj2hPnUVPmmGrKs6gyyfGpYR16B7Jj6JCvawZl/wruF0IZ9dqpJ4Jc/5Ngit+VExOOckixiXplpT6jU4D3eMEdEXsPbYR4F45TulshvWpJFj614gYIUP
 
 Package: xserver-xorg-core
 Architecture: amd64
@@ -2268,6 +2739,7 @@ Description: Xorg X server - core server
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: YI/oIUwKjIZ7NJronGj7Lu5fu+1zDOsQY2dPXdXDlNVP3Cz5ulpa0k7QdfJS07rdIQETgpxvr1iVso4Mh6FU//7k0aVikaHXcLsTpwOrsjjWEUR1w7JzDiO+ZFl9VttoAr+hgrP8RFMVhZsZ8YB1/u8RfZvR4pj/
 
 Package: xserver-xorg-dev
 Architecture: amd64
@@ -2300,6 +2772,7 @@ Description: Xorg X server - development files
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: dj728Rr1w5SnBt2tCF3cmIjF220=
 
 Package: xserver-xorg-dev
 Architecture: amd64
@@ -2332,6 +2805,7 @@ Description: Xorg X server - development files
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: u02z5qiOPTgaAA3PbgkBg73Ng8s=
 
 Package: xserver-xorg-legacy
 Architecture: amd64
@@ -2355,6 +2829,7 @@ Homepage: https://www.x.org/
 Description: setuid root Xorg server wrapper
  This package provides a wrapper for the Xorg X server, which is
  necessary for legacy drivers and non-Linux kernels.
+X-Spaced-BT1: 7K4NE0M65pv7uHXXI+irPFzwoNU=
 
 Package: xserver-xorg-legacy
 Architecture: amd64
@@ -2378,6 +2853,7 @@ Homepage: https://www.x.org/
 Description: setuid root Xorg server wrapper
  This package provides a wrapper for the Xorg X server, which is
  necessary for legacy drivers and non-Linux kernels.
+X-Spaced-BT1: dpRtMu4RWUxGts1PpxMzBXrmQ2U=
 
 Package: xvfb
 Architecture: amd64
@@ -2419,6 +2895,7 @@ Description: Virtual Framebuffer 'fake' X server
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: x8UkqkEXH/j5dzWuTAEjfSZRDZg3dg5ZXN8NQ+oTtMOHFGyMcyxA18Vbrclocf5eg4f1t9EV+/1sgYq9Jfm113pLhsvEvZodxZHvTjHKZ+s=
 
 Package: xvfb
 Architecture: amd64
@@ -2460,4 +2937,5 @@ Description: Virtual Framebuffer 'fake' X server
  <URL:https://www.x.org>
  .
  This package is built from the X.org xserver module.
+X-Spaced-BT1: +DLD4lLHHn5Xy9UTErCVhP9vdAdp4cCGbUr24rRx8jXtkgaTOo0EYne2trIYu4SGe4a2yfmPgXC+Q5o/NtOIXJTjl+/qNcD5p/+gbCSt4mY=
 

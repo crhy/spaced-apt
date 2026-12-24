@@ -2,99 +2,6 @@ Package: brisk-menu
 Format: 3.0 (quilt)
 Binary: mate-applet-brisk-menu
 Architecture: any
-Version: 0.6.2-2+spaced10.26.7
-Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Uploaders: Martin Wimpress <code@flexion.org>, Mike Gabriel <sunweaver@debian.org>, Vangelis Mouhtsis <vangelis@gnugr.org>
-Standards-Version: 4.6.1
-Build-Depends: debhelper-compat (= 13), dpkg-dev (>= 1.16.1.1), intltool, libglib2.0-dev, libgtk-3-dev (>= 3.14), libmate-menu-dev (>= 1.22.0), libmate-panel-applet-dev (>= 1.22.0), libnotify-dev, libxml2-utils, meson (>= 0.40.0), ninja-build, pkg-config
-Homepage: http://www.mate-desktop.org/
-Vcs-Browser: https://salsa.debian.org/debian-mate-team/brisk-menu
-Vcs-Git: https://salsa.debian.org/debian-mate-team/brisk-menu.git
-Package-List:
- mate-applet-brisk-menu deb x11 optional arch=any
-Files:
- 5df5bdb7a9e3b426b1b16410a0ce188c 1423 brisk-menu_0.6.2-2+spaced10.26.7.dsc
- 2a40c5c75aba4460d54a406c7efc3f72 76692 brisk-menu_0.6.2.orig.tar.xz
- 930d9467055c94ada81d88b179d42fdb 16504 brisk-menu_0.6.2-2+spaced10.26.7.debian.tar.xz
-Checksums-Sha1:
- 27d19d3d6a52975dee0731836e1f28187717be84 1423 brisk-menu_0.6.2-2+spaced10.26.7.dsc
- ace600e2a618b7dacba6fd97ed3205d52766e445 76692 brisk-menu_0.6.2.orig.tar.xz
- 1b417712a137ce802099d5c007632e1786df9975 16504 brisk-menu_0.6.2-2+spaced10.26.7.debian.tar.xz
-Checksums-Sha256:
- 0d3ac5aeba797e30fa168ec5cd302609929a73a9e1d4f001c3bf42c7192285ea 1423 brisk-menu_0.6.2-2+spaced10.26.7.dsc
- 5a87f4dcf7365e81a571128bf0b8199eb06a6fcd7e15ec7739be0ccff1326488 76692 brisk-menu_0.6.2.orig.tar.xz
- ca58348b1b4231d39895aaa342f44fdd132658b9d83d692f797d35260177d374 16504 brisk-menu_0.6.2-2+spaced10.26.7.debian.tar.xz
-Checksums-Sha512:
- 5ad6d793208cd299a31a392f38c5a07bc317455a8a57e121be7a1669e567139df0d2f3919f583f2b99e8a334399c0b758661dd8b2f10e7b92c316eda9ffa7739 1423 brisk-menu_0.6.2-2+spaced10.26.7.dsc
- 9a696b677036691e9dadf97f72076ea18d755928b577b79025e6b2fa88cc66f00d6dda5448613845075a15fa389069f70df945c0a6c3915b0e6ded4e7bcca5a5 76692 brisk-menu_0.6.2.orig.tar.xz
- 2f0746f26088c8480e71b6523c669da3c1ce48d8b5106332359446a81c3476d45acd5a18d095353c789dda97fbd5aaff874a091406abc339de99cd1812f3301f 16504 brisk-menu_0.6.2-2+spaced10.26.7.debian.tar.xz
-
-Package: brisk-menu
-Format: 3.0 (quilt)
-Binary: mate-applet-brisk-menu
-Architecture: any
-Version: 0.6.2-2+spaced10.26.8
-Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Uploaders: Martin Wimpress <code@flexion.org>, Mike Gabriel <sunweaver@debian.org>, Vangelis Mouhtsis <vangelis@gnugr.org>
-Standards-Version: 4.6.1
-Build-Depends: debhelper-compat (= 13), dpkg-dev (>= 1.16.1.1), intltool, libglib2.0-dev, libgtk-3-dev (>= 3.14), libmate-menu-dev (>= 1.22.0), libmate-panel-applet-dev (>= 1.22.0), libnotify-dev, libxml2-utils, meson (>= 0.40.0), ninja-build, pkg-config
-Homepage: http://www.mate-desktop.org/
-Vcs-Browser: https://salsa.debian.org/debian-mate-team/brisk-menu
-Vcs-Git: https://salsa.debian.org/debian-mate-team/brisk-menu.git
-Package-List:
- mate-applet-brisk-menu deb x11 optional arch=any
-Files:
- 51eee33336333b9179e89364b22db2c7 1423 brisk-menu_0.6.2-2+spaced10.26.8.dsc
- 2a40c5c75aba4460d54a406c7efc3f72 76692 brisk-menu_0.6.2.orig.tar.xz
- de736ec5daaed69f77f07d520ec9222d 18268 brisk-menu_0.6.2-2+spaced10.26.8.debian.tar.xz
-Checksums-Sha1:
- af1ad7fe88fe72c4471024d5726ef73ce6d5290d 1423 brisk-menu_0.6.2-2+spaced10.26.8.dsc
- ace600e2a618b7dacba6fd97ed3205d52766e445 76692 brisk-menu_0.6.2.orig.tar.xz
- e5ebd250b33c16559834b060b8ef9b6011558d51 18268 brisk-menu_0.6.2-2+spaced10.26.8.debian.tar.xz
-Checksums-Sha256:
- edd3ba8380bb09cb638f1cfe60a918346c6ba4c086091f43c0b223a58e7dc5a6 1423 brisk-menu_0.6.2-2+spaced10.26.8.dsc
- 5a87f4dcf7365e81a571128bf0b8199eb06a6fcd7e15ec7739be0ccff1326488 76692 brisk-menu_0.6.2.orig.tar.xz
- 471ed84e15137212edc28e55e38b6771c0ae2a61c42bbb8a89061675ee71f7f6 18268 brisk-menu_0.6.2-2+spaced10.26.8.debian.tar.xz
-Checksums-Sha512:
- 9c8a02309c8b28a7ee4c1a469b89defb8518e5b0caf7c61fdd4c20bebe2d17f4191d2004ac2e3f55853365be720abca757948e9156a1f0ade6ec434494e03f2a 1423 brisk-menu_0.6.2-2+spaced10.26.8.dsc
- 9a696b677036691e9dadf97f72076ea18d755928b577b79025e6b2fa88cc66f00d6dda5448613845075a15fa389069f70df945c0a6c3915b0e6ded4e7bcca5a5 76692 brisk-menu_0.6.2.orig.tar.xz
- 7e27ba5ae9cece3414af72f03447f8be92d7a25fa5c389d4256f89cfa58375f2e1dbf85921240a1137009ce31b3653a323cd8785275bee88946342ec5bb13008 18268 brisk-menu_0.6.2-2+spaced10.26.8.debian.tar.xz
-
-Package: brisk-menu
-Format: 3.0 (quilt)
-Binary: mate-applet-brisk-menu
-Architecture: any
-Version: 0.6.2-2+spaced11.26
-Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Uploaders: Martin Wimpress <code@flexion.org>, Mike Gabriel <sunweaver@debian.org>, Vangelis Mouhtsis <vangelis@gnugr.org>
-Standards-Version: 4.6.1
-Build-Depends: debhelper-compat (= 13), dpkg-dev (>= 1.16.1.1), intltool, libglib2.0-dev, libgtk-3-dev (>= 3.14), libmate-menu-dev (>= 1.22.0), libmate-panel-applet-dev (>= 1.22.0), libnotify-dev, libxml2-utils, meson (>= 0.40.0), ninja-build, pkg-config
-Homepage: http://www.mate-desktop.org/
-Vcs-Browser: https://salsa.debian.org/debian-mate-team/brisk-menu
-Vcs-Git: https://salsa.debian.org/debian-mate-team/brisk-menu.git
-Package-List:
- mate-applet-brisk-menu deb x11 optional arch=any
-Files:
- afebf9aaa83179a3e5f5d155ec2c0e53 1415 brisk-menu_0.6.2-2+spaced11.26.dsc
- 2a40c5c75aba4460d54a406c7efc3f72 76692 brisk-menu_0.6.2.orig.tar.xz
- 2679f4bc46df828b9bf2094f94c59724 18308 brisk-menu_0.6.2-2+spaced11.26.debian.tar.xz
-Checksums-Sha1:
- 1a7251ea6978cf5e55df7d536a827d7886ee26ff 1415 brisk-menu_0.6.2-2+spaced11.26.dsc
- ace600e2a618b7dacba6fd97ed3205d52766e445 76692 brisk-menu_0.6.2.orig.tar.xz
- f757122f13b729be7e611218a101eba271835025 18308 brisk-menu_0.6.2-2+spaced11.26.debian.tar.xz
-Checksums-Sha256:
- 3dffb56794498018ca77d31c726136e298a93a62a1f31762d15e3a61998e85f6 1415 brisk-menu_0.6.2-2+spaced11.26.dsc
- 5a87f4dcf7365e81a571128bf0b8199eb06a6fcd7e15ec7739be0ccff1326488 76692 brisk-menu_0.6.2.orig.tar.xz
- 172a5150acdb2df119d8aed2fb6908253dac0c54d668a3cc097b9f3d1b13c2ee 18308 brisk-menu_0.6.2-2+spaced11.26.debian.tar.xz
-Checksums-Sha512:
- 30cad0e285db38922c30e38808532cb008960cc1cdef26a884bfab7f3bb58bf7fb2801eb2e342ee8152c0e9b1a9ec40ac728850438dc8512ba0e8c6d5c21359d 1415 brisk-menu_0.6.2-2+spaced11.26.dsc
- 9a696b677036691e9dadf97f72076ea18d755928b577b79025e6b2fa88cc66f00d6dda5448613845075a15fa389069f70df945c0a6c3915b0e6ded4e7bcca5a5 76692 brisk-menu_0.6.2.orig.tar.xz
- faddb97a8923fd839990744d1b2f8760ea8d646096de1c59c96e64d91ebbbafc707e27cc15df160a9a8c6ddfda67de3ddcba578bfb239d2cc1dc90f60546fe03 18308 brisk-menu_0.6.2-2+spaced11.26.debian.tar.xz
-
-Package: brisk-menu
-Format: 3.0 (quilt)
-Binary: mate-applet-brisk-menu
-Architecture: any
 Version: 0.6.2-2+spaced12.26.4
 Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
 Uploaders: Martin Wimpress <code@flexion.org>, Mike Gabriel <sunweaver@debian.org>, Vangelis Mouhtsis <vangelis@gnugr.org>
@@ -152,114 +59,6 @@ Checksums-Sha512:
  bdabdeb2dc58b701a2c3bf99f1f60b8be009456fa15ebb3b1ba6de49863a69c1881bc7d08f014bc5247282ed336fecc9401c270ddb1af1c9870d410f31a66a7f 1415 brisk-menu_0.6.2-2+spaced12.26.dsc
  9a696b677036691e9dadf97f72076ea18d755928b577b79025e6b2fa88cc66f00d6dda5448613845075a15fa389069f70df945c0a6c3915b0e6ded4e7bcca5a5 76692 brisk-menu_0.6.2.orig.tar.xz
  115536ff0b623b8ea88ba060fbe38c54153ec75e0104cd0ff0b49ab117da345fed5fce4b4e4d37f908d13da86c9f21eb25f3cf0806c27191590dd29b2a35b287 18312 brisk-menu_0.6.2-2+spaced12.26.debian.tar.xz
-
-Package: caja
-Format: 3.0 (quilt)
-Binary: caja, caja-common, libcaja-extension1, libcaja-extension-dev, libcaja-extension-doc, gir1.2-caja-2.0
-Architecture: any all
-Version: 1.26.4-3+spaced10.26.6
-Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Uploaders: John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>, Stefano Karapetsas <stefano@karapetsas.com>, Mike Gabriel <sunweaver@debian.org>, Vangelis Mouhtsis <vangelis@gnugr.org>
-Standards-Version: 4.7.3
-Build-Depends: debhelper-compat (= 13), dpkg-dev (>= 1.16.1.1), gir1.2-gio-2.0-dev, gir1.2-gtk-3.0-dev, gobject-introspection, gtk-doc-tools, intltool, libdconf-dev, libexempi-dev, libexif-dev, libgail-3-dev, libglib2.0-dev, libgtk-3-dev, libmate-desktop-dev (>= 1.24), libnotify-dev, libpango1.0-dev, libselinux1-dev [linux-any], libstartup-notification0-dev, libx11-dev, libxml2-dev, mate-common (>= 1.18), mate-submodules-source (>= 0.0~git20210623.f3091f9), shared-mime-info
-Homepage: https://mate-desktop.org/
-Vcs-Browser: https://salsa.debian.org/debian-mate-team/caja
-Vcs-Git: https://salsa.debian.org/debian-mate-team/caja.git
-Package-List:
- caja deb utils optional arch=any
- caja-common deb utils optional arch=all
- gir1.2-caja-2.0 deb introspection optional arch=any
- libcaja-extension-dev deb libdevel optional arch=any
- libcaja-extension-doc deb doc optional arch=all
- libcaja-extension1 deb libs optional arch=any
-Files:
- cc49295864d9b3b8d616c82d1ff5610d 1980 caja_1.26.4-3+spaced10.26.6.dsc
- 7ddfcb6fdddf5bc852b8cb8d1cc92c55 3430436 caja_1.26.4.orig.tar.xz
- 4f2722a701f9f621ab2f6adc646a5c06 13760 caja_1.26.4-3+spaced10.26.6.debian.tar.xz
-Checksums-Sha1:
- 8b2371acd9dac3a4a04051c5400f0da5b90e9f56 1980 caja_1.26.4-3+spaced10.26.6.dsc
- 8ea325af375a781535977eb2062c356f8ce66879 3430436 caja_1.26.4.orig.tar.xz
- 0060bdfcfaa6ba1bc7d8fd9d24ee569f60e24166 13760 caja_1.26.4-3+spaced10.26.6.debian.tar.xz
-Checksums-Sha256:
- 2027df98ac8be879a944dd607ab1f55c706a2295d870a89800e11de3cbbbcd63 1980 caja_1.26.4-3+spaced10.26.6.dsc
- 6cbc1a416151871b4816f3fbe92e702d28ab97a4680bd4735919cb7f0d8faf21 3430436 caja_1.26.4.orig.tar.xz
- b4d0a41b9b4ab9a8e4dad270465437c97f7b5c0576d4114e4c13226fc8c58006 13760 caja_1.26.4-3+spaced10.26.6.debian.tar.xz
-Checksums-Sha512:
- 88f057f263b96d5daf05628e03887f5a4854172d693e4691b5b28434e8876d66ec7c937f75243b583910df817c7067bd800d375487a8522814846e39367d6571 1980 caja_1.26.4-3+spaced10.26.6.dsc
- 2c1b99c37b8804cebe1d8154ad32a9246d982f558af59601384fae2c7bd738063c37efa83c5c1a4242a6ca326ffbb92c1e2f412a27e92879a84d048327565a18 3430436 caja_1.26.4.orig.tar.xz
- a253f10c9681f13dfa54ba919af1e75e1d1ec76dda0ef13e27c6e83222d61d5c07837c5f3147d970e57baa0cb6ca197be554e5f4192f4bb72c8effedf99253cf 13760 caja_1.26.4-3+spaced10.26.6.debian.tar.xz
-
-Package: caja
-Format: 3.0 (quilt)
-Binary: caja, caja-common, libcaja-extension1, libcaja-extension-dev, libcaja-extension-doc, gir1.2-caja-2.0
-Architecture: any all
-Version: 1.26.4-3+spaced10.26.8
-Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Uploaders: John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>, Stefano Karapetsas <stefano@karapetsas.com>, Mike Gabriel <sunweaver@debian.org>, Vangelis Mouhtsis <vangelis@gnugr.org>
-Standards-Version: 4.7.3
-Build-Depends: debhelper-compat (= 13), dpkg-dev (>= 1.16.1.1), gir1.2-gio-2.0-dev, gir1.2-gtk-3.0-dev, gobject-introspection, gtk-doc-tools, intltool, libdconf-dev, libexempi-dev, libexif-dev, libgail-3-dev, libglib2.0-dev, libgtk-3-dev, libmate-desktop-dev (>= 1.24), libnotify-dev, libpango1.0-dev, libselinux1-dev [linux-any], libstartup-notification0-dev, libx11-dev, libxml2-dev, mate-common (>= 1.18), mate-submodules-source (>= 0.0~git20210623.f3091f9), shared-mime-info
-Homepage: https://mate-desktop.org/
-Vcs-Browser: https://salsa.debian.org/debian-mate-team/caja
-Vcs-Git: https://salsa.debian.org/debian-mate-team/caja.git
-Package-List:
- caja deb utils optional arch=any
- caja-common deb utils optional arch=all
- gir1.2-caja-2.0 deb introspection optional arch=any
- libcaja-extension-dev deb libdevel optional arch=any
- libcaja-extension-doc deb doc optional arch=all
- libcaja-extension1 deb libs optional arch=any
-Files:
- e167f99fe5d0f777501aa274568e0926 1980 caja_1.26.4-3+spaced10.26.8.dsc
- 7ddfcb6fdddf5bc852b8cb8d1cc92c55 3430436 caja_1.26.4.orig.tar.xz
- 0541cca6e623b6f66ef7147fbdbd0826 14232 caja_1.26.4-3+spaced10.26.8.debian.tar.xz
-Checksums-Sha1:
- 3550a7a31dfd53ff450c6c46848135600fb0f175 1980 caja_1.26.4-3+spaced10.26.8.dsc
- 8ea325af375a781535977eb2062c356f8ce66879 3430436 caja_1.26.4.orig.tar.xz
- df8c4c5c160cfe844509717fc9a9c81c2fc96024 14232 caja_1.26.4-3+spaced10.26.8.debian.tar.xz
-Checksums-Sha256:
- 2d9c53a9a412d274aa874cd93ae108f4e82aac7dcc782602320ff8cdb3f8310b 1980 caja_1.26.4-3+spaced10.26.8.dsc
- 6cbc1a416151871b4816f3fbe92e702d28ab97a4680bd4735919cb7f0d8faf21 3430436 caja_1.26.4.orig.tar.xz
- 2b31541b75d5369a8117796ee8ede9248a3f25c609d540b75bab65062b74fcb3 14232 caja_1.26.4-3+spaced10.26.8.debian.tar.xz
-Checksums-Sha512:
- 0c02001d53e1cebc6b39bf4871185ae77fc7840431b468f352bc2f0b91da65cd3d64c4759881c56160badd30abb0eab23c8ce81ad9a691f5822565e9effad50d 1980 caja_1.26.4-3+spaced10.26.8.dsc
- 2c1b99c37b8804cebe1d8154ad32a9246d982f558af59601384fae2c7bd738063c37efa83c5c1a4242a6ca326ffbb92c1e2f412a27e92879a84d048327565a18 3430436 caja_1.26.4.orig.tar.xz
- 5a545f27a58aebd2a707e2c81cc3204619d0be859f3a5c49eb6115141ef5b74a43b34a14b6c3e72d28715bd140b66b6a415c9781cbd763462f67cfc2839070b6 14232 caja_1.26.4-3+spaced10.26.8.debian.tar.xz
-
-Package: caja
-Format: 3.0 (quilt)
-Binary: caja, caja-common, libcaja-extension1, libcaja-extension-dev, libcaja-extension-doc, gir1.2-caja-2.0
-Architecture: any all
-Version: 1.26.4-3+spaced11.26
-Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Uploaders: John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>, Stefano Karapetsas <stefano@karapetsas.com>, Mike Gabriel <sunweaver@debian.org>, Vangelis Mouhtsis <vangelis@gnugr.org>
-Standards-Version: 4.7.3
-Build-Depends: debhelper-compat (= 13), dpkg-dev (>= 1.16.1.1), gir1.2-gio-2.0-dev, gir1.2-gtk-3.0-dev, gobject-introspection, gtk-doc-tools, intltool, libdconf-dev, libexempi-dev, libexif-dev, libgail-3-dev, libglib2.0-dev, libgtk-3-dev, libmate-desktop-dev (>= 1.24), libnotify-dev, libpango1.0-dev, libselinux1-dev [linux-any], libstartup-notification0-dev, libx11-dev, libxml2-dev, mate-common (>= 1.18), mate-submodules-source (>= 0.0~git20210623.f3091f9), shared-mime-info
-Homepage: https://mate-desktop.org/
-Vcs-Browser: https://salsa.debian.org/debian-mate-team/caja
-Vcs-Git: https://salsa.debian.org/debian-mate-team/caja.git
-Package-List:
- caja deb utils optional arch=any
- caja-common deb utils optional arch=all
- gir1.2-caja-2.0 deb introspection optional arch=any
- libcaja-extension-dev deb libdevel optional arch=any
- libcaja-extension-doc deb doc optional arch=all
- libcaja-extension1 deb libs optional arch=any
-Files:
- 917b64f57306da278266e0a54bfe5695 1972 caja_1.26.4-3+spaced11.26.dsc
- 7ddfcb6fdddf5bc852b8cb8d1cc92c55 3430436 caja_1.26.4.orig.tar.xz
- b3572632a76e3fee935b52e64dc03b81 14692 caja_1.26.4-3+spaced11.26.debian.tar.xz
-Checksums-Sha1:
- c6e762b5ecc5787cbd35dbfb9ab3dc2018bb579e 1972 caja_1.26.4-3+spaced11.26.dsc
- 8ea325af375a781535977eb2062c356f8ce66879 3430436 caja_1.26.4.orig.tar.xz
- 22b5124f1880e77e5c5f5f69258a7061d3af30ff 14692 caja_1.26.4-3+spaced11.26.debian.tar.xz
-Checksums-Sha256:
- 2548d2931f4ae39b2c05cfac688d2c3a8a8f07b6857e8c7b4b63fa08d979714c 1972 caja_1.26.4-3+spaced11.26.dsc
- 6cbc1a416151871b4816f3fbe92e702d28ab97a4680bd4735919cb7f0d8faf21 3430436 caja_1.26.4.orig.tar.xz
- 8c76cdb7e30b49f1001a69dbf19da977961c52fae5ceaf03e8fd5769af1214bc 14692 caja_1.26.4-3+spaced11.26.debian.tar.xz
-Checksums-Sha512:
- 1ae44bd7d8e95bf890fb24735c8b8b3d88da7c2d529ba163ddc9aa1976b25695e9a4c0cdb3a99c65bd01906e2e669b348d744267c73848482875064206ed3709 1972 caja_1.26.4-3+spaced11.26.dsc
- 2c1b99c37b8804cebe1d8154ad32a9246d982f558af59601384fae2c7bd738063c37efa83c5c1a4242a6ca326ffbb92c1e2f412a27e92879a84d048327565a18 3430436 caja_1.26.4.orig.tar.xz
- e497d4f8ace61e1c7ff3e9446487dedd2ad927960b6dc14bc6a41d3927eaedd14f0993bf8f9d22cc29273c0daea3756cfb165e8f0eb6d60f311606c27c8e4715 14692 caja_1.26.4-3+spaced11.26.debian.tar.xz
 
 Package: caja
 Format: 3.0 (quilt)
@@ -337,37 +136,6 @@ Package: compiz-plugins-main
 Format: 3.0 (quilt)
 Binary: compiz-plugins-main
 Architecture: any
-Version: 2:0.8.18-8+spaced10.26.8
-Maintainer: Hypra Team <bugs@hypra.fr>
-Uploaders: Samuel Thibault <sthibault@debian.org>
-Standards-Version: 4.6.0
-Build-Depends: compiz-dev (>= 2:0.8.18~), compiz-bcop, debhelper-compat (= 13), intltool, libcairo2-dev, libglib2.0-dev, libdecoration0-dev, libglu1-mesa-dev, libjpeg-dev, libnotify-dev, libpango1.0-dev, librsvg2-dev, libsm-dev, libxml2-dev, libxslt1-dev, libatspi2.0-dev, pkgconf, xsltproc
-Homepage: https://gitlab.com/compiz/compiz-plugins-main
-Vcs-Browser: https://salsa.debian.org/compiz-team/compiz-plugins-main
-Vcs-Git: https://salsa.debian.org/compiz-team/compiz-plugins-main.git
-Package-List:
- compiz-plugins-main deb x11 optional arch=any
-Files:
- 0166036684477c6e90fb9f18be10094a 1445 compiz-plugins-main_0.8.18-8+spaced10.26.8.dsc
- d981f1c2606e07f8f0e5e52372f7d7bd 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
- d43b663415a5202d670e97d7b7c052cd 12656 compiz-plugins-main_0.8.18-8+spaced10.26.8.debian.tar.xz
-Checksums-Sha1:
- f98000e9205770ccc7b6828311bcd165a6233453 1445 compiz-plugins-main_0.8.18-8+spaced10.26.8.dsc
- f5348158ff5ec01a3265521dc67a35f045de3ed1 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
- ccc5a3caaea3b83a7f039f3caacd5fa5208ae86c 12656 compiz-plugins-main_0.8.18-8+spaced10.26.8.debian.tar.xz
-Checksums-Sha256:
- 3d479a8316b13f3632accb4aab84eb69afc2ecf43d0a29dcc90eb5dd88f210df 1445 compiz-plugins-main_0.8.18-8+spaced10.26.8.dsc
- c7a427b8733e75f8f1319aca5c81f2726e2d1c4f37f368b4bf20b053bd52e5b3 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
- 5348d231f2da1f55b6899d531a0417c42137eba205021befd46dc33d7544b81e 12656 compiz-plugins-main_0.8.18-8+spaced10.26.8.debian.tar.xz
-Checksums-Sha512:
- f2b4535dff579203d03c52a0c6ae89cf9b577fcb09615e15ad0104bb1c3dd01bf3a08cef90f452883308c7807a423041eeed3739d4b5bf82480589e812c9c46b 1445 compiz-plugins-main_0.8.18-8+spaced10.26.8.dsc
- 465f91a86d62fa42c5dca17f02d075d07dc3a70b707a3d985cdf97b617cd92d0c77cdd64f507219149c631890a0397db8da41fcb9518653fbcb0886d5738b741 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
- fb0e684cba29ecac90bbf2fce216d4a227075363d60e625c0f664d8c8ee958d61887c67cc2de6b36e7bb270cfefc252917c6e2e9fab49b220801c3e7acb041a1 12656 compiz-plugins-main_0.8.18-8+spaced10.26.8.debian.tar.xz
-
-Package: compiz-plugins-main
-Format: 3.0 (quilt)
-Binary: compiz-plugins-main
-Architecture: any
 Version: 2:0.8.18-8+spaced11.26.3
 Maintainer: Hypra Team <bugs@hypra.fr>
 Uploaders: Samuel Thibault <sthibault@debian.org>
@@ -399,6 +167,68 @@ Package: compiz-plugins-main
 Format: 3.0 (quilt)
 Binary: compiz-plugins-main
 Architecture: any
+Version: 2:0.8.18-8+spaced12.26.4.1
+Maintainer: Hypra Team <bugs@hypra.fr>
+Uploaders: Samuel Thibault <sthibault@debian.org>
+Standards-Version: 4.6.0
+Build-Depends: compiz-dev (>= 2:0.8.18~), compiz-bcop, debhelper-compat (= 13), intltool, libcairo2-dev, libglib2.0-dev, libdecoration0-dev, libglu1-mesa-dev, libjpeg-dev, libnotify-dev, libpango1.0-dev, librsvg2-dev, libsm-dev, libxml2-dev, libxslt1-dev, libatspi2.0-dev, pkgconf, xsltproc
+Homepage: https://gitlab.com/compiz/compiz-plugins-main
+Vcs-Browser: https://salsa.debian.org/compiz-team/compiz-plugins-main
+Vcs-Git: https://salsa.debian.org/compiz-team/compiz-plugins-main.git
+Package-List:
+ compiz-plugins-main deb x11 optional arch=any
+Files:
+ 3a0ecd6d70e6556ce98e5e3f067628e3 1453 compiz-plugins-main_0.8.18-8+spaced12.26.4.1.dsc
+ d981f1c2606e07f8f0e5e52372f7d7bd 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
+ ebd86a5ff54289ad73b88ca529dfb013 14488 compiz-plugins-main_0.8.18-8+spaced12.26.4.1.debian.tar.xz
+Checksums-Sha1:
+ 20954f0109b060d9a63e877355fc3287242fb6dd 1453 compiz-plugins-main_0.8.18-8+spaced12.26.4.1.dsc
+ f5348158ff5ec01a3265521dc67a35f045de3ed1 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
+ 770e709215f353bed4ec941438dbe790f937095f 14488 compiz-plugins-main_0.8.18-8+spaced12.26.4.1.debian.tar.xz
+Checksums-Sha256:
+ 071d5f127590e259ce8ab3e7f77a646f761c292354fe37d5a784f3055904aecd 1453 compiz-plugins-main_0.8.18-8+spaced12.26.4.1.dsc
+ c7a427b8733e75f8f1319aca5c81f2726e2d1c4f37f368b4bf20b053bd52e5b3 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
+ a76b5842a85ae759f505948d4de305f43098cc0a601250624b2855e94af85430 14488 compiz-plugins-main_0.8.18-8+spaced12.26.4.1.debian.tar.xz
+Checksums-Sha512:
+ 558851f6fea9ec090880b06900aab5ef3ae795ca52f4b937e79fada01e46a631a5abc106d804bab8f806ec787af4459e6f0edf926aba705903faf028b9453230 1453 compiz-plugins-main_0.8.18-8+spaced12.26.4.1.dsc
+ 465f91a86d62fa42c5dca17f02d075d07dc3a70b707a3d985cdf97b617cd92d0c77cdd64f507219149c631890a0397db8da41fcb9518653fbcb0886d5738b741 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
+ e823574274555415933c3b862e6c650f826bcc60dcfded4122dbfe9139a77a52e4ad3ea9c633946a808e4f44f441e176c8552a71624c8840b1d555c11fe38fa2 14488 compiz-plugins-main_0.8.18-8+spaced12.26.4.1.debian.tar.xz
+
+Package: compiz-plugins-main
+Format: 3.0 (quilt)
+Binary: compiz-plugins-main
+Architecture: any
+Version: 2:0.8.18-8+spaced12.26.4
+Maintainer: Hypra Team <bugs@hypra.fr>
+Uploaders: Samuel Thibault <sthibault@debian.org>
+Standards-Version: 4.6.0
+Build-Depends: compiz-dev (>= 2:0.8.18~), compiz-bcop, debhelper-compat (= 13), intltool, libcairo2-dev, libglib2.0-dev, libdecoration0-dev, libglu1-mesa-dev, libjpeg-dev, libnotify-dev, libpango1.0-dev, librsvg2-dev, libsm-dev, libxml2-dev, libxslt1-dev, libatspi2.0-dev, pkgconf, xsltproc
+Homepage: https://gitlab.com/compiz/compiz-plugins-main
+Vcs-Browser: https://salsa.debian.org/compiz-team/compiz-plugins-main
+Vcs-Git: https://salsa.debian.org/compiz-team/compiz-plugins-main.git
+Package-List:
+ compiz-plugins-main deb x11 optional arch=any
+Files:
+ 8e97fd42b3840010c9d669658f60144c 1445 compiz-plugins-main_0.8.18-8+spaced12.26.4.dsc
+ d981f1c2606e07f8f0e5e52372f7d7bd 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
+ d65516416ca63d136a7ca49b85cb8e27 13632 compiz-plugins-main_0.8.18-8+spaced12.26.4.debian.tar.xz
+Checksums-Sha1:
+ d8640fe119d82c31de62f41410e13faabac5e010 1445 compiz-plugins-main_0.8.18-8+spaced12.26.4.dsc
+ f5348158ff5ec01a3265521dc67a35f045de3ed1 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
+ e817dbc75d6cd263636f5e576d6a3fa524e403ce 13632 compiz-plugins-main_0.8.18-8+spaced12.26.4.debian.tar.xz
+Checksums-Sha256:
+ 260b184415aa0d9209179d8fb5fdcfdde5472a855d3e03e8749e55136d156808 1445 compiz-plugins-main_0.8.18-8+spaced12.26.4.dsc
+ c7a427b8733e75f8f1319aca5c81f2726e2d1c4f37f368b4bf20b053bd52e5b3 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
+ 6c084dc69ece298e7d02abbe90c1e86c98dd0219ed9c79b4c525f2fe21398679 13632 compiz-plugins-main_0.8.18-8+spaced12.26.4.debian.tar.xz
+Checksums-Sha512:
+ 96564dfe7a1546dcd3cf4f7c72a858526d235d585bd8064776a0226fe5d6860d3acc3bbc08424754a31d98689a5bc9f2bd195c3b6e60e274d36523a69d96adcf 1445 compiz-plugins-main_0.8.18-8+spaced12.26.4.dsc
+ 465f91a86d62fa42c5dca17f02d075d07dc3a70b707a3d985cdf97b617cd92d0c77cdd64f507219149c631890a0397db8da41fcb9518653fbcb0886d5738b741 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
+ 39fad7cc9da601465129d773b7ca9f8023c98b4b6464a14873c77627c6a5ad0dfce957c0eafee7d23a6fe6811e944610c6331b2545fdddbab38be88beee27fc9 13632 compiz-plugins-main_0.8.18-8+spaced12.26.4.debian.tar.xz
+
+Package: compiz-plugins-main
+Format: 3.0 (quilt)
+Binary: compiz-plugins-main
+Architecture: any
 Version: 2:0.8.18-8+spaced12.26
 Maintainer: Hypra Team <bugs@hypra.fr>
 Uploaders: Samuel Thibault <sthibault@debian.org>
@@ -425,158 +255,6 @@ Checksums-Sha512:
  d13f1ef2b9a14c24292a9b83971dd9e20650d8c1464e7d37dac1d363323d0063d02a6c8863120ff465d8a6d7f998713c2401d38f1bd1c7dba2c6c55a5dd3250f 1437 compiz-plugins-main_0.8.18-8+spaced12.26.dsc
  465f91a86d62fa42c5dca17f02d075d07dc3a70b707a3d985cdf97b617cd92d0c77cdd64f507219149c631890a0397db8da41fcb9518653fbcb0886d5738b741 1174804 compiz-plugins-main_0.8.18.orig.tar.xz
  95345218fbae82469049e7bc51e71d71852fd86d1b9204c9f9e4a5eb89f7bae03061d07ce3aa6736802ad5cb52b0ca74423738ac598eb0c43dd887764d7cb485 13512 compiz-plugins-main_0.8.18-8+spaced12.26.debian.tar.xz
-
-Package: compiz
-Format: 3.0 (quilt)
-Binary: compiz, compiz-core, compiz-dev, compiz-gnome, compiz-mate, compiz-plugins, libdecoration0t64, libdecoration0-dev
-Architecture: any all
-Version: 2:0.8.18-9+spaced10.26.2
-Maintainer: Hypra Team <bugs@hypra.fr>
-Uploaders: Samuel Thibault <sthibault@debian.org>
-Standards-Version: 4.6.2
-Build-Depends: dpkg-dev (>= 1.22.5), debhelper-compat (= 13), intltool, libcairo2-dev, libglib2.0-dev, libdbus-1-dev, libdbus-glib-1-dev, libfuse3-dev [linux-any kfreebsd-any], libgl-dev, libglu1-mesa-dev, libgtk-3-dev, libice-dev, libmarco-dev, libmate-desktop-dev, libpango1.0-dev, libpng-dev, libjpeg-dev, librsvg2-dev, libsm-dev, libstartup-notification0-dev, libwnck-3-dev, libxcomposite-dev, libxcursor-dev, libxdamage-dev, libxfixes-dev, libxinerama-dev, libxi-dev, libxml2-dev, libxrandr-dev, libxrender-dev, libxslt1-dev, x11proto-gl-dev, xsltproc
-Homepage: https://gitlab.com/compiz/compiz-core
-Vcs-Browser: https://salsa.debian.org/compiz-team/compiz-reloaded
-Vcs-Git: https://salsa.debian.org/compiz-team/compiz-reloaded.git
-Package-List:
- compiz deb x11 optional arch=all
- compiz-core deb x11 optional arch=any
- compiz-dev deb x11 optional arch=any
- compiz-gnome deb x11 optional arch=any
- compiz-mate deb x11 optional arch=any
- compiz-plugins deb x11 optional arch=any
- libdecoration0-dev deb libdevel optional arch=any
- libdecoration0t64 deb libs optional arch=any
-Files:
- 3166a804da3e61764093a7cc372847f5 1984 compiz_0.8.18-9+spaced10.26.2.dsc
- 3b2ca47b08cefe2e5acc3242e350a8b8 1238908 compiz_0.8.18.orig.tar.xz
- 3bb8c9ae4b5e4936ec53db355f515036 20972 compiz_0.8.18-9+spaced10.26.2.debian.tar.xz
-Checksums-Sha1:
- 1641e3d406cfa16f648795def57288dbdb433499 1984 compiz_0.8.18-9+spaced10.26.2.dsc
- 402bcea9cf525a1aef0c0e7c73798071d9080870 1238908 compiz_0.8.18.orig.tar.xz
- 10f09d444094082cb8a52cbad3263fac23cde8a6 20972 compiz_0.8.18-9+spaced10.26.2.debian.tar.xz
-Checksums-Sha256:
- d37174443b2a1aa63b4cbcd547191f48037617b93f54cd8e227a05ae3a2b8d04 1984 compiz_0.8.18-9+spaced10.26.2.dsc
- b72744cc1ecef8bfa55d5994c7409e5178e34250b0f9f48fe0218184529a147f 1238908 compiz_0.8.18.orig.tar.xz
- bf1b3ebe0c07c9513366b49d390729dfb2fcd6d305a002e607e9499b3ff42cd1 20972 compiz_0.8.18-9+spaced10.26.2.debian.tar.xz
-Checksums-Sha512:
- 853d15696acec85c7c27e989fe81985aeecc479853d778742ff77072e586ce7b9d08808c981d5e70eb8c1d3104420cee7dfe7d0ee74ab11149c09895ae89f8b1 1984 compiz_0.8.18-9+spaced10.26.2.dsc
- 6b827e5ecaae5dd7ecccbe7e12f1efbbbbb448a8ed276a03a537e2b2883435e92baf10e598d758212f7bfc8c50e29c5c96723bc1fdbbae9d8584a0ae13f2bb09 1238908 compiz_0.8.18.orig.tar.xz
- f169b218bd63ef41a11205e558641610e6de8e42e7f4eabaad750b75483529c1789f50b72e372461e53b50e4228fe1b9838bf92dde3930a15c8f2303d6da0bb2 20972 compiz_0.8.18-9+spaced10.26.2.debian.tar.xz
-
-Package: compiz
-Format: 3.0 (quilt)
-Binary: compiz, compiz-core, compiz-dev, compiz-gnome, compiz-mate, compiz-plugins, libdecoration0t64, libdecoration0-dev
-Architecture: any all
-Version: 2:0.8.18-9+spaced10.26.6
-Maintainer: Hypra Team <bugs@hypra.fr>
-Uploaders: Samuel Thibault <sthibault@debian.org>
-Standards-Version: 4.6.2
-Build-Depends: dpkg-dev (>= 1.22.5), debhelper-compat (= 13), intltool, libcairo2-dev, libglib2.0-dev, libdbus-1-dev, libdbus-glib-1-dev, libfuse3-dev [linux-any kfreebsd-any], libgl-dev, libglu1-mesa-dev, libgtk-3-dev, libice-dev, libmarco-dev, libmate-desktop-dev, libpango1.0-dev, libpng-dev, libjpeg-dev, librsvg2-dev, libsm-dev, libstartup-notification0-dev, libwnck-3-dev, libxcomposite-dev, libxcursor-dev, libxdamage-dev, libxfixes-dev, libxinerama-dev, libxi-dev, libxml2-dev, libxrandr-dev, libxrender-dev, libxslt1-dev, x11proto-gl-dev, xsltproc
-Homepage: https://gitlab.com/compiz/compiz-core
-Vcs-Browser: https://salsa.debian.org/compiz-team/compiz-reloaded
-Vcs-Git: https://salsa.debian.org/compiz-team/compiz-reloaded.git
-Package-List:
- compiz deb x11 optional arch=all
- compiz-core deb x11 optional arch=any
- compiz-dev deb x11 optional arch=any
- compiz-gnome deb x11 optional arch=any
- compiz-mate deb x11 optional arch=any
- compiz-plugins deb x11 optional arch=any
- libdecoration0-dev deb libdevel optional arch=any
- libdecoration0t64 deb libs optional arch=any
-Files:
- 254475501eac5bbe42702394afaee58b 1984 compiz_0.8.18-9+spaced10.26.6.dsc
- 3b2ca47b08cefe2e5acc3242e350a8b8 1238908 compiz_0.8.18.orig.tar.xz
- 932ecd9183983c9a46ceed5f3ef0271a 21524 compiz_0.8.18-9+spaced10.26.6.debian.tar.xz
-Checksums-Sha1:
- 04d36db13153556121ebd9616c98e31166c05a45 1984 compiz_0.8.18-9+spaced10.26.6.dsc
- 402bcea9cf525a1aef0c0e7c73798071d9080870 1238908 compiz_0.8.18.orig.tar.xz
- 091570766acdcf2e7b44e134c891c522d6e3472f 21524 compiz_0.8.18-9+spaced10.26.6.debian.tar.xz
-Checksums-Sha256:
- df77a1211ef5d52582486363ced414bb83227b15960c66566a2f056641d05b97 1984 compiz_0.8.18-9+spaced10.26.6.dsc
- b72744cc1ecef8bfa55d5994c7409e5178e34250b0f9f48fe0218184529a147f 1238908 compiz_0.8.18.orig.tar.xz
- 04060179b6949cb340adb1e0a34621a9ee2c3e88e782305baa6f16045b11e215 21524 compiz_0.8.18-9+spaced10.26.6.debian.tar.xz
-Checksums-Sha512:
- c3fd0c40ad100ac7c6025b5ce3bac475ac80f2358259419a6febc7efbe48d55d6610a990960934d49849cad07001838b781941cb07aac6bcbf7f28f8b6277749 1984 compiz_0.8.18-9+spaced10.26.6.dsc
- 6b827e5ecaae5dd7ecccbe7e12f1efbbbbb448a8ed276a03a537e2b2883435e92baf10e598d758212f7bfc8c50e29c5c96723bc1fdbbae9d8584a0ae13f2bb09 1238908 compiz_0.8.18.orig.tar.xz
- 31c394f339d72a8f348acbf846e7265b5412a665338eb51a5b67585d9a38059d3c9cc176b0ec19c7aa3c1f90fcdd46716ae9222cebb3c700a478aa3455e3596b 21524 compiz_0.8.18-9+spaced10.26.6.debian.tar.xz
-
-Package: compiz
-Format: 3.0 (quilt)
-Binary: compiz, compiz-core, compiz-dev, compiz-gnome, compiz-mate, compiz-plugins, libdecoration0t64, libdecoration0-dev
-Architecture: any all
-Version: 2:0.8.18-9+spaced10.26.7
-Maintainer: Hypra Team <bugs@hypra.fr>
-Uploaders: Samuel Thibault <sthibault@debian.org>
-Standards-Version: 4.6.2
-Build-Depends: dpkg-dev (>= 1.22.5), debhelper-compat (= 13), intltool, libcairo2-dev, libglib2.0-dev, libdbus-1-dev, libdbus-glib-1-dev, libfuse3-dev [linux-any kfreebsd-any], libgl-dev, libglu1-mesa-dev, libgtk-3-dev, libice-dev, libmarco-dev, libmate-desktop-dev, libpango1.0-dev, libpng-dev, libjpeg-dev, librsvg2-dev, libsm-dev, libstartup-notification0-dev, libwnck-3-dev, libxcomposite-dev, libxcursor-dev, libxdamage-dev, libxfixes-dev, libxinerama-dev, libxi-dev, libxml2-dev, libxrandr-dev, libxrender-dev, libxslt1-dev, x11proto-gl-dev, xsltproc
-Homepage: https://gitlab.com/compiz/compiz-core
-Vcs-Browser: https://salsa.debian.org/compiz-team/compiz-reloaded
-Vcs-Git: https://salsa.debian.org/compiz-team/compiz-reloaded.git
-Package-List:
- compiz deb x11 optional arch=all
- compiz-core deb x11 optional arch=any
- compiz-dev deb x11 optional arch=any
- compiz-gnome deb x11 optional arch=any
- compiz-mate deb x11 optional arch=any
- compiz-plugins deb x11 optional arch=any
- libdecoration0-dev deb libdevel optional arch=any
- libdecoration0t64 deb libs optional arch=any
-Files:
- 5e52ee9a99e8345f832ba3255a571d44 1984 compiz_0.8.18-9+spaced10.26.7.dsc
- 3b2ca47b08cefe2e5acc3242e350a8b8 1238908 compiz_0.8.18.orig.tar.xz
- efa95b230623992a955c424f46fed6f4 22892 compiz_0.8.18-9+spaced10.26.7.debian.tar.xz
-Checksums-Sha1:
- e2813d659ec95a7c6a5b8f4b1f0758c47a822fe3 1984 compiz_0.8.18-9+spaced10.26.7.dsc
- 402bcea9cf525a1aef0c0e7c73798071d9080870 1238908 compiz_0.8.18.orig.tar.xz
- 1f37e2e366cd8dfca69c868d2a8dc49a757f6dab 22892 compiz_0.8.18-9+spaced10.26.7.debian.tar.xz
-Checksums-Sha256:
- df67a12793419cdda6ca694af388d0051c02be1b67c423383510afa143de20b8 1984 compiz_0.8.18-9+spaced10.26.7.dsc
- b72744cc1ecef8bfa55d5994c7409e5178e34250b0f9f48fe0218184529a147f 1238908 compiz_0.8.18.orig.tar.xz
- 6f9cf8a5eca0b9cb4928c7c27f66d3cc0a99f1afa5568281e14d6961d174717d 22892 compiz_0.8.18-9+spaced10.26.7.debian.tar.xz
-Checksums-Sha512:
- 39596e47a188e2615ab485bbd5059644e27d264b7e20f7b610aaa92675b39aa39be8b8bdd1e9e6ad9c550327e8e934c629f2eff28bd7b211ba0ee56f405b3ab6 1984 compiz_0.8.18-9+spaced10.26.7.dsc
- 6b827e5ecaae5dd7ecccbe7e12f1efbbbbb448a8ed276a03a537e2b2883435e92baf10e598d758212f7bfc8c50e29c5c96723bc1fdbbae9d8584a0ae13f2bb09 1238908 compiz_0.8.18.orig.tar.xz
- ae28356517d75c894357461e0d70e2fe79a53a606aba9e05e95dde0acc8ed8eb9b5f461474dbc181b6afb3e807a27a91e4bf0064274d771b40498ad71ca99d21 22892 compiz_0.8.18-9+spaced10.26.7.debian.tar.xz
-
-Package: compiz
-Format: 3.0 (quilt)
-Binary: compiz, compiz-core, compiz-dev, compiz-gnome, compiz-mate, compiz-plugins, libdecoration0t64, libdecoration0-dev
-Architecture: any all
-Version: 2:0.8.18-9+spaced11.26.3
-Maintainer: Hypra Team <bugs@hypra.fr>
-Uploaders: Samuel Thibault <sthibault@debian.org>
-Standards-Version: 4.6.2
-Build-Depends: dpkg-dev (>= 1.22.5), debhelper-compat (= 13), intltool, libcairo2-dev, libglib2.0-dev, libdbus-1-dev, libdbus-glib-1-dev, libfuse3-dev [linux-any kfreebsd-any], libgl-dev, libglu1-mesa-dev, libgtk-3-dev, libice-dev, libmarco-dev, libmate-desktop-dev, libpango1.0-dev, libpng-dev, libjpeg-dev, librsvg2-dev, libsm-dev, libstartup-notification0-dev, libwnck-3-dev, libxcomposite-dev, libxcursor-dev, libxdamage-dev, libxfixes-dev, libxinerama-dev, libxi-dev, libxml2-dev, libxrandr-dev, libxrender-dev, libxslt1-dev, x11proto-gl-dev, xsltproc
-Homepage: https://gitlab.com/compiz/compiz-core
-Vcs-Browser: https://salsa.debian.org/compiz-team/compiz-reloaded
-Vcs-Git: https://salsa.debian.org/compiz-team/compiz-reloaded.git
-Package-List:
- compiz deb x11 optional arch=all
- compiz-core deb x11 optional arch=any
- compiz-dev deb x11 optional arch=any
- compiz-gnome deb x11 optional arch=any
- compiz-mate deb x11 optional arch=any
- compiz-plugins deb x11 optional arch=any
- libdecoration0-dev deb libdevel optional arch=any
- libdecoration0t64 deb libs optional arch=any
-Files:
- cb1b2059aeda0c22666fadd2d586d08d 1984 compiz_0.8.18-9+spaced11.26.3.dsc
- 3b2ca47b08cefe2e5acc3242e350a8b8 1238908 compiz_0.8.18.orig.tar.xz
- 524894b5f5ea255cc1cbcc4a688fd249 23292 compiz_0.8.18-9+spaced11.26.3.debian.tar.xz
-Checksums-Sha1:
- 78b23a55688435331de5169cc07cf79fd52757a1 1984 compiz_0.8.18-9+spaced11.26.3.dsc
- 402bcea9cf525a1aef0c0e7c73798071d9080870 1238908 compiz_0.8.18.orig.tar.xz
- 799603a0de5db016cf996fba25b17ae9c556c9ee 23292 compiz_0.8.18-9+spaced11.26.3.debian.tar.xz
-Checksums-Sha256:
- 53e784e352037693f77256a91fee396c4c35b57a754070bf9b4244a2dc21e21f 1984 compiz_0.8.18-9+spaced11.26.3.dsc
- b72744cc1ecef8bfa55d5994c7409e5178e34250b0f9f48fe0218184529a147f 1238908 compiz_0.8.18.orig.tar.xz
- 561fd732dd3689c548dcb5b866a30eebcf6e7fb718ea96cc4d456768c190906e 23292 compiz_0.8.18-9+spaced11.26.3.debian.tar.xz
-Checksums-Sha512:
- ed83451cecfd1adb81408fb86ea84c3282074f516d1d8324decde92bd8a2742b350760991e51443742401e8d1d6219b0e966dd643e7d0cdb4e4b6f517cd058b6 1984 compiz_0.8.18-9+spaced11.26.3.dsc
- 6b827e5ecaae5dd7ecccbe7e12f1efbbbbb448a8ed276a03a537e2b2883435e92baf10e598d758212f7bfc8c50e29c5c96723bc1fdbbae9d8584a0ae13f2bb09 1238908 compiz_0.8.18.orig.tar.xz
- f7f3979ff31c48228f366cc5f3aba6d1a24603594e35019b378d396dcc5dd343394a2c532bbd139cc39bcc225673fde2fdee9d848bc5d5a0e260183f4589597d 23292 compiz_0.8.18-9+spaced11.26.3.debian.tar.xz
 
 Package: compiz
 Format: 3.0 (quilt)
@@ -620,6 +298,44 @@ Package: compiz
 Format: 3.0 (quilt)
 Binary: compiz, compiz-core, compiz-dev, compiz-gnome, compiz-mate, compiz-plugins, libdecoration0t64, libdecoration0-dev
 Architecture: any all
+Version: 2:0.8.18-9+spaced12.26.4
+Maintainer: Hypra Team <bugs@hypra.fr>
+Uploaders: Samuel Thibault <sthibault@debian.org>
+Standards-Version: 4.6.2
+Build-Depends: dpkg-dev (>= 1.22.5), debhelper-compat (= 13), intltool, libcairo2-dev, libglib2.0-dev, libdbus-1-dev, libdbus-glib-1-dev, libfuse3-dev [linux-any kfreebsd-any], libgl-dev, libglu1-mesa-dev, libgtk-3-dev, libice-dev, libmarco-dev, libmate-desktop-dev, libpango1.0-dev, libpng-dev, libjpeg-dev, librsvg2-dev, libsm-dev, libstartup-notification0-dev, libwnck-3-dev, libxcomposite-dev, libxcursor-dev, libxdamage-dev, libxfixes-dev, libxinerama-dev, libxi-dev, libxml2-dev, libxrandr-dev, libxrender-dev, libxslt1-dev, x11proto-gl-dev, xsltproc
+Homepage: https://gitlab.com/compiz/compiz-core
+Vcs-Browser: https://salsa.debian.org/compiz-team/compiz-reloaded
+Vcs-Git: https://salsa.debian.org/compiz-team/compiz-reloaded.git
+Package-List:
+ compiz deb x11 optional arch=all
+ compiz-core deb x11 optional arch=any
+ compiz-dev deb x11 optional arch=any
+ compiz-gnome deb x11 optional arch=any
+ compiz-mate deb x11 optional arch=any
+ compiz-plugins deb x11 optional arch=any
+ libdecoration0-dev deb libdevel optional arch=any
+ libdecoration0t64 deb libs optional arch=any
+Files:
+ e4802f065621cca6221f2026fe41d2ee 1984 compiz_0.8.18-9+spaced12.26.4.dsc
+ 3b2ca47b08cefe2e5acc3242e350a8b8 1238908 compiz_0.8.18.orig.tar.xz
+ bd80eeafe773454f726c0a024caf7c40 27996 compiz_0.8.18-9+spaced12.26.4.debian.tar.xz
+Checksums-Sha1:
+ a4ef2765b5f8f3f9d6268bd2302c5c76ade475fb 1984 compiz_0.8.18-9+spaced12.26.4.dsc
+ 402bcea9cf525a1aef0c0e7c73798071d9080870 1238908 compiz_0.8.18.orig.tar.xz
+ a427b5e01dc62c096c0bdaa28dbda606520106fb 27996 compiz_0.8.18-9+spaced12.26.4.debian.tar.xz
+Checksums-Sha256:
+ fb52f82c6581a2ca3c2f5caec9d519c84b7a2053eff9a01c8c3336cc6377c175 1984 compiz_0.8.18-9+spaced12.26.4.dsc
+ b72744cc1ecef8bfa55d5994c7409e5178e34250b0f9f48fe0218184529a147f 1238908 compiz_0.8.18.orig.tar.xz
+ 32e59fee50dee95b2af298e01c48a5914fc12d6e7d0e80f155205b14911c539f 27996 compiz_0.8.18-9+spaced12.26.4.debian.tar.xz
+Checksums-Sha512:
+ 9c1245199033842b54a2a621b7fa2944acea7e19513d5a18e6facb49cd31a071d224f4b2e78d97e0b19b6b613d3dc4f5657b8e49c179d5e5def0d8e1a0ae808a 1984 compiz_0.8.18-9+spaced12.26.4.dsc
+ 6b827e5ecaae5dd7ecccbe7e12f1efbbbbb448a8ed276a03a537e2b2883435e92baf10e598d758212f7bfc8c50e29c5c96723bc1fdbbae9d8584a0ae13f2bb09 1238908 compiz_0.8.18.orig.tar.xz
+ b2280eed4e39bf7830ff8de0f70d2acb3dce43198ff43fe320db92ff0cb5c0c6a3a0b4a70083912157a7bd24bd47ed29e2108c71446e315e79a7ecb3b82f82ce 27996 compiz_0.8.18-9+spaced12.26.4.debian.tar.xz
+
+Package: compiz
+Format: 3.0 (quilt)
+Binary: compiz, compiz-core, compiz-dev, compiz-gnome, compiz-mate, compiz-plugins, libdecoration0t64, libdecoration0-dev
+Architecture: any all
 Version: 2:0.8.18-9+spaced12.26
 Maintainer: Hypra Team <bugs@hypra.fr>
 Uploaders: Samuel Thibault <sthibault@debian.org>
@@ -653,191 +369,6 @@ Checksums-Sha512:
  e74bef8c2d94cbd9dc3350d8a5803e3dde2681365a0d4baffc51cd969a6b342350e15ca6b79ba1c25f790d512c4565bf6f7355e9412cbc610f904e38849b1a63 1976 compiz_0.8.18-9+spaced12.26.dsc
  6b827e5ecaae5dd7ecccbe7e12f1efbbbbb448a8ed276a03a537e2b2883435e92baf10e598d758212f7bfc8c50e29c5c96723bc1fdbbae9d8584a0ae13f2bb09 1238908 compiz_0.8.18.orig.tar.xz
  e6104359925147ae31456fd9f055a7a4832827467d4e944bc8e1cc5205540afd5cbe8cbf26472c3d265797a6972b28b0f035ea6bec9518acce76a57f72b35caa 23292 compiz_0.8.18-9+spaced12.26.debian.tar.xz
-
-Package: elogind
-Format: 3.0 (quilt)
-Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
-Architecture: linux-any all
-Version: 257.13-1+spaced11.26.1
-Origin: Devuan
-Maintainer: Mark Hindley <mark@hindley.org.uk>
-Standards-Version: 4.7.3
-Build-Depends: debhelper-compat (= 13), dh-exec (>= 0.3), pkgconf, docbook-xsl, meson, gperf (>= 3.1), gtk-doc-tools, python3-jinja2, python3-lxml, libcap-dev, libudev-dev, libpam0g-dev (>= 1.1.2), libacl1-dev, libselinux-dev, libmount-dev, libglib2.0-dev <!nocheck>
-Homepage: https://github.com/elogind/elogind
-Vcs-Browser: https://git.devuan.org/devuan/elogind/tree/devuan
-Vcs-Git: https://git.devuan.org/devuan/elogind.git -b devuan
-Package-List:
- dummy-logind deb admin optional arch=all
- elogind deb admin optional arch=linux-any
- libelogind-compat deb libs optional arch=linux-any
- libelogind-dev deb libdevel optional arch=linux-any
- libelogind-dev-doc deb doc optional arch=all
- libelogind0 deb libs optional arch=linux-any
- libpam-elogind deb admin optional arch=linux-any
-Files:
- 2912b0a180278f4ee46287e1181d2f33 1662 elogind_257.13-1+spaced11.26.1.dsc
- d9a0f3abb5a844c718de132204412a23 2636358 elogind_257.13.orig.tar.gz
- 7bbb20374e38e16be452e7f091ba8539 11664 elogind_257.13-1+spaced11.26.1.debian.tar.xz
-Checksums-Sha1:
- 288ffce6f2f3440459daeb77da8ecc2b218c389c 1662 elogind_257.13-1+spaced11.26.1.dsc
- 5e5817d62eb821a230ca3d276525ffab2dcfa5d3 2636358 elogind_257.13.orig.tar.gz
- 02da7cdd2f349f1188a18716c7b3cfc0429db18b 11664 elogind_257.13-1+spaced11.26.1.debian.tar.xz
-Checksums-Sha256:
- d35796c4eafb987dbfbe398f57a4c5f23dd74cdb1c3bd2495355f1f1adb4beb9 1662 elogind_257.13-1+spaced11.26.1.dsc
- 075db32e8997bc88cd74f9e06590edb860b94c734434f2699fa258f6ab72d097 2636358 elogind_257.13.orig.tar.gz
- 18350a4f98318134fdb62e2f63bd511d2caa19b901387ce7a198ff7f11d84217 11664 elogind_257.13-1+spaced11.26.1.debian.tar.xz
-Checksums-Sha512:
- f0ff6052aec9dc0cc44aa7c10e9ec05b3b446fa2905ea5b22d3158a921f956ff83da93b74a0b347c71e2556d1f634c0d0e624284ccc4db6ca545015ff20c7a92 1662 elogind_257.13-1+spaced11.26.1.dsc
- 65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
- eb10fe89bcfbbef88085ab1882832622985594ddfafd5d838d6fe10de649fd46c842347592fe67c575ef0499152f91a38e6fe7bc0d1ba430b49c308923e7e89f 11664 elogind_257.13-1+spaced11.26.1.debian.tar.xz
-
-Package: elogind
-Format: 3.0 (quilt)
-Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
-Architecture: linux-any all
-Version: 257.13-1+spaced11.26.2
-Origin: Devuan
-Maintainer: Mark Hindley <mark@hindley.org.uk>
-Standards-Version: 4.7.3
-Build-Depends: debhelper-compat (= 13), dh-exec (>= 0.3), pkgconf, docbook-xsl, meson, gperf (>= 3.1), gtk-doc-tools, python3-jinja2, python3-lxml, libcap-dev, libudev-dev, libpam0g-dev (>= 1.1.2), libacl1-dev, libselinux-dev, libmount-dev, libglib2.0-dev <!nocheck>
-Homepage: https://github.com/elogind/elogind
-Vcs-Browser: https://git.devuan.org/devuan/elogind/tree/devuan
-Vcs-Git: https://git.devuan.org/devuan/elogind.git -b devuan
-Package-List:
- dummy-logind deb admin optional arch=all
- elogind deb admin optional arch=linux-any
- libelogind-compat deb libs optional arch=linux-any
- libelogind-dev deb libdevel optional arch=linux-any
- libelogind-dev-doc deb doc optional arch=all
- libelogind0 deb libs optional arch=linux-any
- libpam-elogind deb admin optional arch=linux-any
-Files:
- f665ab25af82e8f6baf87b5a41a82992 1662 elogind_257.13-1+spaced11.26.2.dsc
- d9a0f3abb5a844c718de132204412a23 2636358 elogind_257.13.orig.tar.gz
- 79e899cdefad34188fe1863698754ba7 11660 elogind_257.13-1+spaced11.26.2.debian.tar.xz
-Checksums-Sha1:
- 6afa4e2dd8d33cd03f39f58546afdc672109add2 1662 elogind_257.13-1+spaced11.26.2.dsc
- 5e5817d62eb821a230ca3d276525ffab2dcfa5d3 2636358 elogind_257.13.orig.tar.gz
- 0ab08c8848bff159eb59f51d8e4f46d718fa3730 11660 elogind_257.13-1+spaced11.26.2.debian.tar.xz
-Checksums-Sha256:
- b0922fc1b248f9fbfd87c5d8beae1405ee45606cd63b662a8028639979f9990d 1662 elogind_257.13-1+spaced11.26.2.dsc
- 075db32e8997bc88cd74f9e06590edb860b94c734434f2699fa258f6ab72d097 2636358 elogind_257.13.orig.tar.gz
- 4cc2a9b69ab4d8164b0290e4736fcdaad74197681285892fbfd6f425a58c9501 11660 elogind_257.13-1+spaced11.26.2.debian.tar.xz
-Checksums-Sha512:
- 4536df168ba74f7740f27d88ae0b6f4a268d2acc5e37cf7ae4de51b0b4fed27520c2d3db2e2346eb72eb9912cc0209f2d6c599b73e7f8a8928692e83473c0f00 1662 elogind_257.13-1+spaced11.26.2.dsc
- 65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
- bb7fcba9cbdde8b63acf2782c532997a34286f5e79e95f9b6376e9a22d2fe9e0a2eb33409c548da972de4293bbefdf98cae492b8277f27b60608636c20cb4b2b 11660 elogind_257.13-1+spaced11.26.2.debian.tar.xz
-
-Package: elogind
-Format: 3.0 (quilt)
-Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
-Architecture: linux-any all
-Version: 257.13-1+spaced11.26.3
-Origin: Devuan
-Maintainer: Mark Hindley <mark@hindley.org.uk>
-Standards-Version: 4.7.3
-Build-Depends: debhelper-compat (= 13), dh-exec (>= 0.3), pkgconf, docbook-xsl, meson, gperf (>= 3.1), gtk-doc-tools, python3-jinja2, python3-lxml, libcap-dev, libudev-dev, libpam0g-dev (>= 1.1.2), libacl1-dev, libselinux-dev, libmount-dev, libglib2.0-dev <!nocheck>
-Homepage: https://github.com/elogind/elogind
-Vcs-Browser: https://git.devuan.org/devuan/elogind/tree/devuan
-Vcs-Git: https://git.devuan.org/devuan/elogind.git -b devuan
-Package-List:
- dummy-logind deb admin optional arch=all
- elogind deb admin optional arch=linux-any
- libelogind-compat deb libs optional arch=linux-any
- libelogind-dev deb libdevel optional arch=linux-any
- libelogind-dev-doc deb doc optional arch=all
- libelogind0 deb libs optional arch=linux-any
- libpam-elogind deb admin optional arch=linux-any
-Files:
- 266e9ff5ccc7507037f2fe8b1c5574eb 1662 elogind_257.13-1+spaced11.26.3.dsc
- d9a0f3abb5a844c718de132204412a23 2636358 elogind_257.13.orig.tar.gz
- a1f4f774a9b00eae7c6ea48ee5c37761 12028 elogind_257.13-1+spaced11.26.3.debian.tar.xz
-Checksums-Sha1:
- 93cea25e68156ef5cd496c848f7d3f861aa3bb9c 1662 elogind_257.13-1+spaced11.26.3.dsc
- 5e5817d62eb821a230ca3d276525ffab2dcfa5d3 2636358 elogind_257.13.orig.tar.gz
- b58b9355011dd86cb3a674358664b1dc85154e1d 12028 elogind_257.13-1+spaced11.26.3.debian.tar.xz
-Checksums-Sha256:
- 6b3220e3773fd79c8090914b5b656ae3bb5435983e3a51f105e3a55dde037c90 1662 elogind_257.13-1+spaced11.26.3.dsc
- 075db32e8997bc88cd74f9e06590edb860b94c734434f2699fa258f6ab72d097 2636358 elogind_257.13.orig.tar.gz
- e93a4f48ee8a9babfe098b979ff59cf49a1e7187c4b0bfce362a9b6fc1b1bd98 12028 elogind_257.13-1+spaced11.26.3.debian.tar.xz
-Checksums-Sha512:
- 257c5e7976007a55350b21be258df3d6c365d34e11440d9705d968448dd77594aabdecf49dc8608d7a95f886c341c702a7ecaaf903930d4bac2e53fdfc0b6f39 1662 elogind_257.13-1+spaced11.26.3.dsc
- 65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
- b673ef995a021c018781aee8c138022be1ae50f3005affd8ec559f87b3dfce5e88166bab10bf1df02b9e205ed1beceec515761fdfeb7b493a585e54cbca9fa01 12028 elogind_257.13-1+spaced11.26.3.debian.tar.xz
-
-Package: elogind
-Format: 3.0 (quilt)
-Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
-Architecture: linux-any all
-Version: 257.13-1+spaced11.26.4
-Origin: Devuan
-Maintainer: Mark Hindley <mark@hindley.org.uk>
-Standards-Version: 4.7.3
-Build-Depends: debhelper-compat (= 13), dh-exec (>= 0.3), pkgconf, docbook-xsl, meson, gperf (>= 3.1), gtk-doc-tools, python3-jinja2, python3-lxml, libcap-dev, libudev-dev, libpam0g-dev (>= 1.1.2), libacl1-dev, libselinux-dev, libmount-dev, libglib2.0-dev <!nocheck>
-Homepage: https://github.com/elogind/elogind
-Vcs-Browser: https://git.devuan.org/devuan/elogind/tree/devuan
-Vcs-Git: https://git.devuan.org/devuan/elogind.git -b devuan
-Package-List:
- dummy-logind deb admin optional arch=all
- elogind deb admin optional arch=linux-any
- libelogind-compat deb libs optional arch=linux-any
- libelogind-dev deb libdevel optional arch=linux-any
- libelogind-dev-doc deb doc optional arch=all
- libelogind0 deb libs optional arch=linux-any
- libpam-elogind deb admin optional arch=linux-any
-Files:
- 801f9789862ff2fa17446e29442b1465 1662 elogind_257.13-1+spaced11.26.4.dsc
- d9a0f3abb5a844c718de132204412a23 2636358 elogind_257.13.orig.tar.gz
- 37f80b4587330f30b41664ce36093128 12028 elogind_257.13-1+spaced11.26.4.debian.tar.xz
-Checksums-Sha1:
- ebf0a73f5a100325ffee3ced259a71bf420cbd81 1662 elogind_257.13-1+spaced11.26.4.dsc
- 5e5817d62eb821a230ca3d276525ffab2dcfa5d3 2636358 elogind_257.13.orig.tar.gz
- 25678e6cf6dd6b795da2ca6e559fc115acefb54e 12028 elogind_257.13-1+spaced11.26.4.debian.tar.xz
-Checksums-Sha256:
- dd6e5793620309fc6379e17d881dbf31e1d53b604b0199413b240da215542b7d 1662 elogind_257.13-1+spaced11.26.4.dsc
- 075db32e8997bc88cd74f9e06590edb860b94c734434f2699fa258f6ab72d097 2636358 elogind_257.13.orig.tar.gz
- 999e0718e6f722aabccf15e9bd22cd76c6acbc16ee8d0c8b83859d8e0a49785a 12028 elogind_257.13-1+spaced11.26.4.debian.tar.xz
-Checksums-Sha512:
- f2d24facd488f6d4aed3e7058721d835f1d80dbe1533164b9c1365e8025a1897a35921aa0ffcc848db1e98bd6f3f8a9ba9d26d9453bff8be64e949e0e035bed1 1662 elogind_257.13-1+spaced11.26.4.dsc
- 65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
- 33d0209ef69e72f8f48163b8e0b10d454eff646fbf866e4262f63b762f6ff4178550cc1c9f0b18c7ff1062375b50c13350671d8e99a269b97f80c24de8581ba9 12028 elogind_257.13-1+spaced11.26.4.debian.tar.xz
-
-Package: elogind
-Format: 3.0 (quilt)
-Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
-Architecture: linux-any all
-Version: 257.13-1+spaced12.26.1
-Origin: Devuan
-Maintainer: Mark Hindley <mark@hindley.org.uk>
-Standards-Version: 4.7.3
-Build-Depends: debhelper-compat (= 13), dh-exec (>= 0.3), pkgconf, docbook-xsl, meson, gperf (>= 3.1), gtk-doc-tools, python3-jinja2, python3-lxml, libcap-dev, libudev-dev, libpam0g-dev (>= 1.1.2), libacl1-dev, libselinux-dev, libmount-dev, libglib2.0-dev <!nocheck>
-Homepage: https://github.com/elogind/elogind
-Vcs-Browser: https://git.devuan.org/devuan/elogind/tree/devuan
-Vcs-Git: https://git.devuan.org/devuan/elogind.git -b devuan
-Package-List:
- dummy-logind deb admin optional arch=all
- elogind deb admin optional arch=linux-any
- libelogind-compat deb libs optional arch=linux-any
- libelogind-dev deb libdevel optional arch=linux-any
- libelogind-dev-doc deb doc optional arch=all
- libelogind0 deb libs optional arch=linux-any
- libpam-elogind deb admin optional arch=linux-any
-Files:
- 7c1deb62cf32a53ba28509ee2cc35fca 1662 elogind_257.13-1+spaced12.26.1.dsc
- d9a0f3abb5a844c718de132204412a23 2636358 elogind_257.13.orig.tar.gz
- 02800496e979d8f2c3f803280f29bb7d 12032 elogind_257.13-1+spaced12.26.1.debian.tar.xz
-Checksums-Sha1:
- ca6a4b6b5b36e4a8444709b2e743312bb739b05a 1662 elogind_257.13-1+spaced12.26.1.dsc
- 5e5817d62eb821a230ca3d276525ffab2dcfa5d3 2636358 elogind_257.13.orig.tar.gz
- 9a35ba994a64945501661ce8f8c4e9df83e9a92f 12032 elogind_257.13-1+spaced12.26.1.debian.tar.xz
-Checksums-Sha256:
- 8fc66bcd2bd33c999da534bdbfd249001a0ec9883bf3fd1ff7dab7bc03df4c5a 1662 elogind_257.13-1+spaced12.26.1.dsc
- 075db32e8997bc88cd74f9e06590edb860b94c734434f2699fa258f6ab72d097 2636358 elogind_257.13.orig.tar.gz
- 337a06c10e4c6c9af085e576e6b97a80fbc33d1f45edb4ab0092a74e4b1d9cdb 12032 elogind_257.13-1+spaced12.26.1.debian.tar.xz
-Checksums-Sha512:
- 12f8c2eca458ae9d26584f35a4164c79d7b3db1ac1e95daa21a403409dcbcffa15a93e8a01443c749e3a048d4729fe4348b5ceb14d77ed03de4ad2ecd7c21e31 1662 elogind_257.13-1+spaced12.26.1.dsc
- 65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
- 59f14052f1d676857304d9f2c1d0a0c6d4b7adba8158579830d64aca0f4eab567eb006a57bbc40f8cf228db92ee2c10942294bc9d76ec5d5a30c72094f97ce55 12032 elogind_257.13-1+spaced12.26.1.debian.tar.xz
 
 Package: elogind
 Format: 3.0 (quilt)
@@ -917,7 +448,7 @@ Package: elogind
 Format: 3.0 (quilt)
 Binary: elogind, libelogind-compat, libelogind0, libelogind-dev, libelogind-dev-doc, libpam-elogind, dummy-logind
 Architecture: linux-any all
-Version: 257.13-1+spaced12.26
+Version: 257.13-1+spaced12.26.4
 Origin: Devuan
 Maintainer: Mark Hindley <mark@hindley.org.uk>
 Standards-Version: 4.7.3
@@ -934,21 +465,21 @@ Package-List:
  libelogind0 deb libs optional arch=linux-any
  libpam-elogind deb admin optional arch=linux-any
 Files:
- 6b7ddef1d407f442d73595b380e2676a 1654 elogind_257.13-1+spaced12.26.dsc
+ 2809fa12e6d774c9ed2bcb413fee9609 1662 elogind_257.13-1+spaced12.26.4.dsc
  d9a0f3abb5a844c718de132204412a23 2636358 elogind_257.13.orig.tar.gz
- 671990fb80bd8a1d1b917e37f827e0a6 12024 elogind_257.13-1+spaced12.26.debian.tar.xz
+ f1c0e6e17d55c64c92cd059fcee4235f 12028 elogind_257.13-1+spaced12.26.4.debian.tar.xz
 Checksums-Sha1:
- 323ae962a3d7eff8ca0c1c43066ca7a229eedd63 1654 elogind_257.13-1+spaced12.26.dsc
+ 2896ca9a473e65ec4162bd0e875033476706f2e3 1662 elogind_257.13-1+spaced12.26.4.dsc
  5e5817d62eb821a230ca3d276525ffab2dcfa5d3 2636358 elogind_257.13.orig.tar.gz
- fb68757c3a008032df087febc2c79046f454e1bb 12024 elogind_257.13-1+spaced12.26.debian.tar.xz
+ 34ae726d535b01b1798a54a94fec25af348fb730 12028 elogind_257.13-1+spaced12.26.4.debian.tar.xz
 Checksums-Sha256:
- 174d0b0181548b9567324761de492fcf04322f49357908481e17f7be43656722 1654 elogind_257.13-1+spaced12.26.dsc
+ caf6ab5ab3dbec511efdc88d57322306fa40041dfe1779ed066db04235db5454 1662 elogind_257.13-1+spaced12.26.4.dsc
  075db32e8997bc88cd74f9e06590edb860b94c734434f2699fa258f6ab72d097 2636358 elogind_257.13.orig.tar.gz
- 5d67aa4239745ed9750572aefba976c4798e5b7bd8525fdb90c61a8f21f2058c 12024 elogind_257.13-1+spaced12.26.debian.tar.xz
+ c971bd9dea151aa472ef71134a2e8878e482ac1992c25b2a3bfd585e07261998 12028 elogind_257.13-1+spaced12.26.4.debian.tar.xz
 Checksums-Sha512:
- 5616dac1571d8be2f6c4753167ac501dae881c385f2c953d4d588609a3aabcefdfe4b7a38f86f1772d99110e391e6ad9b09b696f99b74630f9c7fa1a472de32b 1654 elogind_257.13-1+spaced12.26.dsc
+ bf30e357384ea8c4d1bb7a610c6e8b93f7b1aabba76227596bf98952113f6929ef495020168a6fe54f99678f5fbc0c2d598486d06849d65702ca6ab63cf4e035 1662 elogind_257.13-1+spaced12.26.4.dsc
  65ebf067b85c88fd9ae66f9ccda212b1094ff54efba50cf901898b7ddb1b63514bb42631b53b35434e05e0d9033adc3678bcec3aeeb77684e21a98589d3840e9 2636358 elogind_257.13.orig.tar.gz
- 30f98876a9be4c9984aeef6f551c70ea6bfc48b89462512ebff5ad4ea0aec2315911e439b1ba97ae136ce7cbc15011f0562978fa49cf3b5c9d210760865ffec7 12024 elogind_257.13-1+spaced12.26.debian.tar.xz
+ 30240b93708a047a76aeabbf429fe435133b071bd02dbc0a2cea117ec057e706ccaf3cb0bc97b838c680a4a1519b4a74ff16ccf4e2f3ba0932bea9fa121c9076 12028 elogind_257.13-1+spaced12.26.4.debian.tar.xz
 
 Package: marco
 Format: 3.0 (quilt)
@@ -1022,38 +553,6 @@ Package: mate-control-center
 Format: 3.0 (quilt)
 Binary: mate-control-center, mate-control-center-common
 Architecture: any all
-Version: 1.28.1-1+spaced10.26.7
-Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Uploaders: Mike Gabriel <sunweaver@debian.org>, John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>, Stefano Karapetsas <stefano@karapetsas.com>, Vangelis Mouhtsis <vangelis@gnugr.org>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 14), desktop-file-utils, dpkg-dev (>= 1.16.1.1), gettext, libaccountsservice-dev (>= 0.6.21), libcanberra-gtk3-dev, libdconf-dev, libglib2.0-dev, libgtk-3-dev, libgtop2-dev, libmarco-dev (>= 1.18), libmate-desktop-dev (>= 1.25), libmate-menu-dev (>= 1.22), libmatekbd-dev (>= 1.18), libpango1.0-dev, librsvg2-dev, libstartup-notification0-dev, libx11-dev, libxcursor-dev, libxi-dev, libxklavier-dev, libxml2-dev, libxml2-utils, libxrandr-dev, libxss-dev, libxt-dev, mate-common (>= 1.24.0-1~), mate-settings-daemon-dev (>= 1.24), shared-mime-info, xsltproc, yelp-tools, libudisks2-dev, libayatana-appindicator3-dev
-Homepage: http://www.mate-desktop.org/
-Vcs-Browser: https://salsa.debian.org/debian-mate-team/mate-control-center
-Vcs-Git: https://salsa.debian.org/debian-mate-team/mate-control-center.git
-Package-List:
- mate-control-center deb x11 optional arch=any
- mate-control-center-common deb x11 optional arch=all
-Files:
- c902855cb43fe3ceb9c529ca282b4d04 2059 mate-control-center_1.28.1-1+spaced10.26.7.dsc
- c16c3a8ff8bf942e9f0a5ba746c9f4bf 3735888 mate-control-center_1.28.1.orig.tar.xz
- 14d914d2e8ae10c230749ed50edea849 17068 mate-control-center_1.28.1-1+spaced10.26.7.debian.tar.xz
-Checksums-Sha1:
- 0011830d024ddd139584443e64ae7031488a45b8 2059 mate-control-center_1.28.1-1+spaced10.26.7.dsc
- a77a395233fedef2c773d5cc0286bf120c209f8b 3735888 mate-control-center_1.28.1.orig.tar.xz
- 3da13ce5ca36362baea71d64675b9c1c718f6037 17068 mate-control-center_1.28.1-1+spaced10.26.7.debian.tar.xz
-Checksums-Sha256:
- ee50d77aa3999799f450520eac693172cd96b3c9514b436d63812b777c38a5d9 2059 mate-control-center_1.28.1-1+spaced10.26.7.dsc
- e12d34c1c1f11e3d0a2ba2dd41bc1c997bf0d1d56486896756f6edaac5f9a9b2 3735888 mate-control-center_1.28.1.orig.tar.xz
- f1e82b8f0f21878b6e3ac9e35845f7c8f7839f58541bad48d71be81cd4bdbfae 17068 mate-control-center_1.28.1-1+spaced10.26.7.debian.tar.xz
-Checksums-Sha512:
- bcdc09d0327cd668a8ca95507db29b57873e648e3dfd90ff109dcd2a82f13b475ccff48a992276d483de65fcc42c82ea734f95b4bae0ba9da1426fd24b46b358 2059 mate-control-center_1.28.1-1+spaced10.26.7.dsc
- d6a3e24a3f9500b5b3d226b548c8ee0fa521c3b36ff27b8d66efa766b0b23b4132fc1528e0ddaeab607e9fdf41f548f7f86b4a235a0895f77436cbb821f7cfc4 3735888 mate-control-center_1.28.1.orig.tar.xz
- 1051f44636bfd8316ea26705d9bb65fdde9daec6531bda7f1f3880a86bf0fdefeea13e23839c5cb688ec075492c853add5453122b2377f919b19b8a981c1e6cb 17068 mate-control-center_1.28.1-1+spaced10.26.7.debian.tar.xz
-
-Package: mate-control-center
-Format: 3.0 (quilt)
-Binary: mate-control-center, mate-control-center-common
-Architecture: any all
 Version: 1.28.1-1+spaced12.26.2
 Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
 Uploaders: Mike Gabriel <sunweaver@debian.org>, John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>, Stefano Karapetsas <stefano@karapetsas.com>, Vangelis Mouhtsis <vangelis@gnugr.org>
@@ -1086,38 +585,6 @@ Package: mate-control-center
 Format: 3.0 (quilt)
 Binary: mate-control-center, mate-control-center-common
 Architecture: any all
-Version: 1.28.1-1+spaced12.26
-Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Uploaders: Mike Gabriel <sunweaver@debian.org>, John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>, Stefano Karapetsas <stefano@karapetsas.com>, Vangelis Mouhtsis <vangelis@gnugr.org>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 14), desktop-file-utils, dpkg-dev (>= 1.16.1.1), gettext, libaccountsservice-dev (>= 0.6.21), libcanberra-gtk3-dev, libdconf-dev, libglib2.0-dev, libgtk-3-dev, libgtop2-dev, libmarco-dev (>= 1.18), libmate-desktop-dev (>= 1.25), libmate-menu-dev (>= 1.22), libmatekbd-dev (>= 1.18), libpango1.0-dev, librsvg2-dev, libstartup-notification0-dev, libx11-dev, libxcursor-dev, libxi-dev, libxklavier-dev, libxml2-dev, libxml2-utils, libxrandr-dev, libxss-dev, libxt-dev, mate-common (>= 1.24.0-1~), mate-settings-daemon-dev (>= 1.24), shared-mime-info, xsltproc, yelp-tools, libudisks2-dev, libayatana-appindicator3-dev
-Homepage: http://www.mate-desktop.org/
-Vcs-Browser: https://salsa.debian.org/debian-mate-team/mate-control-center
-Vcs-Git: https://salsa.debian.org/debian-mate-team/mate-control-center.git
-Package-List:
- mate-control-center deb x11 optional arch=any
- mate-control-center-common deb x11 optional arch=all
-Files:
- bd439b51ba78f7baf98cc47fe897cb1b 2051 mate-control-center_1.28.1-1+spaced12.26.dsc
- c16c3a8ff8bf942e9f0a5ba746c9f4bf 3735888 mate-control-center_1.28.1.orig.tar.xz
- 04d47eda1db277d1ccf24eab9fd5d58b 17084 mate-control-center_1.28.1-1+spaced12.26.debian.tar.xz
-Checksums-Sha1:
- 7e55c1646a9635ba4f56571d3c2f4fde61e205ed 2051 mate-control-center_1.28.1-1+spaced12.26.dsc
- a77a395233fedef2c773d5cc0286bf120c209f8b 3735888 mate-control-center_1.28.1.orig.tar.xz
- 79a7bf8d6411547d4896b7c6a5401c275b250027 17084 mate-control-center_1.28.1-1+spaced12.26.debian.tar.xz
-Checksums-Sha256:
- f62f32d30813d48327c241b150f86072487bd19ca2ab59a32b42dcbe23c07294 2051 mate-control-center_1.28.1-1+spaced12.26.dsc
- e12d34c1c1f11e3d0a2ba2dd41bc1c997bf0d1d56486896756f6edaac5f9a9b2 3735888 mate-control-center_1.28.1.orig.tar.xz
- aadc9785b47002f233b6fdff4c254fe98798c23d0f3f78801962ac99d42cdd1a 17084 mate-control-center_1.28.1-1+spaced12.26.debian.tar.xz
-Checksums-Sha512:
- 320699d394a40b07640b0b42e50ad8e1bf6f8e9d2144f092174c3d0a5979ad4156a524b674fe192ebff29dc40ffe4550220cb13f738792ccf2d227e940f4d5a9 2051 mate-control-center_1.28.1-1+spaced12.26.dsc
- d6a3e24a3f9500b5b3d226b548c8ee0fa521c3b36ff27b8d66efa766b0b23b4132fc1528e0ddaeab607e9fdf41f548f7f86b4a235a0895f77436cbb821f7cfc4 3735888 mate-control-center_1.28.1.orig.tar.xz
- a493d239d61ef20db741a7693958e05466701844244dcd8ddf64171629f44609041eb52e1999d51911226c572d5922d3927726f8374d03067601e9d8c769ef18 17084 mate-control-center_1.28.1-1+spaced12.26.debian.tar.xz
-
-Package: mate-control-center
-Format: 3.0 (quilt)
-Binary: mate-control-center, mate-control-center-common
-Architecture: any all
 Version: 1.28.1-2+spaced12.26.2
 Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
 Uploaders: Mike Gabriel <sunweaver@debian.org>, John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>, Stefano Karapetsas <stefano@karapetsas.com>, Vangelis Mouhtsis <vangelis@gnugr.org>
@@ -1145,6 +612,38 @@ Checksums-Sha512:
  832b03bd647282003f5e0c84b9e7ddda3c28fd607ded7a32224dd2d72da707158280404766d470b4c0db2030a65762a238e68dffb5173258e4c451d6615e60c5 2059 mate-control-center_1.28.1-2+spaced12.26.2.dsc
  d6a3e24a3f9500b5b3d226b548c8ee0fa521c3b36ff27b8d66efa766b0b23b4132fc1528e0ddaeab607e9fdf41f548f7f86b4a235a0895f77436cbb821f7cfc4 3735888 mate-control-center_1.28.1.orig.tar.xz
  711dfa10412075c58c8909ae121b7adf025749eb9bef6867a3538707731e606d632791198b4410f4a64b84f7a01c9daad504dc0760a0872c21f9e6d7bf94a676 18588 mate-control-center_1.28.1-2+spaced12.26.2.debian.tar.xz
+
+Package: mate-control-center
+Format: 3.0 (quilt)
+Binary: mate-control-center, mate-control-center-common
+Architecture: any all
+Version: 1.28.1-3+spaced12.26.4
+Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
+Uploaders: Mike Gabriel <sunweaver@debian.org>, John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>, Stefano Karapetsas <stefano@karapetsas.com>, Vangelis Mouhtsis <vangelis@gnugr.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 14), desktop-file-utils, dpkg-dev (>= 1.16.1.1), gettext, libaccountsservice-dev (>= 0.6.21), libcanberra-gtk3-dev, libdconf-dev, libglib2.0-dev, libgtk-3-dev, libgtop2-dev, libmarco-dev (>= 1.18), libmate-desktop-dev (>= 1.25), libmate-menu-dev (>= 1.22), libmatekbd-dev (>= 1.18), libpango1.0-dev, librsvg2-dev, libstartup-notification0-dev, libx11-dev, libxcursor-dev, libxi-dev, libxklavier-dev, libxml2-dev, libxml2-utils, libxrandr-dev, libxss-dev, libxt-dev, mate-common (>= 1.24.0-1~), mate-settings-daemon-dev (>= 1.24), shared-mime-info, xsltproc, yelp-tools, libudisks2-dev, libayatana-appindicator3-dev
+Homepage: http://www.mate-desktop.org/
+Vcs-Browser: https://salsa.debian.org/debian-mate-team/mate-control-center
+Vcs-Git: https://salsa.debian.org/debian-mate-team/mate-control-center.git
+Package-List:
+ mate-control-center deb x11 optional arch=any
+ mate-control-center-common deb x11 optional arch=all
+Files:
+ 5d98c8300a4b2d325238253d49520e0c 2059 mate-control-center_1.28.1-3+spaced12.26.4.dsc
+ c16c3a8ff8bf942e9f0a5ba746c9f4bf 3735888 mate-control-center_1.28.1.orig.tar.xz
+ cf4b970c4f9a3ee7c3e88602aa0417fc 19736 mate-control-center_1.28.1-3+spaced12.26.4.debian.tar.xz
+Checksums-Sha1:
+ 080445d5bbb603091fe16b08a97f219b8a460713 2059 mate-control-center_1.28.1-3+spaced12.26.4.dsc
+ a77a395233fedef2c773d5cc0286bf120c209f8b 3735888 mate-control-center_1.28.1.orig.tar.xz
+ e82f6d923e7af22cf4f3869806cadb1181bf716a 19736 mate-control-center_1.28.1-3+spaced12.26.4.debian.tar.xz
+Checksums-Sha256:
+ 7d7691dc227fe822101caca13fefb284ab3e3f96500b6ab687c6bcba1ec1db43 2059 mate-control-center_1.28.1-3+spaced12.26.4.dsc
+ e12d34c1c1f11e3d0a2ba2dd41bc1c997bf0d1d56486896756f6edaac5f9a9b2 3735888 mate-control-center_1.28.1.orig.tar.xz
+ 2344a2308f2c63d6bec3db59f6cecb71d6254500e576923e8881af3742c38635 19736 mate-control-center_1.28.1-3+spaced12.26.4.debian.tar.xz
+Checksums-Sha512:
+ 6da3964e0e46b5e23a0ed2d204f8556f04735d6de0c4aff2d96df84bac81f1c332f62f06fec2e8c85d02e25dcd1318cdc5179a7b94c048aaba31e52bd3633ade 2059 mate-control-center_1.28.1-3+spaced12.26.4.dsc
+ d6a3e24a3f9500b5b3d226b548c8ee0fa521c3b36ff27b8d66efa766b0b23b4132fc1528e0ddaeab607e9fdf41f548f7f86b4a235a0895f77436cbb821f7cfc4 3735888 mate-control-center_1.28.1.orig.tar.xz
+ 9fbd4fe33826b0824916ec54de97ec51314fec2ce42f3640131c01e5d7f0cdbc68fd91a778c0f1161128ccf9f9b5b45eb42376b01bb5d15e8925e6b2a3bc7b9b 19736 mate-control-center_1.28.1-3+spaced12.26.4.debian.tar.xz
 
 Package: mate-panel
 Format: 3.0 (quilt)
@@ -1181,49 +680,6 @@ Checksums-Sha512:
  31e226f4e676610aac71f479fe1cf903d3d9e7b2bc255632983541373012d6df3fbc0a651b0185c03bd88b77cc97cd4d2d7b2d865067c63f5ca57bb72979c8d7 2350 mate-panel_1.27.1-6+spaced12.26.4.dsc
  cb497027237e494d8178dd9e8adf2d44d6dd9807b4fd8be661c9489bdd343db92b2b2fe12165eef975546c66c007d3807956cd5660c0a496e0be7c7c39cc0122 2127564 mate-panel_1.27.1.orig.tar.xz
  62a5e6b770829283aec41d8c887bf6c93805d28bce6ac68045dc798f3abe67dcf0c4dbff9efc7a88e80fec53c5938545c4699c01576798c77e827b750b205753 27596 mate-panel_1.27.1-6+spaced12.26.4.debian.tar.xz
-
-Package: xorg-server
-Format: 1.0
-Binary: xserver-xorg-core, xserver-xorg-core-udeb, xserver-xorg-dev, xnest, xvfb, xserver-xephyr, xserver-common, xorg-server-source, xserver-xorg-legacy
-Architecture: any all
-Version: 2:21.1.25-1devuan1+spaced10.26.3
-Origin: Devuan
-Maintainer: Devuan Developers <devuan-dev@lists.dyne.org>
-Uploaders: Mark Hindley <mark@hindley.org.uk>, Ralph Ronnquist <ralph.ronnquist@gmail.com>
-Standards-Version: 3.9.8
-Build-Depends: debhelper-compat (= 12), po-debconf, quilt, pkgconf, bison, flex, gcc-14, g++-14, xutils-dev (>= 1:7.6+4), xfonts-utils (>= 1:7.5+1), x11proto-dev (>= 2021.5), xtrans-dev (>= 1.3.5), libxau-dev (>= 1:1.0.5-2), libxcvt-dev, libxdmcp-dev (>= 1:0.99.1), libxfont-dev (>= 1:2.0.1), libxkbfile-dev (>= 1:0.99.1), libpixman-1-dev (>= 0.27.2), libpciaccess-dev (>= 0.12.901), nettle-dev, libudev-dev (>= 151-3) [linux-any], libselinux-dev (>= 2.0.80) [linux-any], libaudit-dev [linux-any], libdrm-dev (>= 2.4.107-5~) [!hurd-any], libglvnd-dev, mesa-common-dev, libunwind-dev [amd64 arm64 armel hppa i386 ia64 mips64 mips64el mipsel powerpc ppc64 ppc64el sh4], libxmuu-dev (>= 1:0.99.1), libxext-dev (>= 1:0.99.1), libx11-dev (>= 2:1.6), libxrender-dev (>= 1:0.9.0), libxi-dev (>= 2:1.8), libxpm-dev (>= 1:3.5.3), libxaw7-dev (>= 1:0.99.1), libxt-dev (>= 1:0.99.1), libxmu-dev (>= 1:0.99.1), libxtst-dev (>= 1:0.99.1), libxres-dev (>= 1:0.99.1), libxfixes-dev (>= 1:3.0.0), libxv-dev, libxinerama-dev, libxshmfence-dev (>= 1.1) [!hurd-any], libepoxy-dev [linux-any], libegl1-mesa-dev [linux-any], libgbm-dev (>= 10.2) [linux-any], libx11-xcb-dev, libxcb1-dev, libxcb-xkb-dev, libxcb-shape0-dev, libxcb-render0-dev, libxcb-render-util0-dev, libxcb-util-dev, libxcb-image0-dev, libxcb-icccm4-dev, libxcb-shm0-dev, libxcb-keysyms1-dev, libxcb-randr0-dev, libxcb-xv0-dev, libxcb-glx0-dev, libxcb-xf86dri0-dev (>= 1.6), xauth <!nocheck>, xkb-data, x11-utils <!nocheck>, x11-xkb-utils, libbsd-dev, libseat-dev, systemd-dev [linux-any]
-Build-Depends-Indep: xz-utils
-Testsuite: autopkgtest
-Testsuite-Triggers: x11-utils, xauth
-Homepage: https://www.x.org/
-Vcs-Browser: https://git.devuan.org/devuan/xorg-server
-Vcs-Git: https://git.devuan.org/devuan/xorg-server.git
-Package-List:
- xnest deb x11 optional arch=any
- xorg-server-source deb x11 optional arch=all
- xserver-common deb x11 optional arch=all
- xserver-xephyr deb x11 optional arch=any
- xserver-xorg-core deb x11 optional arch=any
- xserver-xorg-core-udeb udeb debian-installer optional arch=any
- xserver-xorg-dev deb x11 optional arch=any
- xserver-xorg-legacy deb x11 optional arch=any
- xvfb deb x11 optional arch=any
-Files:
- ef4ddd55bd19b87ae70d10c2701ff075 3232 xorg-server_21.1.25-1devuan1+spaced10.26.3.dsc
- fa2df1980c329d701d16ce994b8371ee 5443368 xorg-server_21.1.25.orig.tar.gz
- 3ee98b8788fe4279b5dd9cc1a9e25eb2 166275 xorg-server_21.1.25-1devuan1+spaced10.26.3.diff.gz
-Checksums-Sha1:
- 02a9779e1eddde322f14fcd64a3e46e5c698ba8b 3232 xorg-server_21.1.25-1devuan1+spaced10.26.3.dsc
- 2d7d0a89ba7005dc48c3a21384e4eb16b96e5728 5443368 xorg-server_21.1.25.orig.tar.gz
- 759a3ab3e32f4911253ec9bda273fc532bcb3af6 166275 xorg-server_21.1.25-1devuan1+spaced10.26.3.diff.gz
-Checksums-Sha256:
- a420399c8188ca21b6e9c8af1d11ff4b81afb27e8cbaad454c977b2e3ac97009 3232 xorg-server_21.1.25-1devuan1+spaced10.26.3.dsc
- 64694a67621c379846b6f9655977a59b853a0767728f45791b8f73556f1ff2bd 5443368 xorg-server_21.1.25.orig.tar.gz
- b25de1920cad7b4b632a28827f4667aa9e6961f08f53c167e0d6e64b19ad0ef1 166275 xorg-server_21.1.25-1devuan1+spaced10.26.3.diff.gz
-Checksums-Sha512:
- d6afed4a124420c98fdf959ad77207e78488945fde8ddc5920972abf2078f3563660a8dd5823b755363966a1c49cd91e80b0cb62a6cfd51af9dffb73724c34a1 3232 xorg-server_21.1.25-1devuan1+spaced10.26.3.dsc
- 2f48653fed6c9c253c753f3c41f85717d1df062b43f75542be86e530343c4b5031aca709cfcc47daaca95faf5f5db80c9ab9acea08eea2afc72bb0244edd780b 5443368 xorg-server_21.1.25.orig.tar.gz
- 49a964e370cfb1c2e6009f632a3510561cc4b31bd81b25213d0cec6c02255973bc7293e3bba73586b9f28bd92da746b2351adcccd0f7eda511b963c6cf4c61aa 166275 xorg-server_21.1.25-1devuan1+spaced10.26.3.diff.gz
 
 Package: xorg-server
 Format: 1.0
